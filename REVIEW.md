@@ -190,6 +190,30 @@ still to be written. `g7-2023-016` is still unread.
   `localhost`, and a claude.ai login in that profile. Check in particular that a
   checkpoint prints one page per unit with the answer key last; a sheet that prints
   badly will not get used.
+- **`standards.json` says its statements are empty, and 110 of them are not.**
+  - **What the note says.** The `meta.note` written by
+    `tools/extract_standards.py:561` still reads "`statement` is null throughout …
+    Use clusterText".
+  - **What is true.** Since `858c144` (2026-09-11), the same extractor
+    (lines 541–547) fills `statement` from the Teacher Course Guides for 110 of the
+    146 codes and records `statementSource`. The 36 still null are the 34 grade 5
+    codes, `NY-6.G.5` and `NY-7.SP.1`.
+  - **Everything downstream behaves as if the note were true:**
+    - `build/payload.py` publishes `clusterText` but no `statement`.
+    - Grow343's `app/models/standard_snapshot.rb` sets `description: nil` for
+      grades 6–8, with the comment "MathAlign68 publishes cluster wording, not each
+      standard's statement".
+    - `RELATIONSHIPS.md` says the same.
+  - **Two decisions for a person, not one fix:**
+    - **Correct the note.** That changes generated output, so it means re-running
+      the extractor with the gitignored guides present and letting `preflight.py`
+      confirm.
+    - **Decide whether the site and Grow343 should carry statements at all.** The
+      wording is taken from Imagine Learning's guide, not from a NYSED document.
+      That is a sourcing question, not a typo.
+  - **Found 2026-11-22**, building the root CSV export
+    (`tools/export_alignment_csv.py`), which does use the statements. That script
+    and its CSV are untracked by the owner's choice, so a fresh clone has neither.
 
 ## 8. Curriculum findings — not defects, and not backlog
 
