@@ -108,9 +108,11 @@ def regenerability():
         check("data/items.json rebuilds byte-for-byte from provenance/",
               out.returncode == 0, (out.stdout + out.stderr).strip())
 
-    # standards.json is built from TWO sources, and the guard used to name only
-    # one. The educator guide gives every standard its cluster text; the three
-    # Imagine course guides give 110 of the 146 their `statement`, and
+    # standards.json is built from THREE sources, and the guard used to name only
+    # one. The educator guide gives every standard its cluster text; NYSED's
+    # standards document gives the 112 grade 6-8 codes their `statement` (since
+    # 2026-11-24; a missing one stops the extractor); the three Imagine course
+    # guides give 110 of the 146 a `courseGuideStatement`, kept for comparison, and
     # extract_standards.py skips a missing course guide SILENTLY rather than
     # failing. So on a machine without them the rebuild came back with 110
     # statements missing and this check failed -- reporting a difference in a
@@ -150,7 +152,8 @@ def regenerability():
     except Exception as exc:                                  # noqa: BLE001
         skipped("site/data.json rebuilds from data/", "could not rebuild: %s" % exc)
 
-    needs = ["3-8-educator-guide-math.pdf"] + \
+    needs = ["3-8-educator-guide-math.pdf",
+             "nys-next-generation-mathematics-p-12-standards.pdf"] + \
             ["ImagineIM_NY_%d__TCG_NA_V2_EN_DIG.pdf" % g for g in (6, 7, 8)]
     missing = [n for n in needs
                if not os.path.exists(os.path.join(ROOT, "sources", n))]
@@ -471,6 +474,51 @@ def standards_registry():
             off.append("%s (%s): %s" % (code, rec["domain"], rec["clusterText"]))
     check("every cluster description is about its own domain",
           not off, "\n".join(off))
+
+    # Each grade 6-8 standard's own wording, read from NYSED's standards
+    # document (2026-11-24). Before that it came from the Imagine course guides,
+    # which print the older Common Core wording under NY codes for many
+    # standards, and Grow343 showed the cluster description for every standard
+    # in a cluster -- five geometry standards, one sentence. These test the
+    # output, not the extractor.
+    middle = {c: r for c, r in reg.items() if r["grade"] in (6, 7, 8)}
+    bare = sorted(c for c, r in middle.items()
+                  if not r.get("statement") or "NYSED" not in (r.get("statementSource") or ""))
+    check("every grade 6-8 standard has its own statement, from NYSED (%d)" % len(middle),
+          not bare, ", ".join(bare))
+    seen = {}
+    for code, rec in middle.items():
+        seen.setdefault(rec.get("statement"), []).append(code)
+    shared = ["%s: %s" % (", ".join(codes), text) for text, codes in seen.items()
+              if text and len(codes) > 1]
+    check("no two standards share a statement", not shared, "\n".join(shared))
+    copied = sorted(c for c, r in middle.items() if r.get("statement") == r.get("clusterText"))
+    check("no statement is its cluster description copied", not copied, ", ".join(copied))
+    # A statement that picked up a neighbouring note, lost its last line, or
+    # kept a piece of unread mathematics (the PDF's maths letters sit above
+    # U+1D400) fails one of these.
+    broken = sorted(c for c, r in middle.items() if r.get("statement") and (
+        not r["statement"].endswith(".")
+        or re.search(r"Coherence|Note:|e\.g\.|[\U0001D400-\U0001D7FF]|\s{2}", r["statement"])))
+    check("every statement is whole: a sentence, with no note, example or unread mathematics",
+          not broken, ", ".join(broken))
+    pinned = {
+        "NY-6.G.5": "Use area and volume models to explain perfect squares and perfect cubes.",
+        "NY-7.SP.1": "Construct and interpret box-plots, find the interquartile range, and "
+                     "determine if a data point is an outlier.",
+        "NY-6.SP.4": "Display quantitative data in plots on a number line, including dot "
+                     "plots, and histograms.",
+    }
+    wrong = sorted(c for c, text in pinned.items() if reg[c].get("statement") != text)
+    check("three statements read exactly as NYSED prints them", not wrong, ", ".join(wrong))
+    maths = {"NY-6.EE.7": "and x/p = q for cases in which",
+             "NY-7.NS.2b": "then –(p/q) = (−p)/q = p/(−q). Interpret",
+             "NY-8.EE.2": "of the form x² = p and x³ = p, where"}
+    lost = sorted(c for c, text in maths.items() if text not in (reg[c].get("statement") or ""))
+    check("the two fractions and the exponents in statements were read", not lost, ", ".join(lost))
+    with_five = sorted(c for c, r in reg.items() if r["grade"] == 5 and r.get("statement"))
+    check("grade 5's post-test codes carry no statement (cluster description only)",
+          not with_five, ", ".join(with_five))
 
 
 # ------------------------------------------------- 7c. the curriculum index

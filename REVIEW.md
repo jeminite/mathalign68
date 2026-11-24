@@ -190,7 +190,15 @@ still to be written. `g7-2023-016` is still unread.
   `localhost`, and a claude.ai login in that profile. Check in particular that a
   checkpoint prints one page per unit with the answer key last; a sheet that prints
   badly will not get used.
-- **`standards.json` says its statements are empty, and 110 of them are not.**
+- **RESOLVED 2026-11-24: `standards.json` says its statements are empty, and 110 of them are not.**
+  - **What was done.** The owner asked why Grow343 showed one sentence for all five
+    NY-6.G standards. `statement` is now read from NYSED's own standards document for
+    all 112 grade 6–8 codes (`statements_from_nysed` in `tools/extract_standards.py`),
+    the note is corrected, and preflight section 7b checks the output. The course
+    guides' wording turned out to be Common Core wording for many codes, so it is kept
+    only as `courseGuideStatement`. The site still publishes cluster descriptions only;
+    whether it should show statements, now that they are NYSED's, is open.
+  - The finding as first written:
   - **What the note says.** The `meta.note` written by
     `tools/extract_standards.py:561` still reads "`statement` is null throughout …
     Use clusterText".

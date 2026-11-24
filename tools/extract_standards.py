@@ -23,12 +23,20 @@ Assessed in Grade N+1" tables. Both are read; a disagreement is a hard failure.
 Two sources agreeing is the only reason to trust a flag that decides which
 grade's test may cite a standard.
 
-WHAT IS NOT HERE
-The full standard statement. This guide publishes cluster-level descriptions
-only; per-standard wording lives in the NYSED Next Generation Learning Standards
-document, a separate source. `statement` is null on every entry and
-`clusterText` is what the site displays. Do not paper over that by copying the
-cluster text into `statement` -- a reader needs to know which one they have.
+WHERE EACH STANDARD'S OWN WORDING COMES FROM
+The educator guide publishes cluster-level descriptions only (`clusterText`).
+`statement`, for grades 6-8, is read from NYSED's Next Generation Mathematics
+Learning Standards (2017), sources/nys-next-generation-mathematics-p-12-standards.pdf,
+and from nowhere else. Until 2026-11-24 it was taken from the Imagine IM New York
+Teacher Course Guides, on the belief that they reprint New York's wording. For
+many codes they print the older Common Core wording instead (NY-6.SP.4 still
+listed box plots, which New York moved to grade 7), so that wording is now kept
+only as `courseGuideStatement`, for comparison, and nothing should display it.
+A sub-lettered standard (NY-6.RP.3a) carries its own sentence in `statement`
+and its parent's in `statementStem`. Grade 5's post-test codes have no
+statement: `clusterText` is all there is for them. Do not paper over that by
+copying the cluster text into `statement` -- a reader needs to know which one
+they have.
 """
 
 import argparse
@@ -59,6 +67,15 @@ REFERENCE_HEADING = "NYSNGMLS for Mathematics Reference"
 TCG_CODE_RE = re.compile(
     r"^(NY-\d\.[A-Z]{1,3}\.(?:Cluster-\d+|\d+(?:\.[a-z])?))$")
 DOMAIN_HEADER_RE = re.compile(r"^NY-\d\.[A-Z]{1,3}:\s")
+
+# NYSED's own statement of each standard. See the module docstring.
+NYSED = os.path.join(ROOT, "sources", "nys-next-generation-mathematics-p-12-standards.pdf")
+NYSED_SOURCE = "NYSED Next Generation Mathematics Learning Standards (2017)"
+NYSED_GRADES = (6, 7, 8)
+NYSED_DOMAIN_RE = re.compile(r"^NY-(\d)\.([A-Z]{1,3})$")
+NYSED_ITEM_RE = re.compile(r"^(\d+)([a-z])?\.\s+(.*)$")
+NYSED_SUB_RE = re.compile(r"^([a-z])\.\s+(.*)$")
+SUPERSCRIPT = str.maketrans("0123456789-+n", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿ")
 
 # Grades whose charts are parsed. 5 is here only to hold the post-test codes
 # that the grade 6 test cites; 3 and 4 are out of scope.
@@ -464,6 +481,184 @@ def statements_from_tcg():
     return out
 
 
+def nysed_rows(page):
+    """The page's left column as (baseline y, x, text, bold, largest type size),
+    top to bottom.
+
+    The standards sit in a left column, with "Coherence" and "Note" boxes to
+    their right on the same baselines, so a row is built from the spans that
+    start at the left margin and run on without a gap. Two things are not plain
+    text. An exponent is a small raised span, written here as a superscript
+    character. A fraction is set as two small spans, one above the baseline and
+    one below it at the same x, and is written here as numerator/denominator.
+    Anything small that is neither is a hard failure: better to stop than to
+    publish a statement with a piece missing.
+    """
+    normal, raised, maths = [], [], []
+    for block in page.get_text("dict")["blocks"]:
+        for line in block.get("lines", []):
+            for sp in line["spans"]:
+                if not sp["text"].strip():
+                    continue
+                rec = {"x0": sp["bbox"][0], "x1": sp["bbox"][2], "y": sp["origin"][1],
+                       "text": sp["text"], "bold": "Bold" in sp["font"], "size": sp["size"]}
+                if sp["size"] >= 9:
+                    normal.append(rec)
+                elif "Math" in sp["font"]:
+                    maths.append(rec)
+                elif re.fullmatch(r"(\s*\(\d+\))+\s*", sp["text"]):
+                    continue                      # a citation marker, "(14)"
+                elif sp["flags"] & 1 and re.fullmatch(r"[0-9+\-n]+", sp["text"].strip()):
+                    raised.append(dict(rec, text=sp["text"].strip().translate(SUPERSCRIPT)))
+                else:
+                    raised.append(dict(rec, unknown=True))
+
+    rows = []                                     # [baseline y, [tokens]]
+    for rec in sorted(normal, key=lambda r: r["y"]):
+        if rows and abs(rows[-1][0] - rec["y"]) <= 1.5:
+            rows[-1][1].append(rec)
+        else:
+            rows.append([rec["y"], [rec]])
+
+    def row_between(top, bottom):
+        hits = [r for r in rows if top < r[0] < bottom]
+        middle = (top + bottom) / 2.0
+        return min(hits, key=lambda r: abs(r[0] - middle)) if hits else None
+
+    for rec in raised:
+        row = row_between(rec["y"], rec["y"] + 8)
+        if row:
+            row[1].append(rec)
+
+    def plain(text):
+        # The maths font's letters come out doubled ("𝑝𝑝"), an artefact of
+        # the PDF; NFKC turns them into ordinary letters first.
+        import unicodedata
+        text = unicodedata.normalize("NFKC", text).strip()
+        return re.sub(r"([A-Za-z])\1", r"\1", text)
+
+    def bracket(text):
+        return text if len(text) == 1 else "(%s)" % text
+
+    used = set()
+    for i, top in enumerate(maths):
+        for j, bottom in enumerate(maths):
+            if j in used or i in used or i == j:
+                continue
+            if abs(top["x0"] - bottom["x0"]) <= 6 and 6 < bottom["y"] - top["y"] < 16:
+                row = row_between(top["y"], bottom["y"])
+                if row is None:
+                    continue
+                used.update((i, j))
+                row[1].append({"x0": min(top["x0"], bottom["x0"]),
+                               "x1": max(top["x1"], bottom["x1"]), "y": row[0],
+                               "text": "%s/%s" % (bracket(plain(top["text"])),
+                                                  bracket(plain(bottom["text"]))),
+                               "bold": False, "size": 10, "fraction": True})
+    left_maths = [m for k, m in enumerate(maths) if k not in used and m["x0"] < 430]
+
+    out = []
+    for y, tokens in rows:
+        tokens.sort(key=lambda t: t["x0"])
+        if tokens[0]["x0"] >= 100:
+            continue                              # a row of the right-hand boxes
+        kept, text = [tokens[0]], tokens[0]["text"]
+        for tok in tokens[1:]:
+            edge = max(t["x1"] for t in kept)
+            # A standard's number ("1.", "a.") stands a tab clear of its text;
+            # past that, a gap is the start of the right-hand box.
+            if tok["x0"] > edge + (20 if edge < 100 else 8):
+                break
+            if tok["x0"] > edge + 1 and not text.endswith(" ") and not tok["text"].startswith(" "):
+                text += " "
+            kept.append(tok)
+            text += tok["text"]
+        words = [t for t in kept if not t.get("fraction")]
+        out.append({"y": y, "x": kept[0]["x0"], "text": text,
+                    "bold": all(t["bold"] for t in words),
+                    "size": max(t["size"] for t in words),
+                    "unknown": any(t.get("unknown") for t in kept),
+                    "x1": max(t["x1"] for t in kept)})
+    return out, left_maths
+
+
+def statements_from_nysed():
+    """({code: statement}, {code: its parent's statement}) for grades 6-8, from
+    NYSED's Next Generation Mathematics Learning Standards.
+
+    A domain heading (bold, "NY-6.G") opens a domain, and it stays open across a
+    page break, since a long domain runs on without repeating its heading. A
+    standard starts at the margin with its number ("1." or "1a."); a
+    sub-standard starts one indent in with its letter ("a."). The statement runs
+    until a note, an example, the next standard or any bold heading.
+    """
+    doc = fitz.open(NYSED)
+    out, stems, parents = {}, {}, {}
+    grade = domain = number = current = None
+    for page in doc:
+        rows, loose = nysed_rows(page)
+        open_here = []                            # (y range) of statements on this page
+        for row in rows:
+            if not 45 < row["y"] < 565:
+                continue                          # running header and footer
+            text = row["text"].strip()
+            heading = NYSED_DOMAIN_RE.match(text)
+            if row["bold"] and heading and int(heading.group(1)) in NYSED_GRADES:
+                grade, domain = heading.group(1), heading.group(2)
+                number = current = None
+                continue
+            if row["bold"] and (row["size"] >= 14 or re.match(r"^[A-Z]{1,3}-[A-Z]", text)):
+                grade = domain = number = current = None      # an overview, or another course
+                continue
+            if row["bold"] or text.startswith("•"):
+                current = None
+                continue
+            if domain is None:
+                continue
+            item = NYSED_ITEM_RE.match(text)
+            sub = NYSED_SUB_RE.match(text)
+            if item and row["x"] < 50:
+                number = item.group(1)
+                code = "NY-%s.%s.%s%s" % (grade, domain, number, item.group(2) or "")
+                first = item.group(3)
+            elif sub and 60 < row["x"] < 72 and number:
+                code = "NY-%s.%s.%s%s" % (grade, domain, number, sub.group(1))
+                parents[code] = "NY-%s.%s.%s" % (grade, domain, number)
+                first = sub.group(2)
+            elif re.match(r"^(Notes?\b|e\.g\.|For example)", text):
+                current = None
+                continue
+            else:
+                if current is not None:
+                    current.append(row)
+                    open_here.append(row["y"])
+                continue
+            if code in out:
+                sys.exit("NYSED standards: %s appears twice (page %d)" % (code, page.number + 1))
+            current = out.setdefault(code, [])
+            current.append(dict(row, text=first))
+            open_here.append(row["y"])
+        for m in loose:
+            if any(abs(m["y"] - y) < 9 for y in open_here):
+                sys.exit("NYSED standards: a piece of mathematics on page %d was not "
+                         "read as a fraction: %r" % (page.number + 1, m["text"]))
+
+    def joined(rows):
+        text = ""
+        for row in rows:
+            if row["unknown"] or "Coherence" in row["text"]:
+                sys.exit("NYSED standards: could not read %r" % row["text"])
+            piece = re.sub(r"\s+", " ", row["text"]).strip()
+            # "real-" at a line's end is the first half of "real-world"
+            text = text + piece if text.endswith("-") else (text + " " + piece).strip()
+        return re.sub(r"\s*=\s*", " = ", text)
+
+    statements = {code: joined(rows) for code, rows in out.items()}
+    for code, parent in parents.items():
+        stems[code] = statements[parent]
+    return statements, stems
+
+
 def normalise_tcg_code(printed):
     if "Cluster" in printed:
         return printed
@@ -537,14 +732,38 @@ def main():
         rec["postTestNote"] = ("taught May-to-June; no grades 3-8 test assesses it "
                                "(there is no grade 9 State mathematics test)")
 
-    # Fill in the full wording where a Teacher Course Guide supplies it.
-    wording = statements_from_tcg()
+    # Each standard's own wording, from NYSED's standards document. Every
+    # grade 6-8 code must have one: a registry code NYSED does not print would
+    # mean the two NYSED documents disagree, which is worth stopping for.
+    if not os.path.exists(NYSED):
+        sys.exit("missing %s -- run: python3 tools/fetch_sources.py"
+                 % os.path.relpath(NYSED, ROOT))
+    wording, stems = statements_from_nysed()
     filled = 0
     for code, rec in standards.items():
-        if wording.get(code):
-            rec["statement"] = wording[code]
-            rec["statementSource"] = "Imagine IM New York Teacher Course Guide"
-            filled += 1
+        if rec["grade"] not in NYSED_GRADES:
+            continue
+        if not wording.get(code):
+            sys.exit("%s has no statement in %s" % (code, os.path.relpath(NYSED, ROOT)))
+        rec["statement"] = wording[code]
+        rec["statementSource"] = NYSED_SOURCE
+        if code in stems:
+            rec["statementStem"] = stems[code]
+        filled += 1
+    same = [r["statement"] for r in standards.values() if r["statement"]]
+    if len(same) != len(set(same)):
+        sys.exit("two standards were given the same statement")
+    # Standards NYSED prints that the educator guide's charts do not list. Not
+    # an error -- the charts are what the tests cite -- but worth seeing.
+    unlisted = sorted(c for c in wording if c not in standards and c not in stems.values())
+
+    # The course guides' wording, for comparison only (see the module docstring).
+    guide_wording = statements_from_tcg()
+    compared = 0
+    for code, rec in standards.items():
+        if guide_wording.get(code):
+            rec["courseGuideStatement"] = guide_wording[code]
+            compared += 1
 
     for rec in standards.values():
         if rec["postTest"]:
@@ -558,10 +777,17 @@ def main():
             "generatedBy": "tools/extract_standards.py",
             "generated": datetime.date.today().isoformat(),
             "source": "sources/3-8-educator-guide-math.pdf",
+            "statementSource": "sources/nys-next-generation-mathematics-p-12-standards.pdf",
             "note": "GENERATED. Re-run the extractor rather than hand-editing. "
-                    "`statement` is null throughout: the guide publishes cluster "
-                    "descriptions, not per-standard wording. Use clusterText, and "
-                    "do not copy it into statement.",
+                    "`clusterText` is the educator guide's cluster description, shared "
+                    "by every standard in the cluster. `statement` is the standard's own "
+                    "wording, for grades 6-8 only, from NYSED's Next Generation "
+                    "Mathematics Learning Standards (2017); a sub-lettered standard's "
+                    "parent sentence is `statementStem`. Grade 5's post-test codes have "
+                    "no statement: do not copy clusterText into it. "
+                    "`courseGuideStatement` is the Imagine IM course guides' wording, "
+                    "kept for comparison only: for many codes it is the older Common "
+                    "Core wording, so do not display it.",
             "standardsEra": "nextgen",
             "codeShape": "NY-<grade>.<DOMAIN>.<number><optional letter> -- grade digit "
                          "first, no cluster letter. A different family from "
@@ -592,8 +818,11 @@ def main():
     for rec in standards.values():
         by_grade[rec["grade"]] = by_grade.get(rec["grade"], 0) + 1
     print("wrote %s" % os.path.relpath(OUT, ROOT))
-    print("  %d with full wording from the course guides, %d without"
+    print("  %d with their own statement from NYSED's standards document, %d without"
           % (filled, len(standards) - filled))
+    print("  %d also carry the course guides' wording, for comparison" % compared)
+    if unlisted:
+        print("  in NYSED's document but in no educator-guide chart: %s" % ", ".join(unlisted))
     print("  %d standards -- %s" % (len(standards),
           ", ".join("grade %d: %d" % (g, n) for g, n in sorted(by_grade.items()))))
     print("  post-test flags agree across both sources (%d codes)" % len(table_post))

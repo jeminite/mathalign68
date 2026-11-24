@@ -2,9 +2,10 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "tools/extract_standards.py",
-    "generated": "2026-09-10",
+    "generated": "2026-11-24",
     "source": "sources/3-8-educator-guide-math.pdf",
-    "note": "GENERATED. Re-run the extractor rather than hand-editing. `statement` is null throughout: the guide publishes cluster descriptions, not per-standard wording. Use clusterText, and do not copy it into statement.",
+    "statementSource": "sources/nys-next-generation-mathematics-p-12-standards.pdf",
+    "note": "GENERATED. Re-run the extractor rather than hand-editing. `clusterText` is the educator guide's cluster description, shared by every standard in the cluster. `statement` is the standard's own wording, for grades 6-8 only, from NYSED's Next Generation Mathematics Learning Standards (2017); a sub-lettered standard's parent sentence is `statementStem`. Grade 5's post-test codes have no statement: do not copy clusterText into it. `courseGuideStatement` is the Imagine IM course guides' wording, kept for comparison only: for many codes it is the older Common Core wording, so do not display it.",
     "standardsEra": "nextgen",
     "codeShape": "NY-<grade>.<DOMAIN>.<number><optional letter> -- grade digit first, no cluster letter. A different family from RegentsAlign's AI-<DOMAIN>.<number> Algebra I codes.",
     "postTestFlagSources": [
@@ -594,7 +595,8 @@
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Write and evaluate numerical expressions involving whole-number exponents."
     },
     "NY-6.EE.2a": {
       "code": "NY-6.EE.2a",
@@ -603,14 +605,16 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Apply and extend previous understandings of arithmetic to algebraic expressions.",
-      "statement": "Write expressions that record operations with numbers and with letters standing for numbers. For example, express the calculation \u201cSubtract y from 5\u201d as 5 \u2212 y.",
+      "statement": "Write expressions that record operations with numbers and with letters standing for numbers.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Write, read, and evaluate expressions in which letters stand for numbers.",
+      "courseGuideStatement": "Write expressions that record operations with numbers and with letters standing for numbers. For example, express the calculation \u201cSubtract y from 5\u201d as 5 \u2212 y."
     },
     "NY-6.EE.2b": {
       "code": "NY-6.EE.2b",
@@ -619,14 +623,16 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Apply and extend previous understandings of arithmetic to algebraic expressions.",
-      "statement": "Identify parts of an expression using mathematical terms (sum, term, product, factor, quotient, coefficient); view one or more parts of an expression as a single entity. For example, describe the expression 2\u200b(8 + 7)\u200b as a product of two factors; view \u200b(8 + 7)\u200b as both a single entity and a sum of two terms.",
+      "statement": "Identify parts of an expression using mathematical terms (term, coefficient, sum, difference, product, factor, and quotient); view one or more parts of an expression as a single entity.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Write, read, and evaluate expressions in which letters stand for numbers.",
+      "courseGuideStatement": "Identify parts of an expression using mathematical terms (sum, term, product, factor, quotient, coefficient); view one or more parts of an expression as a single entity. For example, describe the expression 2\u200b(8 + 7)\u200b as a product of two factors; view \u200b(8 + 7)\u200b as both a single entity and a sum of two terms."
     },
     "NY-6.EE.2c": {
       "code": "NY-6.EE.2c",
@@ -635,14 +641,16 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Apply and extend previous understandings of arithmetic to algebraic expressions.",
-      "statement": "Evaluate expressions at specific values of their variables. Include expressions that arise from formulas used in real-world problems. Perform arithmetic operations, including those involving whole-number exponents, in the conventional order when there are no parentheses to specify a particular order (Order of Operations). For example, use the formulas V = \u200bs\u200b\u202f3\u200b and A = 6\u200bs\u200b\u202f2\u200b to find the volume and surface area of a cube with sides of length s = 1\u200a/\u200a2.",
+      "statement": "Evaluate expressions given specific values for their variables. Include expressions that arise from formulas in real-world problems. Perform arithmetic operations, including those involving whole-number exponents, in the conventional order (Order of Operations).",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Write, read, and evaluate expressions in which letters stand for numbers.",
+      "courseGuideStatement": "Evaluate expressions at specific values of their variables. Include expressions that arise from formulas used in real-world problems. Perform arithmetic operations, including those involving whole-number exponents, in the conventional order when there are no parentheses to specify a particular order (Order of Operations). For example, use the formulas V = \u200bs\u200b\u202f3\u200b and A = 6\u200bs\u200b\u202f2\u200b to find the volume and surface area of a cube with sides of length s = 1\u200a/\u200a2."
     },
     "NY-6.EE.3": {
       "code": "NY-6.EE.3",
@@ -651,14 +659,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Apply and extend previous understandings of arithmetic to algebraic expressions.",
-      "statement": "Apply the properties of operations to generate equivalent expressions. For example, apply the distributive property to the expression 3\u200b(2 + x)\u200b to produce the equivalent expression 6 + 3x ; apply the distributive property to the expression 24x + 18y to produce the equivalent expression 6\u200b(4x + 3y)\u200b ; apply properties of operations to y + y + y to produce the equivalent expression 3y.",
+      "statement": "Apply the properties of operations to generate equivalent expressions.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Apply the properties of operations to generate equivalent expressions. For example, apply the distributive property to the expression 3\u200b(2 + x)\u200b to produce the equivalent expression 6 + 3x ; apply the distributive property to the expression 24x + 18y to produce the equivalent expression 6\u200b(4x + 3y)\u200b ; apply properties of operations to y + y + y to produce the equivalent expression 3y."
     },
     "NY-6.EE.4": {
       "code": "NY-6.EE.4",
@@ -667,14 +676,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Apply and extend previous understandings of arithmetic to algebraic expressions.",
-      "statement": "Identify when two expressions are equivalent (i.e., when the two expressions name the same number regardless of which value is substituted into them). For example, the expressions y + y + y and 3y are equivalent because they name the same number regardless of which number y stands for.",
+      "statement": "Identify when two expressions are equivalent.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Identify when two expressions are equivalent (i.e., when the two expressions name the same number regardless of which value is substituted into them). For example, the expressions y + y + y and 3y are equivalent because they name the same number regardless of which number y stands for."
     },
     "NY-6.EE.5": {
       "code": "NY-6.EE.5",
@@ -690,7 +700,8 @@
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand solving an equation or inequality as a process of answering a question: which values from a specified set, if any, make the equation or inequality true? Use substitution to determine whether a given number in a specified set makes an equation or inequality true."
     },
     "NY-6.EE.6": {
       "code": "NY-6.EE.6",
@@ -699,14 +710,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Reason about and solve one-variable equations and inequalities.",
-      "statement": "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem; understand that a variable can represent an unknown number, or, depending on the purpose at hand, any number in a specified set.",
+      "statement": "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem. Understand that a variable can represent an unknown number, or, depending on the purpose at hand, any number in a specified set.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use variables to represent numbers and write expressions when solving a real-world or mathematical problem; understand that a variable can represent an unknown number, or, depending on the purpose at hand, any number in a specified set."
     },
     "NY-6.EE.7": {
       "code": "NY-6.EE.7",
@@ -715,14 +727,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Reason about and solve one-variable equations and inequalities.",
-      "statement": "Solve real-world and mathematical problems by writing and solving equations of the form x + p = q and px = q for cases in which p , q and x are all nonnegative rational numbers.",
+      "statement": "Solve real-world and mathematical problems by writing and solving equations of the form x + p = q; x \u2013 p = q; px = q; and x/p = q for cases in which p, q, and x are all nonnegative rational numbers.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Solve real-world and mathematical problems by writing and solving equations of the form x + p = q and px = q for cases in which p , q and x are all nonnegative rational numbers."
     },
     "NY-6.EE.8": {
       "code": "NY-6.EE.8",
@@ -731,14 +744,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Reason about and solve one-variable equations and inequalities.",
-      "statement": "Write an inequality of the form x > c or x < c to represent a constraint or condition in a real-world or mathematical problem. Recognize that inequalities of the form x > c or x < c have infinitely many solutions; represent solutions of such inequalities on number line diagrams.",
+      "statement": "Write an inequality of the form x > c, x \u2265 c, x \u2264 c, or x < c to represent a constraint or condition in a real-world or mathematical problem. Recognize that inequalities of these forms have infinitely many solutions; represent solutions of such inequalities on a number line.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Write an inequality of the form x > c or x < c to represent a constraint or condition in a real-world or mathematical problem. Recognize that inequalities of the form x > c or x < c have infinitely many solutions; represent solutions of such inequalities on number line diagrams."
     },
     "NY-6.EE.9": {
       "code": "NY-6.EE.9",
@@ -747,14 +761,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Represent and analyze quantitative relationships between dependent and independent variables.",
-      "statement": "Use variables to represent two quantities in a real-world problem that change in relationship to one another; write an equation to express one quantity, thought of as the dependent variable, in terms of the other quantity, thought of as the independent variable. Analyze the relationship between the dependent and independent variables using graphs and tables, and relate these to the equation. For example, in a problem involving motion at constant speed, list and graph ordered pairs of distances and times, and write the equation d = 65t to represent the relationship between distance and time.",
+      "statement": "Use variables to represent two quantities in a real-world problem that change in relationship to one another. Given a verbal context and an equation, identify the dependent variable, in terms of the other quantity, thought of as the independent variable. Analyze the relationship between the dependent and independent variables using graphs and tables, and relate these to the equation.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use variables to represent two quantities in a real-world problem that change in relationship to one another; write an equation to express one quantity, thought of as the dependent variable, in terms of the other quantity, thought of as the independent variable. Analyze the relationship between the dependent and independent variables using graphs and tables, and relate these to the equation. For example, in a problem involving motion at constant speed, list and graph ordered pairs of distances and times, and write the equation d = 65t to represent the relationship between distance and time."
     },
     "NY-6.G.1": {
       "code": "NY-6.G.1",
@@ -763,14 +778,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-world and mathematical problems involving area, surface area, and volume.",
-      "statement": "Find the area of right triangles, other triangles, special quadrilaterals, and polygons by composing into rectangles or decomposing into triangles and other shapes; apply these techniques in the context of solving real-world and mathematical problems.",
+      "statement": "Find area of triangles, trapezoids, and other polygons by composing into rectangles or decomposing into triangles and quadrilaterals. Apply these techniques in the context of solving real-world and mathematical problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Find the area of right triangles, other triangles, special quadrilaterals, and polygons by composing into rectangles or decomposing into triangles and other shapes; apply these techniques in the context of solving real-world and mathematical problems."
     },
     "NY-6.G.2": {
       "code": "NY-6.G.2",
@@ -779,14 +795,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-world and mathematical problems involving area, surface area, and volume.",
-      "statement": "Find the volume of a right rectangular prism with fractional edge lengths by packing it with unit cubes of the appropriate unit fraction edge lengths, and show that the volume is the same as would be found by multiplying the edge lengths of the prism. Apply the formulas V = lwh and V = bh to find volumes of right rectangular prisms with fractional edge lengths in the context of solving real-world and mathematical problems.",
+      "statement": "Find volumes of right rectangular prisms with fractional edge lengths in the context of solving real-world and mathematical problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Find the volume of a right rectangular prism with fractional edge lengths by packing it with unit cubes of the appropriate unit fraction edge lengths, and show that the volume is the same as would be found by multiplying the edge lengths of the prism. Apply the formulas V = lwh and V = bh to find volumes of right rectangular prisms with fractional edge lengths in the context of solving real-world and mathematical problems."
     },
     "NY-6.G.3": {
       "code": "NY-6.G.3",
@@ -795,14 +812,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-world and mathematical problems involving area, surface area, and volume.",
-      "statement": "Draw polygons in the coordinate plane given coordinates for the vertices; use coordinates to find the length of a side joining points with the same first coordinate or the same second coordinate. Apply these techniques in the context of solving real-world and mathematical problems.",
+      "statement": "Draw polygons in the coordinate plane given coordinates for the vertices. Use coordinates to find the length of a side joining points with the same first coordinate or the same second coordinate. Apply these techniques in the context of solving real-world and mathematical problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Draw polygons in the coordinate plane given coordinates for the vertices; use coordinates to find the length of a side joining points with the same first coordinate or the same second coordinate. Apply these techniques in the context of solving real-world and mathematical problems."
     },
     "NY-6.G.4": {
       "code": "NY-6.G.4",
@@ -811,14 +829,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-world and mathematical problems involving area, surface area, and volume.",
-      "statement": "Represent three-dimensional figures using nets made up of rectangles and triangles, and use the nets to find the surface area of these figures. Apply these techniques in the context of solving real- world and mathematical problems.",
+      "statement": "Represent three-dimensional figures using nets made up of rectangles and triangles, and use the nets to find the surface area of these figures. Apply these techniques in the context of solving real-world and mathematical problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Represent three-dimensional figures using nets made up of rectangles and triangles, and use the nets to find the surface area of these figures. Apply these techniques in the context of solving real- world and mathematical problems."
     },
     "NY-6.G.5": {
       "code": "NY-6.G.5",
@@ -827,13 +846,14 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-world and mathematical problems involving area, surface area, and volume.",
-      "statement": null,
+      "statement": "Use area and volume models to explain perfect squares and perfect cubes.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-6.NS.1": {
       "code": "NY-6.NS.1",
@@ -842,14 +862,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of multiplication and division to divide fractions by fractions.",
-      "statement": "Interpret and compute quotients of fractions, and solve word problems involving division of fractions by fractions, e.g., by using visual fraction models and equations to represent the problem. For example, create a story context for  (\u202f2 __ 3\u202f) \u00f7 (\u202f3 __ 4\u202f) and use a visual fraction model to show the quotient; use the relationship between multiplication and division to explain that (\u202f2 __ 3\u202f\u200b) \u00f7 (\u202f3 __ 4\u202f\u200b) = \u202f8 __ because \u202f3 __ 4\u202f of \u202f8 __ 9\u202f is \u202f2 __ 3\u202f. (In general,  (\u202fa __ b\u202f)\u200b \u00f7 (\u202fc __ d\u202f)\u200b = \u202fad __ bc\u202f.) How much chocolate will each person get if 3 people share \u202f1 __ 2\u202f lb of chocolate equally? How many \u202f3 __ 4\u202f-cup servings are in \u202f2 __ 3\u202f of a cup of yogurt? How wide is a rectangular strip of land with length \u202f3 __ 4\u202f mi and area \u202f1 __ 2\u202f square mi?",
+      "statement": "Interpret and compute quotients of fractions, and solve word problems involving division of fractions by fractions.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Interpret and compute quotients of fractions, and solve word problems involving division of fractions by fractions, e.g., by using visual fraction models and equations to represent the problem. For example, create a story context for  (\u202f2 __ 3\u202f) \u00f7 (\u202f3 __ 4\u202f) and use a visual fraction model to show the quotient; use the relationship between multiplication and division to explain that (\u202f2 __ 3\u202f\u200b) \u00f7 (\u202f3 __ 4\u202f\u200b) = \u202f8 __ because \u202f3 __ 4\u202f of \u202f8 __ 9\u202f is \u202f2 __ 3\u202f. (In general,  (\u202fa __ b\u202f)\u200b \u00f7 (\u202fc __ d\u202f)\u200b = \u202fad __ bc\u202f.) How much chocolate will each person get if 3 people share \u202f1 __ 2\u202f lb of chocolate equally? How many \u202f3 __ 4\u202f-cup servings are in \u202f2 __ 3\u202f of a cup of yogurt? How wide is a rectangular strip of land with length \u202f3 __ 4\u202f mi and area \u202f1 __ 2\u202f square mi?"
     },
     "NY-6.NS.2": {
       "code": "NY-6.NS.2",
@@ -858,14 +879,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Compute fluently with multi-digit numbers and find common factors and multiples.",
-      "statement": "Fluently divide multi-digit numbers using the standard algorithm.",
+      "statement": "Fluently divide multi-digit numbers using a standard algorithm.",
       "note": "Fluency",
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Fluently divide multi-digit numbers using the standard algorithm."
     },
     "NY-6.NS.3": {
       "code": "NY-6.NS.3",
@@ -874,14 +896,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Compute fluently with multi-digit numbers and find common factors and multiples.",
-      "statement": "Fluently add, subtract, multiply, and divide multi-digit decimals using the standard algorithm for each operation.",
+      "statement": "Fluently add, subtract, multiply, and divide multi-digit decimals using a standard algorithm for each operation.",
       "note": "Fluency",
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Fluently add, subtract, multiply, and divide multi-digit decimals using the standard algorithm for each operation."
     },
     "NY-6.NS.4": {
       "code": "NY-6.NS.4",
@@ -890,14 +913,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Compute fluently with multi-digit numbers and find common factors and multiples.",
-      "statement": "Find the greatest common factor of two whole numbers less than or equal to 100 and the least common multiple of two whole numbers less than or equal to 12. Use the distributive property to express a sum of two whole numbers 1\u2013100 with a common factor as a multiple of a sum of two whole numbers with no common factor. For example, express 36 + 8 as 4\u200b(9 + 2)\u200b.",
+      "statement": "Find the greatest common factor of two whole numbers less than or equal to 100. Use the distributive property to express a sum of two whole numbers 1\u2013100 with a common factor as a multiple of a sum of two whole numbers with no common factor other than 1. Find the least common multiple of two whole numbers less than or equal to 12.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Find the greatest common factor of two whole numbers less than or equal to 100 and the least common multiple of two whole numbers less than or equal to 12. Use the distributive property to express a sum of two whole numbers 1\u2013100 with a common factor as a multiple of a sum of two whole numbers with no common factor. For example, express 36 + 8 as 4\u200b(9 + 2)\u200b."
     },
     "NY-6.NS.5": {
       "code": "NY-6.NS.5",
@@ -906,14 +930,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Understand that positive and negative numbers are used together to describe quantities having opposite directions or values (e.g., temperature above/below zero, elevation above/below sea level, credits/debits, positive/negative electric charge); use positive and negative numbers to represent quantities in real-world contexts, explaining the meaning of 0 in each situation.",
+      "statement": "Understand that positive and negative numbers are used together to describe quantities having opposite directions or values. Use positive and negative numbers to represent quantities in real-world contexts, explaining the meaning of 0 in each situation.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that positive and negative numbers are used together to describe quantities having opposite directions or values (e.g., temperature above/below zero, elevation above/below sea level, credits/debits, positive/negative electric charge); use positive and negative numbers to represent quantities in real-world contexts, explaining the meaning of 0 in each situation."
     },
     "NY-6.NS.6a": {
       "code": "NY-6.NS.6a",
@@ -922,14 +947,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Recognize opposite signs of numbers as indicating locations on opposite sides of 0 on the number line; recognize that the opposite of the opposite of a number is the number itself, e.g., -(-3) = 3 , and that 0 is its own opposite.",
+      "statement": "Recognize opposite signs of numbers as indicating locations on opposite sides of 0 on the number line. Recognize that the opposite of the opposite of a number is the number itself, and that 0 is its own opposite.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Understand a rational number as a point on the number line. Use number lines and coordinate axes to represent points on a number line and in the coordinate plane with negative number coordinates.",
+      "courseGuideStatement": "Recognize opposite signs of numbers as indicating locations on opposite sides of 0 on the number line; recognize that the opposite of the opposite of a number is the number itself, e.g., -(-3) = 3 , and that 0 is its own opposite."
     },
     "NY-6.NS.6b": {
       "code": "NY-6.NS.6b",
@@ -938,14 +965,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Understand signs of numbers in ordered pairs as indicating locations in quadrants of the coordinate plane; recognize that when two ordered pairs differ only by signs, the locations of the points are related by reflections across one or both axes.",
+      "statement": "Understand signs of numbers in ordered pairs as indicating locations in quadrants of the coordinate plane. Recognize that when two ordered pairs differ only by signs, the locations of the points are related by reflections across one or both axes.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Understand a rational number as a point on the number line. Use number lines and coordinate axes to represent points on a number line and in the coordinate plane with negative number coordinates.",
+      "courseGuideStatement": "Understand signs of numbers in ordered pairs as indicating locations in quadrants of the coordinate plane; recognize that when two ordered pairs differ only by signs, the locations of the points are related by reflections across one or both axes."
     },
     "NY-6.NS.6c": {
       "code": "NY-6.NS.6c",
@@ -954,14 +983,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Find and position integers and other rational numbers on a horizontal or vertical number line diagram; find and position pairs of integers and other rational numbers on a coordinate plane.",
+      "statement": "Find and position integers and other rational numbers on a horizontal or vertical number line. Find and position pairs of integers and other rational numbers on a coordinate plane.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Understand a rational number as a point on the number line. Use number lines and coordinate axes to represent points on a number line and in the coordinate plane with negative number coordinates.",
+      "courseGuideStatement": "Find and position integers and other rational numbers on a horizontal or vertical number line diagram; find and position pairs of integers and other rational numbers on a coordinate plane."
     },
     "NY-6.NS.7a": {
       "code": "NY-6.NS.7a",
@@ -970,14 +1001,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Interpret statements of inequality as statements about the relative position of two numbers on a number line diagram. For example, interpret  -3 > -\u200a7 as a statement that  -\u200a3 is located to the right of -\u200a7 on a number line oriented from left to right.",
+      "statement": "Interpret statements of inequality as statements about the relative position of two numbers on a number line.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Understand ordering and absolute value of rational numbers.",
+      "courseGuideStatement": "Interpret statements of inequality as statements about the relative position of two numbers on a number line diagram. For example, interpret  -3 > -\u200a7 as a statement that  -\u200a3 is located to the right of -\u200a7 on a number line oriented from left to right."
     },
     "NY-6.NS.7b": {
       "code": "NY-6.NS.7b",
@@ -986,14 +1019,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Write, interpret, and explain statements of order for rational numbers in real-world contexts. For example, write -3 \u00b0C > -7 \u00b0C to express the fact that -3 \u00b0C is warmer than -7 \u00b0C.",
+      "statement": "Write, interpret, and explain statements of order for rational numbers in real-world contexts.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Understand ordering and absolute value of rational numbers.",
+      "courseGuideStatement": "Write, interpret, and explain statements of order for rational numbers in real-world contexts. For example, write -3 \u00b0C > -7 \u00b0C to express the fact that -3 \u00b0C is warmer than -7 \u00b0C."
     },
     "NY-6.NS.7c": {
       "code": "NY-6.NS.7c",
@@ -1002,14 +1037,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Understand the absolute value of a rational number as its distance from 0 on the number line; interpret absolute value as magnitude for a positive or negative quantity in a real-world situation. For example, for an account balance of -30 dollars, write \u200b|-\u200a30|\u200b = 30 to describe the size of the debt in dollars.",
+      "statement": "Understand the absolute value of a rational number as its distance from 0 on the number line. Interpret absolute value as magnitude for a positive or negative quantity in a real-world situation.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Understand ordering and absolute value of rational numbers.",
+      "courseGuideStatement": "Understand the absolute value of a rational number as its distance from 0 on the number line; interpret absolute value as magnitude for a positive or negative quantity in a real-world situation. For example, for an account balance of -30 dollars, write \u200b|-\u200a30|\u200b = 30 to describe the size of the debt in dollars."
     },
     "NY-6.NS.7d": {
       "code": "NY-6.NS.7d",
@@ -1018,14 +1055,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Distinguish comparisons of absolute value from statements about order. For example, recognize that an account balance less than -30 dollars represents a debt greater than 30 dollars.",
+      "statement": "Distinguish comparisons of absolute value from statements about order.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Understand ordering and absolute value of rational numbers.",
+      "courseGuideStatement": "Distinguish comparisons of absolute value from statements about order. For example, recognize that an account balance less than -30 dollars represents a debt greater than 30 dollars."
     },
     "NY-6.NS.8": {
       "code": "NY-6.NS.8",
@@ -1034,14 +1073,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of numbers to the system of rational numbers.",
-      "statement": "Solve real-world and mathematical problems by graphing points in all four quadrants of the coordinate plane. Include use of coordinates and absolute value to find distances between points with the same first coordinate or the same second coordinate.",
+      "statement": "Solve real-world and mathematical problems by graphing points on a coordinate plane. Include use of coordinates and absolute value to find distances between points with the same first coordinate or the same second coordinate.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Solve real-world and mathematical problems by graphing points in all four quadrants of the coordinate plane. Include use of coordinates and absolute value to find distances between points with the same first coordinate or the same second coordinate."
     },
     "NY-6.RP.1": {
       "code": "NY-6.RP.1",
@@ -1050,14 +1090,15 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Understand ratio concepts and use ratio reasoning to solve problems.",
-      "statement": "Understand the concept of a ratio and use ratio language to describe a ratio relationship between two quantities. For example, \u201cThe ratio of wings to beaks in the bird house at the zoo was 2\u2009:\u20091 , because for every 2 wings there was 1 beak.\u201d \u201cFor every vote candidate A received, candidate C received nearly three votes.\u201d",
+      "statement": "Understand the concept of a ratio and use ratio language to describe a ratio relationship between two quantities.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand the concept of a ratio and use ratio language to describe a ratio relationship between two quantities. For example, \u201cThe ratio of wings to beaks in the bird house at the zoo was 2\u2009:\u20091 , because for every 2 wings there was 1 beak.\u201d \u201cFor every vote candidate A received, candidate C received nearly three votes.\u201d"
     },
     "NY-6.RP.2": {
       "code": "NY-6.RP.2",
@@ -1066,14 +1107,15 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Understand ratio concepts and use ratio reasoning to solve problems.",
-      "statement": "Understand the concept of a unit rate a\u200a/\u200ab associated with a ratio a\u2009:\u2009b with b \u2260 0 , and use rate language in the context of a ratio relationship. Expectations for unit rates in this grade are limited to non-complex fractions.",
+      "statement": "Understand the concept of a unit rate a/b associated with a ratio a:b with b \u2260 0 (b not equal to zero), and use rate language in the context of a ratio relationship.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand the concept of a unit rate a\u200a/\u200ab associated with a ratio a\u2009:\u2009b with b \u2260 0 , and use rate language in the context of a ratio relationship. Expectations for unit rates in this grade are limited to non-complex fractions."
     },
     "NY-6.RP.3a": {
       "code": "NY-6.RP.3a",
@@ -1089,7 +1131,9 @@
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Use ratio and rate reasoning to solve real-world and mathematical problems.",
+      "courseGuideStatement": "Make tables of equivalent ratios relating quantities with whole-number measurements, find missing values in the tables, and plot the pairs of values on the coordinate plane. Use tables to compare ratios."
     },
     "NY-6.RP.3b": {
       "code": "NY-6.RP.3b",
@@ -1098,14 +1142,16 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Understand ratio concepts and use ratio reasoning to solve problems.",
-      "statement": "Solve unit rate problems including those involving unit pricing and constant speed. For example, if it took 7 hours to mow 4 lawns, then at that rate, how many lawns could be mowed in 35 hours? At what rate were lawns being mowed?",
+      "statement": "Solve unit rate problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Use ratio and rate reasoning to solve real-world and mathematical problems.",
+      "courseGuideStatement": "Solve unit rate problems including those involving unit pricing and constant speed. For example, if it took 7 hours to mow 4 lawns, then at that rate, how many lawns could be mowed in 35 hours? At what rate were lawns being mowed?"
     },
     "NY-6.RP.3c": {
       "code": "NY-6.RP.3c",
@@ -1114,14 +1160,16 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Understand ratio concepts and use ratio reasoning to solve problems.",
-      "statement": "Find a percent of a quantity as a rate per 100 (e.g., 30% of a quantity means 30\u200a/\u200a100 times the quantity); solve problems involving finding the whole, given  a part and the percent.",
+      "statement": "Find a percent of a quantity as a rate per 100. Solve problems that involve finding the whole given a part and the percent, and finding a part of a whole given the percent.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Use ratio and rate reasoning to solve real-world and mathematical problems.",
+      "courseGuideStatement": "Find a percent of a quantity as a rate per 100 (e.g., 30% of a quantity means 30\u200a/\u200a100 times the quantity); solve problems involving finding the whole, given  a part and the percent."
     },
     "NY-6.RP.3d": {
       "code": "NY-6.RP.3d",
@@ -1137,7 +1185,9 @@
       "assessedOnGrades": [
         6
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Use ratio and rate reasoning to solve real-world and mathematical problems.",
+      "courseGuideStatement": "Use ratio reasoning to convert measurement units; manipulate and transform units appropriately when multiplying or dividing quantities."
     },
     "NY-6.SP.1a": {
       "code": "NY-6.SP.1a",
@@ -1146,14 +1196,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Develop understanding of statistical variability.",
-      "statement": "Recognize a statistical question as one that anticipates variability in the data related to the question and accounts for it in the answers. For example, \u201cHow old am I?\u201d is not a statistical question, but \u201cHow old are the students in my school?\u201d is a statistical question because one anticipates variability in students\u2019 ages.",
+      "statement": "Recognize that a statistical question is one that anticipates variability in the data related to the question and accounts for it in the answers.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Recognize a statistical question as one that anticipates variability in the data related to the question and accounts for it in the answers. For example, \u201cHow old am I?\u201d is not a statistical question, but \u201cHow old are the students in my school?\u201d is a statistical question because one anticipates variability in students\u2019 ages."
     },
     "NY-6.SP.1b": {
       "code": "NY-6.SP.1b",
@@ -1162,14 +1213,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Develop understanding of statistical variability.",
-      "statement": "Understand that statistics can be used to gain information about a population by examining a sample of the population; generalizations about a population from a sample are valid only if the sample is representative of that population. Understand that random sampling tends to produce representative samples and support valid inferences.",
+      "statement": "Understand that statistics can be used to gain information about a population by examining a sample of the population; generalizations about a population from a sample are valid only if the sample is representative of that population.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that statistics can be used to gain information about a population by examining a sample of the population; generalizations about a population from a sample are valid only if the sample is representative of that population. Understand that random sampling tends to produce representative samples and support valid inferences."
     },
     "NY-6.SP.1c": {
       "code": "NY-6.SP.1c",
@@ -1178,14 +1230,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Develop understanding of statistical variability.",
-      "statement": "Use data from a random sample to draw inferences about a population with an unknown characteristic of interest. Generate multiple samples (or simulated samples) of the same size to gauge the variation in estimates or predictions. For example, estimate the mean word length in a book by randomly sampling words from the book; predict the winner of a school election based on randomly sampled survey data. Gauge how far off the estimate or prediction might be.",
+      "statement": "Understand that the method and sample size used to collect data for a particular question is intended to reduce the difference between a population and a sample taken from the population so valid inferences can be drawn about the population. Generate multiple samples (or simulated samples) of the same size to recognize the variation in estimates or predictions.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use data from a random sample to draw inferences about a population with an unknown characteristic of interest. Generate multiple samples (or simulated samples) of the same size to gauge the variation in estimates or predictions. For example, estimate the mean word length in a book by randomly sampling words from the book; predict the winner of a school election based on randomly sampled survey data. Gauge how far off the estimate or prediction might be."
     },
     "NY-6.SP.2": {
       "code": "NY-6.SP.2",
@@ -1194,14 +1247,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Develop understanding of statistical variability.",
-      "statement": "Understand that a set of data collected to answer a statistical question has a distribution which can be described by its center, spread, and overall shape.",
+      "statement": "Understand that a set of quantitative data collected to answer a statistical question has a distribution which can be described by its center, spread, and overall shape.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that a set of data collected to answer a statistical question has a distribution which can be described by its center, spread, and overall shape."
     },
     "NY-6.SP.3": {
       "code": "NY-6.SP.3",
@@ -1210,14 +1264,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Develop understanding of statistical variability.",
-      "statement": "Recognize that a measure of center for a numerical data set summarizes all of its values with a single number, while a measure of variation describes how its values vary with a single number.",
+      "statement": "Recognize that a measure of center for a quantitative data set summarizes all of its values with a single number while a measure of variation describes how its values vary with a single number.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Recognize that a measure of center for a numerical data set summarizes all of its values with a single number, while a measure of variation describes how its values vary with a single number."
     },
     "NY-6.SP.4": {
       "code": "NY-6.SP.4",
@@ -1226,14 +1281,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Summarize and describe distributions.",
-      "statement": "Display numerical data in plots on a number line, including dot plots, histograms, and box plots.",
+      "statement": "Display quantitative data in plots on a number line, including dot plots, and histograms.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Display numerical data in plots on a number line, including dot plots, histograms, and box plots."
     },
     "NY-6.SP.5a": {
       "code": "NY-6.SP.5a",
@@ -1242,14 +1298,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Summarize and describe distributions.",
-      "statement": "Reporting the number of observations.",
+      "statement": "Report the number of observations.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Summarize quantitative data sets in relation to their context.",
+      "courseGuideStatement": "Reporting the number of observations."
     },
     "NY-6.SP.5b": {
       "code": "NY-6.SP.5b",
@@ -1258,14 +1316,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Summarize and describe distributions.",
-      "statement": "Describing the nature of the attribute under investigation, including how it was measured and its units of measurement.",
+      "statement": "Describe the nature of the attribute under investigation, including how it was measured and its units of measurement.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Summarize quantitative data sets in relation to their context.",
+      "courseGuideStatement": "Describing the nature of the attribute under investigation, including how it was measured and its units of measurement."
     },
     "NY-6.SP.5c": {
       "code": "NY-6.SP.5c",
@@ -1274,14 +1334,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Summarize and describe distributions.",
-      "statement": "Giving quantitative measures of center (median and/or mean) and variability (interquartile range and/or mean absolute deviation), as well as describing any overall pattern and any striking deviations from the overall pattern with reference to the context in which the data were gathered.",
+      "statement": "Calculate range and measures of center, as well as describe any overall pattern and any striking deviations from the overall pattern with reference to the context in which the data were gathered.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Summarize quantitative data sets in relation to their context.",
+      "courseGuideStatement": "Giving quantitative measures of center (median and/or mean) and variability (interquartile range and/or mean absolute deviation), as well as describing any overall pattern and any striking deviations from the overall pattern with reference to the context in which the data were gathered."
     },
     "NY-6.SP.5d": {
       "code": "NY-6.SP.5d",
@@ -1290,14 +1352,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Summarize and describe distributions.",
-      "statement": "Relating the choice of measures of center and variability to the shape of the data distribution and the context in which the data were gathered.",
+      "statement": "Relate the range and the choice of measures of center to the shape of the data distribution and the context in which the data were gathered.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Summarize quantitative data sets in relation to their context.",
+      "courseGuideStatement": "Relating the choice of measures of center and variability to the shape of the data distribution and the context in which the data were gathered."
     },
     "NY-6.SP.6": {
       "code": "NY-6.SP.6",
@@ -1306,14 +1370,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate chance processes and develop, use, and evaluate probability models.",
-      "statement": "Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around 1/2 indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event.",
+      "statement": "Understand that the probability of a chance event is a number between 0 and 1 inclusive, that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around \u00bd indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around 1/2 indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event."
     },
     "NY-6.SP.7": {
       "code": "NY-6.SP.7",
@@ -1322,14 +1387,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate chance processes and develop, use, and evaluate probability models.",
-      "statement": "Approximate the probability of a chance event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. For example, when rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times.",
+      "statement": "Approximate the probability of a simple event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Approximate the probability of a chance event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. For example, when rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times."
     },
     "NY-6.SP.8a": {
       "code": "NY-6.SP.8a",
@@ -1338,14 +1404,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate chance processes and develop, use, and evaluate probability models.",
-      "statement": "Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of events. For example, if a student is selected at random from a class, find the probability that Jane will be selected and the probability that a girl will be selected.",
+      "statement": "Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of simple events.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Develop a probability model and use it to find probabilities of simple events. Compare probabilities from a model to observed frequencies; if the agreement is not good, explain possible sources of the discrepancy.",
+      "courseGuideStatement": "Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of events. For example, if a student is selected at random from a class, find the probability that Jane will be selected and the probability that a girl will be selected."
     },
     "NY-6.SP.8b": {
       "code": "NY-6.SP.8b",
@@ -1354,14 +1422,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate chance processes and develop, use, and evaluate probability models.",
-      "statement": "Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process. For example, find the approximate probability that a spinning penny will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the spinning penny appear to be equally likely based on the observed frequencies?",
+      "statement": "Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process.",
       "note": null,
       "postTest": true,
       "testedInGrade": 7,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Develop a probability model and use it to find probabilities of simple events. Compare probabilities from a model to observed frequencies; if the agreement is not good, explain possible sources of the discrepancy.",
+      "courseGuideStatement": "Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process. For example, find the approximate probability that a spinning penny will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the spinning penny appear to be equally likely based on the observed frequencies?"
     },
     "NY-7.EE.1": {
       "code": "NY-7.EE.1",
@@ -1370,14 +1440,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Use properties of operations to generate equivalent expressions.",
-      "statement": "Apply properties of operations as strategies to add, subtract, factor, and expand linear expressions with rational coefficients.",
+      "statement": "Add, subtract, factor, and expand linear expressions with rational coefficients by applying the properties of operations.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Apply properties of operations as strategies to add, subtract, factor, and expand linear expressions with rational coefficients."
     },
     "NY-7.EE.2": {
       "code": "NY-7.EE.2",
@@ -1386,14 +1457,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Use properties of operations to generate equivalent expressions.",
-      "statement": "Understand that rewriting an expression in different forms in a problem context can shed light on the problem and how the quantities in it are related. For example, a + 0.05a = 1.05a means that \u201cincrease by 5%\u201d is the same as \u201cmultiply by 1.05.\u201d",
+      "statement": "Understand that rewriting an expression in different forms in real-world and mathematical problems can reveal and explain how the quantities are related.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that rewriting an expression in different forms in a problem context can shed light on the problem and how the quantities in it are related. For example, a + 0.05a = 1.05a means that \u201cincrease by 5%\u201d is the same as \u201cmultiply by 1.05.\u201d"
     },
     "NY-7.EE.3": {
       "code": "NY-7.EE.3",
@@ -1402,14 +1474,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Solve real-life and mathematical problems using numerical and algebraic expressions, equations, and inequalities.",
-      "statement": "Solve multi-step real-life and mathematical problems posed with positive and negative rational numbers in any form (whole numbers, fractions, and decimals), using tools strategically. Apply properties of operations to calculate with numbers in any form; convert between forms as appropriate; and assess the reasonableness of answers using mental computation and estimation strategies.",
+      "statement": "Solve multi-step real-world and mathematical problems posed with positive and negative rational numbers in any form (whole numbers, fractions, and decimals), using tools strategically. Apply properties of operations to calculate with numbers in any form; convert between forms as appropriate. Assess the reasonableness of answers using mental computation and estimation strategies.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Solve multi-step real-life and mathematical problems posed with positive and negative rational numbers in any form (whole numbers, fractions, and decimals), using tools strategically. Apply properties of operations to calculate with numbers in any form; convert between forms as appropriate; and assess the reasonableness of answers using mental computation and estimation strategies."
     },
     "NY-7.EE.4a": {
       "code": "NY-7.EE.4a",
@@ -1418,14 +1491,16 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Solve real-life and mathematical problems using numerical and algebraic expressions, equations, and inequalities.",
-      "statement": "Solve word problems leading to equations of the form px + q = r and p\u200b(x + q)\u200b = r , where p , q , and r are specific rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach. For example, the perimeter of a rectangle is 54 cm. Its length is 6 cm. What is its width?",
+      "statement": "Solve word problems leading to equations of the form px + q = r and p(x + q) = r, where p, q, and r are rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach.",
       "note": "Fluency",
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Use variables to represent quantities in a real-world or mathematical problem, and construct simple equations and inequalities to solve problems by reasoning about the quantities.",
+      "courseGuideStatement": "Solve word problems leading to equations of the form px + q = r and p\u200b(x + q)\u200b = r , where p , q , and r are specific rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach. For example, the perimeter of a rectangle is 54 cm. Its length is 6 cm. What is its width?"
     },
     "NY-7.EE.4b": {
       "code": "NY-7.EE.4b",
@@ -1434,14 +1509,16 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Solve real-life and mathematical problems using numerical and algebraic expressions, equations, and inequalities.",
-      "statement": "Solve word problems leading to inequalities of the form px + q > r or px + q < r , where p , q , and r are specific rational numbers. Graph the solution set of the inequality and interpret it in the context of the problem.",
+      "statement": "Solve word problems leading to inequalities of the form px + q > r, px + q \u2265 r, px + q \u2264 r, or px + q < r, where p, q, and r are rational numbers. Graph the solution set of the inequality on the number line and interpret it in the context of the problem.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Use variables to represent quantities in a real-world or mathematical problem, and construct simple equations and inequalities to solve problems by reasoning about the quantities.",
+      "courseGuideStatement": "Solve word problems leading to inequalities of the form px + q > r or px + q < r , where p , q , and r are specific rational numbers. Graph the solution set of the inequality and interpret it in the context of the problem."
     },
     "NY-7.G.1": {
       "code": "NY-7.G.1",
@@ -1457,7 +1534,8 @@
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Solve problems involving scale drawings of geometric figures, including computing actual lengths and areas from a scale drawing and reproducing a scale drawing at a different scale."
     },
     "NY-7.G.2": {
       "code": "NY-7.G.2",
@@ -1466,14 +1544,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Draw, construct, and describe geometrical figures and describe the relationships between them.",
-      "statement": "Draw (freehand, with ruler and protractor, and with technology) geometric shapes with given conditions. Focus on constructing triangles from three measures of angles or sides, noticing when the conditions determine a unique triangle, more than one triangle, or no triangle.",
+      "statement": "Draw triangles when given measures of angles and/or sides, noticing when the conditions determine a unique triangle, more than one triangle, or no triangle.",
       "note": null,
       "postTest": true,
       "testedInGrade": 8,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Draw (freehand, with ruler and protractor, and with technology) geometric shapes with given conditions. Focus on constructing triangles from three measures of angles or sides, noticing when the conditions determine a unique triangle, more than one triangle, or no triangle."
     },
     "NY-7.G.3": {
       "code": "NY-7.G.3",
@@ -1482,14 +1561,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Draw, construct, and describe geometrical figures and describe the relationships between them.",
-      "statement": "Describe the two-dimensional figures that result from slicing three-dimensional figures, as in plane sections of right rectangular prisms and right rectangular pyramids.",
+      "statement": "Describe the two-dimensional shapes that result from slicing three-dimensional solids parallel or perpendicular to the base.",
       "note": null,
       "postTest": true,
       "testedInGrade": 8,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Describe the two-dimensional figures that result from slicing three-dimensional figures, as in plane sections of right rectangular prisms and right rectangular pyramids."
     },
     "NY-7.G.4": {
       "code": "NY-7.G.4",
@@ -1498,14 +1578,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-life and mathematical problems involving angle measure, area, surface area, and volume.",
-      "statement": "Know the formulas for the area and circumference of a circle and use them to solve problems; give an informal derivation of the relationship between the circumference and area of a circle.",
+      "statement": "Apply the formulas for the area and circumference of a circle to solve problems.",
       "note": null,
       "postTest": true,
       "testedInGrade": 8,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Know the formulas for the area and circumference of a circle and use them to solve problems; give an informal derivation of the relationship between the circumference and area of a circle."
     },
     "NY-7.G.5": {
       "code": "NY-7.G.5",
@@ -1521,7 +1602,8 @@
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use facts about supplementary, complementary, vertical, and adjacent angles in a multi-step problem to write and solve simple equations for an unknown angle in a figure."
     },
     "NY-7.G.6": {
       "code": "NY-7.G.6",
@@ -1530,14 +1612,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-life and mathematical problems involving angle measure, area, surface area, and volume.",
-      "statement": "Solve real-world and mathematical problems involving area, volume and surface area of two- and three-dimensional objects composed of triangles, quadrilaterals, polygons, cubes, and right prisms.",
+      "statement": "Solve real-world and mathematical problems involving area of two-dimensional objects composed of triangles and trapezoids. Solve surface area problems involving right prisms and right pyramids composed of triangles and trapezoids. Find the volume of right triangular prisms, and solve volume problems involving three-dimensional objects composed of right rectangular prisms.",
       "note": null,
       "postTest": true,
       "testedInGrade": 8,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Solve real-world and mathematical problems involving area, volume and surface area of two- and three-dimensional objects composed of triangles, quadrilaterals, polygons, cubes, and right prisms."
     },
     "NY-7.NS.1a": {
       "code": "NY-7.NS.1a",
@@ -1546,14 +1629,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
-      "statement": "Describe situations in which opposite quantities combine to make 0. For example, a hydrogen atom has 0 charge because its two constituents are oppositely charged.",
+      "statement": "Describe situations in which opposite quantities combine to make 0.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of addition and subtraction to add and subtract rational numbers. Represent addition and subtraction on a horizontal or vertical number line.",
+      "courseGuideStatement": "Describe situations in which opposite quantities combine to make 0. For example, a hydrogen atom has 0 charge because its two constituents are oppositely charged."
     },
     "NY-7.NS.1b": {
       "code": "NY-7.NS.1b",
@@ -1562,14 +1647,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
-      "statement": "Understand p + q as the number located a distance \u200b|q|\u200b from p , in the positive or negative direction depending on whether q is positive or negative. Show that a number and its opposite have a sum of 0 (are additive inverses). Interpret sums of rational numbers by describing real-world contexts.",
+      "statement": "Understand addition of rational numbers; p + q is the number located a distance |q| from p, in the positive or negative direction depending on whether q is positive or negative. Show that a number and its opposite have a sum of 0 (are additive inverses). Interpret sums of rational numbers by describing real-world contexts.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of addition and subtraction to add and subtract rational numbers. Represent addition and subtraction on a horizontal or vertical number line.",
+      "courseGuideStatement": "Understand p + q as the number located a distance \u200b|q|\u200b from p , in the positive or negative direction depending on whether q is positive or negative. Show that a number and its opposite have a sum of 0 (are additive inverses). Interpret sums of rational numbers by describing real-world contexts."
     },
     "NY-7.NS.1c": {
       "code": "NY-7.NS.1c",
@@ -1578,14 +1665,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
-      "statement": "Understand subtraction of rational numbers as adding the additive inverse, p \u2212 q = p + \u200b(-\u200aq)\u200b. Show that the distance between two rational numbers on the number line is the absolute value of their difference, and apply this principle in real-world contexts.",
+      "statement": "Understand subtraction of rational numbers as adding the additive inverse, p \u2013 q = p + (\u2013q). Show that the distance between two rational numbers on the number line is the absolute value of their difference, and apply this principle in real-world contexts.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of addition and subtraction to add and subtract rational numbers. Represent addition and subtraction on a horizontal or vertical number line.",
+      "courseGuideStatement": "Understand subtraction of rational numbers as adding the additive inverse, p \u2212 q = p + \u200b(-\u200aq)\u200b. Show that the distance between two rational numbers on the number line is the absolute value of their difference, and apply this principle in real-world contexts."
     },
     "NY-7.NS.1d": {
       "code": "NY-7.NS.1d",
@@ -1601,7 +1690,9 @@
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of addition and subtraction to add and subtract rational numbers. Represent addition and subtraction on a horizontal or vertical number line.",
+      "courseGuideStatement": "Apply properties of operations as strategies to add and subtract rational numbers."
     },
     "NY-7.NS.2a": {
       "code": "NY-7.NS.2a",
@@ -1610,14 +1701,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
-      "statement": "Understand that multiplication is extended from fractions to rational numbers by requiring that operations continue to satisfy the properties of operations, particularly the distributive property, leading to products such as \u200b(-\u200a1)\u200b(-\u200a1)\u200b = 1 and the rules for multiplying signed numbers. Interpret products of rational numbers by describing real-world contexts.",
+      "statement": "Understand that multiplication is extended from fractions to rational numbers by requiring that operations continue to satisfy the properties of operations, particularly the distributive property, leading to products such as (\u20131)(\u20131) = 1 and the rules for multiplying signed numbers. Interpret products of rational numbers by describing real-world contexts.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of multiplication and division and of fractions to multiply and divide rational numbers.",
+      "courseGuideStatement": "Understand that multiplication is extended from fractions to rational numbers by requiring that operations continue to satisfy the properties of operations, particularly the distributive property, leading to products such as \u200b(-\u200a1)\u200b(-\u200a1)\u200b = 1 and the rules for multiplying signed numbers. Interpret products of rational numbers by describing real-world contexts."
     },
     "NY-7.NS.2b": {
       "code": "NY-7.NS.2b",
@@ -1626,14 +1719,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
-      "statement": "Understand that integers can be divided, provided that the divisor is not zero, and every quotient of integers (with non-zero divisor) is a rational number. If \u200bp\u200b and \u200bq\u200b are integers, then -\u200a(p\u200a/\u200aq) = (-\u200ap)/\u200aq = p\u200a/(-\u200aq). Interpret quotients of rational numbers by describing real-world contexts.",
+      "statement": "Understand that integers can be divided, provided that the divisor is not zero, and every quotient of integers (with non-zero divisor) is a rational number. If p and q are integers, then \u2013(p/q) = (\u2212p)/q = p/(\u2212q). Interpret quotients of rational numbers by describing real-world contexts.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of multiplication and division and of fractions to multiply and divide rational numbers.",
+      "courseGuideStatement": "Understand that integers can be divided, provided that the divisor is not zero, and every quotient of integers (with non-zero divisor) is a rational number. If \u200bp\u200b and \u200bq\u200b are integers, then -\u200a(p\u200a/\u200aq) = (-\u200ap)/\u200aq = p\u200a/(-\u200aq). Interpret quotients of rational numbers by describing real-world contexts."
     },
     "NY-7.NS.2c": {
       "code": "NY-7.NS.2c",
@@ -1649,7 +1744,9 @@
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of multiplication and division and of fractions to multiply and divide rational numbers.",
+      "courseGuideStatement": "Apply properties of operations as strategies to multiply and divide rational numbers."
     },
     "NY-7.NS.2d": {
       "code": "NY-7.NS.2d",
@@ -1658,14 +1755,16 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
-      "statement": "Convert a rational number to a decimal using long division; know that the decimal form of a rational number terminates in 0s or eventually repeats.",
+      "statement": "Convert a fraction to a decimal using long division; know that the decimal form of a rational number terminates in 0s or eventually repeats.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of multiplication and division and of fractions to multiply and divide rational numbers.",
+      "courseGuideStatement": "Convert a rational number to a decimal using long division; know that the decimal form of a rational number terminates in 0s or eventually repeats."
     },
     "NY-7.NS.3": {
       "code": "NY-7.NS.3",
@@ -1674,14 +1773,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
-      "statement": "Solve real-world and mathematical problems involving the four operations with rational numbers. Computations with rational numbers extend the rules for manipulating fractions to complex fractions.",
+      "statement": "Solve real-world and mathematical problems involving the four operations with rational numbers.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Solve real-world and mathematical problems involving the four operations with rational numbers. Computations with rational numbers extend the rules for manipulating fractions to complex fractions."
     },
     "NY-7.RP.1": {
       "code": "NY-7.RP.1",
@@ -1690,14 +1790,15 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Analyze proportional relationships and use them to solve real-world and mathematical problems.",
-      "statement": "Compute unit rates associated with ratios of fractions, including ratios of lengths, areas and other quantities measured in like or different units. For example, if a person walks  \u202f1 __ mile in each  \u202f1 __ hour, compute the unit rate as the complex fraction \u200b\u202f1 __ \u200b __ \u200b\u202f1 __ \u200b miles per hour, equivalently 2 miles per hour.",
+      "statement": "Compute unit rates associated with ratios of fractions.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Compute unit rates associated with ratios of fractions, including ratios of lengths, areas and other quantities measured in like or different units. For example, if a person walks  \u202f1 __ mile in each  \u202f1 __ hour, compute the unit rate as the complex fraction \u200b\u202f1 __ \u200b __ \u200b\u202f1 __ \u200b miles per hour, equivalently 2 miles per hour."
     },
     "NY-7.RP.2a": {
       "code": "NY-7.RP.2a",
@@ -1706,14 +1807,16 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Analyze proportional relationships and use them to solve real-world and mathematical problems.",
-      "statement": "Decide whether two quantities are in a proportional relationship, e.g., by testing for equivalent ratios in a table or graphing on a coordinate plane and observing whether the graph is a straight line through the origin.",
+      "statement": "Decide whether two quantities are in a proportional relationship.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Recognize and represent proportional relationships between quantities.",
+      "courseGuideStatement": "Decide whether two quantities are in a proportional relationship, e.g., by testing for equivalent ratios in a table or graphing on a coordinate plane and observing whether the graph is a straight line through the origin."
     },
     "NY-7.RP.2b": {
       "code": "NY-7.RP.2b",
@@ -1729,7 +1832,9 @@
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Recognize and represent proportional relationships between quantities.",
+      "courseGuideStatement": "Identify the constant of proportionality (unit rate) in tables, graphs, equations, diagrams, and verbal descriptions of proportional relationships."
     },
     "NY-7.RP.2c": {
       "code": "NY-7.RP.2c",
@@ -1738,14 +1843,16 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Analyze proportional relationships and use them to solve real-world and mathematical problems.",
-      "statement": "Represent proportional relationships by equations. For example, if total cost t is proportional to the number n of items purchased at a constant price p , the relationship between the total cost and the number of items can be expressed as t = pn.",
+      "statement": "Represent a proportional relationship using an equation.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Recognize and represent proportional relationships between quantities.",
+      "courseGuideStatement": "Represent proportional relationships by equations. For example, if total cost t is proportional to the number n of items purchased at a constant price p , the relationship between the total cost and the number of items can be expressed as t = pn."
     },
     "NY-7.RP.2d": {
       "code": "NY-7.RP.2d",
@@ -1754,14 +1861,16 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Analyze proportional relationships and use them to solve real-world and mathematical problems.",
-      "statement": "Explain what a point \u200b(x, y)\u200b on the graph of a proportional relationship means in terms of the situation, with special attention to the points \u200b(0, 0)\u200b and \u200b(1, r)\u200b where r is the unit rate.",
+      "statement": "Explain what a point (x, y) on the graph of a proportional relationship means in terms of the situation, with special attention to the points (0, 0) and (1, r) where r is the unit rate.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Recognize and represent proportional relationships between quantities.",
+      "courseGuideStatement": "Explain what a point \u200b(x, y)\u200b on the graph of a proportional relationship means in terms of the situation, with special attention to the points \u200b(0, 0)\u200b and \u200b(1, r)\u200b where r is the unit rate."
     },
     "NY-7.RP.3": {
       "code": "NY-7.RP.3",
@@ -1770,14 +1879,15 @@
       "domainName": "Ratios and Proportional Relationships",
       "domainNameInGuide": "Ratios and Proportional Relationships",
       "clusterText": "Analyze proportional relationships and use them to solve real-world and mathematical problems.",
-      "statement": "Use proportional relationships to solve mul tistep ratio and percent problems. Examples: simple interest, tax, markups and markdowns, gratuities and commissions, fees, percent increase and decrease, percent error.",
+      "statement": "Use proportional relationships to solve multistep ratio and percent problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use proportional relationships to solve mul tistep ratio and percent problems. Examples: simple interest, tax, markups and markdowns, gratuities and commissions, fees, percent increase and decrease, percent error."
     },
     "NY-7.SP.1": {
       "code": "NY-7.SP.1",
@@ -1786,13 +1896,14 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Draw informal comparative inferences about two populations.",
-      "statement": null,
+      "statement": "Construct and interpret box-plots, find the interquartile range, and determine if a data point is an outlier.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-7.SP.3": {
       "code": "NY-7.SP.3",
@@ -1801,14 +1912,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Draw informal comparative inferences about two populations.",
-      "statement": "Informally assess the degree of visual overlap of two numerical data distributions with similar variabilities, measuring the difference between the centers by expressing it as a multiple of a measure of variability. For example, the mean height of players on the basketball team is 10 cm greater than the mean height of players on the soccer team, about twice the variability (mean absolute deviation) on either team; on a dot plot, the separation between the two distributions of heights is noticeable.",
+      "statement": "Informally assess the degree of visual overlap of two quantitative data distributions.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Informally assess the degree of visual overlap of two numerical data distributions with similar variabilities, measuring the difference between the centers by expressing it as a multiple of a measure of variability. For example, the mean height of players on the basketball team is 10 cm greater than the mean height of players on the soccer team, about twice the variability (mean absolute deviation) on either team; on a dot plot, the separation between the two distributions of heights is noticeable."
     },
     "NY-7.SP.4": {
       "code": "NY-7.SP.4",
@@ -1817,14 +1929,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Draw informal comparative inferences about two populations.",
-      "statement": "Use measures of center and measures of variability for numerical data from random samples to draw informal comparative inferences about two populations. For example, decide whether the words in a chapter of a seventh-grade science book are generally longer than the words in a chapter of a fourth-grade science book.",
+      "statement": "Use measures of center and measures of variability for quantitative data from random samples or populations to draw informal comparative inferences about the populations.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use measures of center and measures of variability for numerical data from random samples to draw informal comparative inferences about two populations. For example, decide whether the words in a chapter of a seventh-grade science book are generally longer than the words in a chapter of a fourth-grade science book."
     },
     "NY-7.SP.8a": {
       "code": "NY-7.SP.8a",
@@ -1840,7 +1953,9 @@
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Find probabilities of compound events using organized lists, sample space tables, tree diagrams, and simulation.",
+      "courseGuideStatement": "Understand that, just as with simple events, the probability of a compound event is the fraction of outcomes in the sample space for which the compound event occurs."
     },
     "NY-7.SP.8b": {
       "code": "NY-7.SP.8b",
@@ -1849,14 +1964,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate chance processes and develop, use, and evaluate probability models.",
-      "statement": "Represent sample spaces for compound events using methods such as organized lists, tables and tree diagrams. For an event described in everyday language (e.g., \u201crolling double sixes\u201d), identify the outcomes in the sample space which compose the event.",
+      "statement": "Represent sample spaces for compound events using methods such as organized lists, sample space tables, and tree diagrams. For an event described in everyday language, identify the outcomes in the sample space which compose the event.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Find probabilities of compound events using organized lists, sample space tables, tree diagrams, and simulation.",
+      "courseGuideStatement": "Represent sample spaces for compound events using methods such as organized lists, tables and tree diagrams. For an event described in everyday language (e.g., \u201crolling double sixes\u201d), identify the outcomes in the sample space which compose the event."
     },
     "NY-7.SP.8c": {
       "code": "NY-7.SP.8c",
@@ -1865,14 +1982,16 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate chance processes and develop, use, and evaluate probability models.",
-      "statement": "Design and use a simulation to generate frequencies for compound events. For example, use random digits as a simulation tool to approximate the answer to the question: If 40% of donors have type A blood, what is the probability that it will take at least 4 donors to find one with type A blood?",
+      "statement": "Design and use a simulation to generate frequencies for compound events.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         7
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Find probabilities of compound events using organized lists, sample space tables, tree diagrams, and simulation.",
+      "courseGuideStatement": "Design and use a simulation to generate frequencies for compound events. For example, use random digits as a simulation tool to approximate the answer to the question: If 40% of donors have type A blood, what is the probability that it will take at least 4 donors to find one with type A blood?"
     },
     "NY-8.EE.1": {
       "code": "NY-8.EE.1",
@@ -1881,14 +2000,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Work with radicals and integer exponents.",
-      "statement": "Know and apply the properties of integer exponents to generate equivalent numerical expressions. For example, \u200b3\u200b 2\u200b \u00d7 \u200b3\u200b -5\u200b = \u200b3\u200b -3\u200b =\u200b\u202f1 __ 3\u202f\u200b = \u200b\u202f1 __ \u200b.",
+      "statement": "Know and apply the properties of integer exponents to generate equivalent numerical expressions.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Know and apply the properties of integer exponents to generate equivalent numerical expressions. For example, \u200b3\u200b 2\u200b \u00d7 \u200b3\u200b -5\u200b = \u200b3\u200b -3\u200b =\u200b\u202f1 __ 3\u202f\u200b = \u200b\u202f1 __ \u200b."
     },
     "NY-8.EE.2": {
       "code": "NY-8.EE.2",
@@ -1897,14 +2017,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Work with radicals and integer exponents.",
-      "statement": "Use square root and cube root symbols to represent solutions to equations of the form  x\u200b\u202f2 = p and \u200bx\u200b\u202f3 = p , where p is a positive rational number. Evaluate square roots of small perfect squares and cube roots of small perfect cubes. Know that  \u221a\u202f_ 2\u202f is irrational.",
+      "statement": "Use square root and cube root symbols to represent solutions to equations of the form x\u00b2 = p and x\u00b3 = p, where p is a positive rational number. Know square roots of perfect squares up to 225 and cube roots of perfect cubes up to 125. Know that the square root of a non-perfect square is irrational.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use square root and cube root symbols to represent solutions to equations of the form  x\u200b\u202f2 = p and \u200bx\u200b\u202f3 = p , where p is a positive rational number. Evaluate square roots of small perfect squares and cube roots of small perfect cubes. Know that  \u221a\u202f_ 2\u202f is irrational."
     },
     "NY-8.EE.3": {
       "code": "NY-8.EE.3",
@@ -1913,13 +2034,14 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Work with radicals and integer exponents.",
-      "statement": "Use numbers expressed in the form of a single digit times an integer power of 10 to estimate very large or very small quantities, and to express how many times as much one is than the other. For example, estimate the population of the United States as  3 \u00d7  10\u200b 8 and the population of the world as  7 \u00d7  10\u200b 9 , and determine that the world population is more than  20 times larger.",
+      "statement": "Use numbers expressed in the form of a single digit times an integer power of 10 to estimate very large or very small quantities, and to express how many times as much one is than the other.",
       "note": null,
       "postTest": true,
       "testedInGrade": null,
       "assessedOnGrades": [],
       "postTestNote": "taught May-to-June; no grades 3-8 test assesses it (there is no grade 9 State mathematics test)",
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use numbers expressed in the form of a single digit times an integer power of 10 to estimate very large or very small quantities, and to express how many times as much one is than the other. For example, estimate the population of the United States as  3 \u00d7  10\u200b 8 and the population of the world as  7 \u00d7  10\u200b 9 , and determine that the world population is more than  20 times larger."
     },
     "NY-8.EE.4": {
       "code": "NY-8.EE.4",
@@ -1928,13 +2050,14 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Work with radicals and integer exponents.",
-      "statement": "Perform operations with numbers expressed in scientific notation, including problems where both decimal and scientific notation are used. Use scientific notation and choose units of appropriate size for measurements of very large or very small quantities (e.g., use millimeters per year for seafloor spreading). Interpret scientific notation that has been generated by technology.",
+      "statement": "Perform multiplication and division with numbers expressed in scientific notation, including problems where both standard decimal form and scientific notation are used. Use scientific notation and choose units of appropriate size for measurements of very large or very small quantities. Interpret scientific notation that has been generated by technology.",
       "note": null,
       "postTest": true,
       "testedInGrade": null,
       "assessedOnGrades": [],
       "postTestNote": "taught May-to-June; no grades 3-8 test assesses it (there is no grade 9 State mathematics test)",
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Perform operations with numbers expressed in scientific notation, including problems where both decimal and scientific notation are used. Use scientific notation and choose units of appropriate size for measurements of very large or very small quantities (e.g., use millimeters per year for seafloor spreading). Interpret scientific notation that has been generated by technology."
     },
     "NY-8.EE.5": {
       "code": "NY-8.EE.5",
@@ -1943,14 +2066,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Understand the connections between proportional relationships, lines, and linear equations.",
-      "statement": "Graph proportional relationships, interpreting the unit rate as the slope of the graph. Compare two different proportional relationships represented in different ways. For example, compare a distance-time graph to a distance-time equation to determine which of two moving objects has greater speed.",
+      "statement": "Graph proportional relationships, interpreting the unit rate as the slope of the graph. Compare two different proportional relationships represented in different ways.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Graph proportional relationships, interpreting the unit rate as the slope of the graph. Compare two different proportional relationships represented in different ways. For example, compare a distance-time graph to a distance-time equation to determine which of two moving objects has greater speed."
     },
     "NY-8.EE.6": {
       "code": "NY-8.EE.6",
@@ -1966,7 +2090,8 @@
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use similar triangles to explain why the slope m is the same between any two distinct points on a non-vertical line in the coordinate plane; derive the equation y = mx for a line through the origin and the equation y = mx + b for a line intercepting the vertical axis at b."
     },
     "NY-8.EE.7a": {
       "code": "NY-8.EE.7a",
@@ -1975,14 +2100,16 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Analyze and solve linear equations and pairs of simultaneous linear equations.",
-      "statement": "Give examples of linear equations in one variable with one solution, infinitely many solutions, or no solutions. Show which of these possibilities is the case by successively transforming the given equation into simpler forms, until an equivalent equation of the form x = a , a = a , or a = b results (where a and b are different numbers).",
+      "statement": "Recognize when linear equations in one variable have one solution, infinitely many solutions, or no solutions. Give examples and show which of these possibilities is the case by successively transforming the given equation into simpler forms.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Solve linear equations in one variable.",
+      "courseGuideStatement": "Give examples of linear equations in one variable with one solution, infinitely many solutions, or no solutions. Show which of these possibilities is the case by successively transforming the given equation into simpler forms, until an equivalent equation of the form x = a , a = a , or a = b results (where a and b are different numbers)."
     },
     "NY-8.EE.7b": {
       "code": "NY-8.EE.7b",
@@ -1991,14 +2118,16 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Analyze and solve linear equations and pairs of simultaneous linear equations.",
-      "statement": "Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and collecting like terms.",
+      "statement": "Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and combining like terms.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Solve linear equations in one variable.",
+      "courseGuideStatement": "Solve linear equations with rational number coefficients, including equations whose solutions require expanding expressions using the distributive property and collecting like terms."
     },
     "NY-8.EE.8a": {
       "code": "NY-8.EE.8a",
@@ -2007,13 +2136,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Analyze and solve linear equations and pairs of simultaneous linear equations.",
-      "statement": "Understand that solutions to a system of two linear equations in two variables correspond to points of intersection of their graphs, because points of intersection satisfy both equations simultaneously.",
+      "statement": "Understand that solutions to a system of two linear equations in two variables correspond to points of intersection of their graphs, because points of intersection satisfy both equations simultaneously. Recognize when the system has one solution, no solution, or infinitely many solutions.",
       "note": null,
       "postTest": true,
       "testedInGrade": null,
       "assessedOnGrades": [],
       "postTestNote": "taught May-to-June; no grades 3-8 test assesses it (there is no grade 9 State mathematics test)",
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Analyze and solve pairs of simultaneous linear equations.",
+      "courseGuideStatement": "Understand that solutions to a system of two linear equations in two variables correspond to points of intersection of their graphs, because points of intersection satisfy both equations simultaneously."
     },
     "NY-8.EE.8b": {
       "code": "NY-8.EE.8b",
@@ -2022,13 +2153,15 @@
       "domainName": "Expressions, Equations, and Inequalities",
       "domainNameInGuide": "Expressions, Equations, and Inequalities",
       "clusterText": "Analyze and solve linear equations and pairs of simultaneous linear equations.",
-      "statement": "Solve systems of two linear equations in two variables algebraically, and estimate solutions by graphing the equations. Solve simple cases by inspection. For example,  3x + 2y = 5 and  3x + 2y = 6 have no solution because  3x + 2y cannot simultaneously be  5 and  6.",
+      "statement": "Solve systems of two linear equations in two variables with integer coefficients: graphically, numerically using a table, and algebraically. Solve simple cases by inspection.",
       "note": null,
       "postTest": true,
       "testedInGrade": null,
       "assessedOnGrades": [],
       "postTestNote": "taught May-to-June; no grades 3-8 test assesses it (there is no grade 9 State mathematics test)",
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Analyze and solve pairs of simultaneous linear equations.",
+      "courseGuideStatement": "Solve systems of two linear equations in two variables algebraically, and estimate solutions by graphing the equations. Solve simple cases by inspection. For example,  3x + 2y = 5 and  3x + 2y = 6 have no solution because  3x + 2y cannot simultaneously be  5 and  6."
     },
     "NY-8.F.1": {
       "code": "NY-8.F.1",
@@ -2037,14 +2170,15 @@
       "domainName": "Functions",
       "domainNameInGuide": "Functions",
       "clusterText": "Define, evaluate, and compare functions.",
-      "statement": "Understand that a function is a rule that assigns to each input exactly one output. The graph of a function is the set of ordered pairs consisting of an input and the corresponding output. Function notation is not required in Grade 8.",
+      "statement": "Understand that a function is a rule that assigns to each input exactly one output. The graph of a function is the set of ordered pairs consisting of an input and the corresponding output.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that a function is a rule that assigns to each input exactly one output. The graph of a function is the set of ordered pairs consisting of an input and the corresponding output. Function notation is not required in Grade 8."
     },
     "NY-8.F.2": {
       "code": "NY-8.F.2",
@@ -2053,14 +2187,15 @@
       "domainName": "Functions",
       "domainNameInGuide": "Functions",
       "clusterText": "Define, evaluate, and compare functions.",
-      "statement": "Compare properties of two functions each represented in a different way (algebraically, graphically, numerically in tables, or by verbal descriptions). For example, given a linear function represented by a table of values and a linear function represented by an algebraic expression, determine which function has the greater rate of change.",
+      "statement": "Compare properties of two functions each represented in a different way (algebraically, graphically, numerically in tables, or by verbal descriptions).",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Compare properties of two functions each represented in a different way (algebraically, graphically, numerically in tables, or by verbal descriptions). For example, given a linear function represented by a table of values and a linear function represented by an algebraic expression, determine which function has the greater rate of change."
     },
     "NY-8.F.3": {
       "code": "NY-8.F.3",
@@ -2069,14 +2204,15 @@
       "domainName": "Functions",
       "domainNameInGuide": "Functions",
       "clusterText": "Define, evaluate, and compare functions.",
-      "statement": "Interpret the equation y = mx + b as defining a linear function, whose graph is a straight line; give examples of functions that are not linear. For example, the function A = s\u200b\u202f2 giving the area of a square as a function of its side length is not linear because its graph contains the points  (\u202f1, 1\u202f)\u202f,  (\u202f2, 4\u202f) and  (\u202f3, 9\u202f)\u202f, which are not on a straight line.",
+      "statement": "Interpret the equation y = mx + b as defining a linear function, whose graph is a straight line. Recognize examples of functions that are linear and non-linear.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Interpret the equation y = mx + b as defining a linear function, whose graph is a straight line; give examples of functions that are not linear. For example, the function A = s\u200b\u202f2 giving the area of a square as a function of its side length is not linear because its graph contains the points  (\u202f1, 1\u202f)\u202f,  (\u202f2, 4\u202f) and  (\u202f3, 9\u202f)\u202f, which are not on a straight line."
     },
     "NY-8.F.4": {
       "code": "NY-8.F.4",
@@ -2085,14 +2221,15 @@
       "domainName": "Functions",
       "domainNameInGuide": "Functions",
       "clusterText": "Use functions to model relationships between quantities.",
-      "statement": "Construct a function to model a linear relationship between two quantities. Determine the rate of change and initial value of the function from a description of a relationship or from two \u200b(\u202fx, y\u202f)\u202f\u200b values, including reading these from a table or from a graph. Interpret the rate of change and initial value of a linear function in terms of the situation it models, and in terms of its graph or a table of values.",
+      "statement": "Construct a function to model a linear relationship between two quantities. Determine the rate of change and initial value of the function from a description of a relationship or from two (x, y) values, including reading these from a table or from a graph. Interpret the rate of change and initial value of a linear function in terms of the situation it models, and in terms of its graph or a table of values.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Construct a function to model a linear relationship between two quantities. Determine the rate of change and initial value of the function from a description of a relationship or from two \u200b(\u202fx, y\u202f)\u202f\u200b values, including reading these from a table or from a graph. Interpret the rate of change and initial value of a linear function in terms of the situation it models, and in terms of its graph or a table of values."
     },
     "NY-8.F.5": {
       "code": "NY-8.F.5",
@@ -2101,14 +2238,15 @@
       "domainName": "Functions",
       "domainNameInGuide": "Functions",
       "clusterText": "Use functions to model relationships between quantities.",
-      "statement": "Describe qualitatively the functional relationship between two quantities by analyzing a graph (e.g., where the function is increasing or decreasing, linear or nonlinear). Sketch a graph that exhibits the qualitative features of a function that has been described verbally.",
+      "statement": "Describe qualitatively the functional relationship between two quantities by analyzing a graph. Sketch a graph that exhibits the qualitative features of a function that has been described in a real-world context.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Describe qualitatively the functional relationship between two quantities by analyzing a graph (e.g., where the function is increasing or decreasing, linear or nonlinear). Sketch a graph that exhibits the qualitative features of a function that has been described verbally."
     },
     "NY-8.G.1a": {
       "code": "NY-8.G.1a",
@@ -2117,14 +2255,16 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Understand congruence and similarity using physical models, transparencies, or geometry software.",
-      "statement": "Lines are taken to lines, and line segments to line segments of the same length.",
+      "statement": "Verify experimentally lines are mapped to lines, and line segments to line segments of the same length.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Verify experimentally the properties of rotations, reflections, and translations.",
+      "courseGuideStatement": "Lines are taken to lines, and line segments to line segments of the same length."
     },
     "NY-8.G.1b": {
       "code": "NY-8.G.1b",
@@ -2133,14 +2273,16 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Understand congruence and similarity using physical models, transparencies, or geometry software.",
-      "statement": "Angles are taken to angles of the same measure.",
+      "statement": "Verify experimentally angles are mapped to angles of the same measure.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Verify experimentally the properties of rotations, reflections, and translations.",
+      "courseGuideStatement": "Angles are taken to angles of the same measure."
     },
     "NY-8.G.1c": {
       "code": "NY-8.G.1c",
@@ -2149,14 +2291,16 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Understand congruence and similarity using physical models, transparencies, or geometry software.",
-      "statement": "Parallel lines are taken to parallel lines.",
+      "statement": "Verify experimentally parallel lines are mapped to parallel lines.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Verify experimentally the properties of rotations, reflections, and translations.",
+      "courseGuideStatement": "Parallel lines are taken to parallel lines."
     },
     "NY-8.G.2": {
       "code": "NY-8.G.2",
@@ -2165,14 +2309,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Understand congruence and similarity using physical models, transparencies, or geometry software.",
-      "statement": "Understand that a two-dimensional figure is congruent to another if the second can be obtained from the first by a sequence of rotations, reflections, and translations; given two congruent figures, describe a sequence that exhibits the congruence between them.",
+      "statement": "Know that a two-dimensional figure is congruent to another if the corresponding angles are congruent and the corresponding sides are congruent. Equivalently, two two-dimensional figures are congruent if one is the image of the other after a sequence of rotations, reflections, and translations. Given two congruent figures, describe a sequence that maps the congruence between them on the coordinate plane.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that a two-dimensional figure is congruent to another if the second can be obtained from the first by a sequence of rotations, reflections, and translations; given two congruent figures, describe a sequence that exhibits the congruence between them."
     },
     "NY-8.G.3": {
       "code": "NY-8.G.3",
@@ -2188,7 +2333,8 @@
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Describe the effect of dilations, translations, rotations, and reflections on two-dimensional figures using coordinates."
     },
     "NY-8.G.4": {
       "code": "NY-8.G.4",
@@ -2197,14 +2343,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Understand congruence and similarity using physical models, transparencies, or geometry software.",
-      "statement": "Understand that a two-dimensional figure is similar to another if the second can be obtained from the first by a sequence of rotations, reflections, translations, and dilations; given two similar two- dimensional figures, describe a sequence that exhibits the similarity between them.",
+      "statement": "Know that a two-dimensional figure is similar to another if the corresponding angles are congruent and the corresponding sides are in proportion. Equivalently, two two-dimensional figures are similar if one is the image of the other after a sequence of rotations, reflections, translations, and dilations. Given two similar two-dimensional figures, describe a sequence that maps the similarity between them on the coordinate plane.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Understand that a two-dimensional figure is similar to another if the second can be obtained from the first by a sequence of rotations, reflections, translations, and dilations; given two similar two- dimensional figures, describe a sequence that exhibits the similarity between them."
     },
     "NY-8.G.5": {
       "code": "NY-8.G.5",
@@ -2213,14 +2360,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Understand congruence and similarity using physical models, transparencies, or geometry software.",
-      "statement": "Use informal arguments to establish facts about the angle sum and exterior angle of triangles, about the angles created when parallel lines are cut by a transversal, and the angle-angle criterion for similarity of triangles. For example, arrange three copies of the same triangle so that the sum of the three angles appears to form a line, and give an argument in terms of transversals why this is so.",
+      "statement": "Use informal arguments to establish facts about the angle sum and exterior angle of triangles, about the angles created when parallel lines are cut by a transversal, and the angle-angle criterion for similarity of triangles.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use informal arguments to establish facts about the angle sum and exterior angle of triangles, about the angles created when parallel lines are cut by a transversal, and the angle-angle criterion for similarity of triangles. For example, arrange three copies of the same triangle so that the sum of the three angles appears to form a line, and give an argument in terms of transversals why this is so."
     },
     "NY-8.G.6": {
       "code": "NY-8.G.6",
@@ -2229,14 +2377,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Understand and apply the Pythagorean Theorem.",
-      "statement": "Explain a proof of the Pythagorean Theorem and its converse.",
+      "statement": "Understand a proof of the Pythagorean Theorem and its converse.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Explain a proof of the Pythagorean Theorem and its converse."
     },
     "NY-8.G.7": {
       "code": "NY-8.G.7",
@@ -2252,7 +2401,8 @@
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Apply the Pythagorean Theorem to determine unknown side lengths in right triangles in real-world and mathematical problems in two and three dimensions."
     },
     "NY-8.G.8": {
       "code": "NY-8.G.8",
@@ -2268,7 +2418,8 @@
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Apply the Pythagorean Theorem to find the distance between two points in a coordinate system."
     },
     "NY-8.G.9": {
       "code": "NY-8.G.9",
@@ -2277,14 +2428,15 @@
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
       "clusterText": "Solve real-world and mathematical problems involving volume of cylinders, cones, and spheres.",
-      "statement": "Know the formulas for the volumes of cones, cylinders, and spheres and use them to solve real- world and mathematical problems.",
+      "statement": "Given the formulas for the volume of cones, cylinders, and spheres, solve mathematical and real-world problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Know the formulas for the volumes of cones, cylinders, and spheres and use them to solve real- world and mathematical problems."
     },
     "NY-8.NS.1": {
       "code": "NY-8.NS.1",
@@ -2293,14 +2445,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Know that there are numbers that are not rational, and approximate them by rational numbers.",
-      "statement": "Know that numbers that are not rational are called irrational. Understand informally that every number has a decimal expansion; for rational numbers show that the decimal expansion repeats eventually, and convert a decimal expansion which repeats eventually into a rational number.",
+      "statement": "Understand informally that every number has a decimal expansion; for rational numbers show that the decimal expansion eventually repeats. Know that other numbers that are not rational are called irrational.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Know that numbers that are not rational are called irrational. Understand informally that every number has a decimal expansion; for rational numbers show that the decimal expansion repeats eventually, and convert a decimal expansion which repeats eventually into a rational number."
     },
     "NY-8.NS.2": {
       "code": "NY-8.NS.2",
@@ -2309,14 +2462,15 @@
       "domainName": "The Number System",
       "domainNameInGuide": "The Number System",
       "clusterText": "Know that there are numbers that are not rational, and approximate them by rational numbers.",
-      "statement": "Use rational approximations of irrational numbers to compare the size of irrational numbers, locate them approximately on a number line diagram, and estimate the value of expressions (e.g.,  \u03c0\u200b\u202f2 ). For example, by truncating the decimal expansion of  \u221a\u202f_ 2\u202f , show that  \u221a\u202f_ 2\u202f is between  1 and  2 , then between  1.4 and  1.5 , and explain how to continue on to get better a pproximations.",
+      "statement": "Use rational approximations of irrational numbers to compare the size of irrational numbers, locate them approximately on a number line, and estimate the value of expressions.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use rational approximations of irrational numbers to compare the size of irrational numbers, locate them approximately on a number line diagram, and estimate the value of expressions (e.g.,  \u03c0\u200b\u202f2 ). For example, by truncating the decimal expansion of  \u221a\u202f_ 2\u202f , show that  \u221a\u202f_ 2\u202f is between  1 and  2 , then between  1.4 and  1.5 , and explain how to continue on to get better a pproximations."
     },
     "NY-8.SP.1": {
       "code": "NY-8.SP.1",
@@ -2332,7 +2486,8 @@
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Construct and interpret scatter plots for bivariate measurement data to investigate patterns of association between two quantities. Describe patterns such as clustering, outliers, positive or negative association, linear association, and nonlinear association."
     },
     "NY-8.SP.2": {
       "code": "NY-8.SP.2",
@@ -2341,14 +2496,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate patterns of association in bivariate data.",
-      "statement": "Know that straight lines are widely used to model relationships between two quantitative variables. For scatter plots that suggest a linear association, informally fit a straight line, and informally assess the model fit by judging the closeness of the data points to the line.",
+      "statement": "Understand that straight lines are widely used to model relationships between two quantitative variables. For scatter plots that suggest a linear association, informally fit a straight line, and informally assess the model fit by judging the closeness of the data points to the line.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Know that straight lines are widely used to model relationships between two quantitative variables. For scatter plots that suggest a linear association, informally fit a straight line, and informally assess the model fit by judging the closeness of the data points to the line."
     },
     "NY-8.SP.3": {
       "code": "NY-8.SP.3",
@@ -2357,14 +2513,15 @@
       "domainName": "Statistics and Probability",
       "domainNameInGuide": "Statistics and Probability",
       "clusterText": "Investigate patterns of association in bivariate data.",
-      "statement": "Use the equation of a linear model to solve problems in the context of bivariate measurement data, interpreting the slope and intercept. For example, in a linear model for a biology experiment, interpret a slope of 1.5 cm/hr as meaning that an additional hour of sunlight each day is associated with an additional 1.5 cm in mature plant height.",
+      "statement": "Use the equation of a linear model to solve problems in the context of bivariate measurement data, interpreting the slope and intercept.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         8
       ],
-      "statementSource": "Imagine IM New York Teacher Course Guide"
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "courseGuideStatement": "Use the equation of a linear model to solve problems in the context of bivariate measurement data, interpreting the slope and intercept. For example, in a linear model for a biology experiment, interpret a slope of 1.5 cm/hr as meaning that an additional hour of sunlight each day is associated with an additional 1.5 cm in mature plant height."
     }
   }
 }

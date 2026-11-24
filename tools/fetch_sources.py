@@ -2,7 +2,8 @@
 """
 Download the NYSED source PDFs and record what was downloaded.
 
-  python3 tools/fetch_sources.py                 # released items for every test
+  python3 tools/fetch_sources.py                 # released items for every test, the
+                                                 # educator guide and the standards document
   python3 tools/fetch_sources.py --scoring       # also the scoring-materials PDFs
   python3 tools/fetch_sources.py --grade 7       # one grade
   python3 tools/fetch_sources.py --year 2026     # one year
@@ -50,6 +51,17 @@ EDUCATOR_GUIDE = (
     "3-8-educator-guide-math.pdf",
     "https://www.nysed.gov/sites/default/files/programs/state-assessment/"
     "3-8-educator-guide-math.pdf",
+)
+
+# NYSED's own statement of every standard: the Next Generation Mathematics
+# Learning Standards (2017). The educator guide gives cluster descriptions only,
+# and the Imagine course guides print the older Common Core wording under NY
+# codes for many standards, so this is the one source for `statement` in
+# data/standards.json (tools/extract_standards.py).
+STANDARDS_DOC = (
+    "nys-next-generation-mathematics-p-12-standards.pdf",
+    "https://www.nysed.gov/sites/default/files/programs/curriculum-instruction/"
+    "nys-next-generation-mathematics-p-12-standards.pdf",
 )
 
 # Tests with no scoring-materials PDF published, with the reason. Kept explicit
@@ -152,6 +164,8 @@ def wanted(args):
     if not args.grade and not args.year:
         name, url = EDUCATOR_GUIDE
         out.append(("guide", None, None, name, url, SOURCES))
+        name, url = STANDARDS_DOC
+        out.append(("standards", None, None, name, url, SOURCES))
     return out
 
 

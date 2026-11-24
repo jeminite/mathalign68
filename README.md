@@ -167,7 +167,8 @@ runs.
 ## The pipeline
 
 ```bash
-python3 tools/fetch_sources.py            # the 12 released-items PDFs + the educator guide
+python3 tools/fetch_sources.py            # the 12 released-items PDFs, the educator guide
+                                          # and NYSED's standards document
 python3 tools/extract_standards.py        # -> data/standards.json
 python3 tools/extract_item_map.py <pdf>   # -> provenance/itemmap_<testId>.json
 python3 tools/build_pagemap.py <pdf>      # -> provenance/pagemap_<testId>.json
@@ -175,10 +176,14 @@ python3 tools/build_items.py              # -> data/items.json
 python3 publish.py && python3 tools/preflight.py
 ```
 
+Each grade 6–8 standard's own wording (`statement` in `data/standards.json`) is read from
+NYSED's Next Generation Mathematics Learning Standards (2017), a public source that
+`fetch_sources.py` downloads. It is not published on the site, which shows cluster descriptions.
+
 Everything except `alignment.json` is reproducible from `sources/` with no human step —
-with one documented exception. `data/standards.json`'s 110 standard statements,
-`data/im_ms_reference.json` and `data/im_ms_pacing.json` are built from Imagine Learning's
-course guides, which are gitignored as licensed material. All three outputs are committed, so
+with one documented exception. `data/standards.json`'s 110 `courseGuideStatement` fields
+(kept for comparison only), `data/im_ms_reference.json` and `data/im_ms_pacing.json` are built
+from Imagine Learning's course guides, which are gitignored as licensed material. All three outputs are committed, so
 a clone builds and deploys without them; what a clone cannot do is re-derive them, and
 `preflight.py` skips those three regenerability checks with a reason rather than failing.
 `provenance/imagine_guides.md` records their sha256 and what depends on them.

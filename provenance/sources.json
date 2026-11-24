@@ -295,11 +295,22 @@
       "reason": "NYSED published no scoring materials for 2021",
       "url": null,
       "year": 2021
+    },
+    "nys-next-generation-mathematics-p-12-standards.pdf": {
+      "bytes": 3730940,
+      "fetched": "2026-11-24",
+      "grade": null,
+      "kind": "standards",
+      "pages": 171,
+      "path": "sources/nys-next-generation-mathematics-p-12-standards.pdf",
+      "sha256": "73886d51b4331f4c678ade3881446b6f8ea63b97bb988dad18f076f5350a8f6f",
+      "url": "https://www.nysed.gov/sites/default/files/programs/curriculum-instruction/nys-next-generation-mathematics-p-12-standards.pdf",
+      "year": null
     }
   },
   "meta": {
     "generatedBy": "tools/fetch_sources.py",
     "note": "Every source PDF, its URL and its sha256. preflight.py fails if a local file no longer matches its recorded hash.",
-    "updated": "2026-09-11"
+    "updated": "2026-11-24"
   }
 }

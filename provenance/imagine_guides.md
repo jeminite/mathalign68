@@ -34,7 +34,7 @@ to Imagine Learning or the district, not running a script.
 
 | script | reads | produces |
 |---|---|---|
-| `tools/extract_standards.py` | all three TCGs | the `statement` field on 110 of 146 standards in `data/standards.json` |
+| `tools/extract_standards.py` | all three TCGs | the `courseGuideStatement` field on 110 of 146 standards in `data/standards.json` (comparison only since 2026-11-24; `statement` is NYSED's own wording) |
 | `tools/extract_im_ms_lessons.py` | all three TCGs | `data/im_ms_reference.json` — units, sections, 427 lessons, the standard-to-lesson tables |
 | `tools/extract_pacing.py` | all three TCGs | `data/im_ms_pacing.json` — days per unit, optional lessons, cross-checked between the three guides |
 | `tools/extract_im_ms_lesson_detail.py` | the per-unit guides | `data/im_ms_lessons_detail.json`, also gitignored — it reproduces Student Task Statements verbatim |
@@ -45,8 +45,15 @@ three regenerability checks with a reason rather than failing.
 
 So the README's old claim — everything but `alignment.json` is reproducible from `sources/` with
 no human step — now has one documented exception. The published site is unaffected: no field
-that reaches `site/data.json` carries guide wording. `standards.json`'s statements are NYSNGMLS
-text that Imagine reprints rather than Imagine's own authorship, and they are not published.
+that reaches `site/data.json` carries guide wording.
+
+**Corrected 2026-11-24.** This file used to say that `standards.json`'s statements were NYSNGMLS
+text that Imagine reprints. For many codes that is not so: the guides print the older Common
+Core wording under NY codes (NY-6.G.1, NY-7.SP.3; NY-6.SP.4 still lists box plots, which New
+York moved to grade 7), and some fractions are broken in the text layer (NY-7.RP.1). `statement`
+is now read from NYSED's own standards document, `sources/nys-next-generation-mathematics-p-12-standards.pdf`
+(public, tracked, in `provenance/sources.json`). The guides' wording stays in the file as
+`courseGuideStatement`, for comparison, and is not published or displayed.
 
 ## What is still tracked, and why that is different
 
