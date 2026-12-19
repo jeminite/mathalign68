@@ -2,9 +2,13 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "tools/merge_content.py",
-    "updated": "2026-09-21",
+    "updated": "2026-12-19",
     "note": "HAND-OWNED. The transcription: stems, choices, figures and constructed-response answers, merged from a reviewed spec in provenance/merge_<testId>.json. Not regenerable -- unlike data/items.json, which is. Do not hand-edit this file either; edit the spec and re-run tools/merge_content.py.",
     "tests": [
+      "g5-2023",
+      "g5-2024",
+      "g5-2025",
+      "g5-2026",
       "g6-2023",
       "g6-2024",
       "g6-2025",
@@ -18,7 +22,7 @@
       "g8-2025",
       "g8-2026"
     ],
-    "items": 387,
+    "items": 503,
     "keySources": {
       "g7-2026": "The key is NYSED's own, read from the Map to the Standards on page 38 of the released-items PDF -- which is a materially different situation from RegentsAlign, where the key lives in a separate scoring-key document and had to be derived independently first. Here the item map IS the official publication, and it is the same table this project's item data comes from. Three things guard it. First, tools/preflight.py re-derives every multiple-choice key by a second, unrelated code path -- a naive plain-reading-order re-read of the PDF with no geometry at all -- and compares; across the twelve tests that is 282 keys with no disagreement. Second, the NYCPS 'NYS Exam IM Alignment' sheets in sources/nycps/ independently agree with our standard for 256 of 273 items on the 2023-2025 tests, and where they differ ours is the more precise reading. Third, several items were checked arithmetically against the decoded content rather than taken on trust: item 15's choices decode to -8/15, -3/40, 3/40, 8/15 and -1/5 x 3/8 = -3/40, which is choice B and matches the published key; item 21's choices differ only by their inequality symbol and decode to 20x+5<=200, 20x+5<200, 5x+20>=200, 5x+20>200, of which 5x+20>=200 is the artist earning at least $200, which is choice C and matches. NOT claimed: that all 34 answers were solved from scratch before the key was consulted.",
       "g8-2026": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g8-2026.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key in this spec cannot drift from the official table or be shifted by one released item. It was additionally checked against the transcribed choices: nine of the 34 are decided by reading the mathematics rather than the prose -- item 7's Pythagorean equation, item 15's product of powers, item 3's quotient of powers -- and in every case the keyed letter is the one the transcription makes true.",
@@ -31,7 +35,11 @@
       "g8-2024": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g8-2024.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page and is checked against this project's transcription of the same item.",
       "g7-2025": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g7-2025.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page and is checked against this project's transcription of the same item.",
       "g8-2025": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g8-2025.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page and is checked against this project's transcription of the same item.",
-      "g6-2025": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g6-2025.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page and is checked against this project's transcription of the same item."
+      "g6-2025": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g6-2025.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page and is checked against this project's transcription of the same item.",
+      "g5-2023": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2023.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item.",
+      "g5-2024": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2024.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item.",
+      "g5-2025": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2025.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item.",
+      "g5-2026": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2026.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item."
     },
     "reviewNotes": {
       "g7-2026": [
@@ -53,10 +61,4084 @@
       "g8-2024": [],
       "g7-2025": [],
       "g8-2025": [],
-      "g6-2025": []
+      "g6-2025": [],
+      "g5-2023": [
+        "Item 37 reads '15 -foot' and item 43 '1/2 -pound': the PDF sets a space before the hyphen of a compound adjective where a fraction or number was drawn as artwork. Left visible; the wording is the PDF's text layer.",
+        "Item 40's 'Explain without calculating the product.' extracts as an instruction rather than part of the stem, because it is set on a line of its own in the instruction style.",
+        "Item 9's answer choices are pictures: the four shaded grids are one figure, described choice by choice.",
+        "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+      ],
+      "g5-2024": [
+        "Item 33's prose carries 't wo': the PDF's text layer splits the word with a space, and the prose-fidelity check compares against that layer, so it is left visible.",
+        "Item 15's bold 'minimum' is not carried: the extractor does not keep bold.",
+        "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+      ],
+      "g5-2025": [
+        "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+      ],
+      "g5-2026": [
+        "Answer blanks drawn with a question mark on them -- item 1's '44.325 > ?' and item 16's equations -- publish as '____'. The question mark is set in a separate font on top of the underline and is not carried; the blank is in the right place.",
+        "Item 30's '1-inch cubes' reads '1inch': the hyphen is not in the PDF's text layer.",
+        "Item 31's bold 'fewer' and item 44's bold 'more' are not carried: the extractor does not keep bold.",
+        "Item 44 asks two questions; both are in the stem, and its instructions list each part's 'Show your work.' and answer line in order.",
+        "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+      ]
     }
   },
   "items": {
+    "g5-2023-008": {
+      "id": "g5-2023-008",
+      "item": 8,
+      "stemHtml": "What number has the same value as <span class=\"math\">32 × 10<sup>4</sup></span> ?",
+      "stem": "What number has the same value as 32 × 10^4 ?",
+      "prose": "What number has the same value as  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">3.2</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">320</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">0.0032</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">320,000</span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 8,
+      "reviewed": true
+    },
+    "g5-2023-009": {
+      "id": "g5-2023-009",
+      "item": 9,
+      "stemHtml": "Which model is shaded to represent the area of a rectangle that is <span class=\"math\"><span class=\"frac\"><span>4</span><span>5</span></span></span> centimeter long and <span class=\"math\"><span class=\"frac\"><span>3</span><span>10</span></span></span> centimeter wide?",
+      "stem": "Which model is shaded to represent the area of a rectangle that is (4)/(5) centimeter long and (3)/(10) centimeter wide?",
+      "prose": "Which model is shaded to represent the area of a rectangle that is  centimeter long and centimeter wide?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "",
+          "isCorrect": false
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2023/q09.png",
+          "type": "Models as Answer Choices",
+          "alt": "Four 1-centimeter squares labelled A to D, this item's answer choices, each a 10 by 5 grid with some parts shaded.",
+          "longDescription": "Four squares are shown, labeled A, B, C and D, each 1 cm long and 1 cm wide and divided into 10 rows of 5 equal parts. In model A the top 3 rows are shaded across all 5 columns, 15 parts. In model B the top 3 rows are shaded in the first 4 columns, 12 parts. In model C the first 4 columns are shaded in all 10 rows, 40 parts. In model D the first 4 parts of the top row and the first part of the next 2 rows are shaded, 6 parts."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": true,
+      "sourcePage": 9,
+      "reviewed": true
+    },
+    "g5-2023-010": {
+      "id": "g5-2023-010",
+      "item": 10,
+      "stemHtml": "A mall parking lot has 2,232 parking spaces. There are 24 parking spaces in each row.  How many rows are in the parking lot?",
+      "stem": "A mall parking lot has 2,232 parking spaces. There are 24 parking spaces in each row. How many rows are in the parking lot?",
+      "prose": "A mall parking lot has 2,232 parking spaces. There are 24 parking spaces in each row.  How many rows are in the parking lot?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "89",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "93",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "94",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "97",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 10,
+      "reviewed": true
+    },
+    "g5-2023-011": {
+      "id": "g5-2023-011",
+      "item": 11,
+      "stemHtml": "A teacher has <span class=\"math\">20</span> feet of string to use for a class project. She uses all of the string and gives an equal amount to <span class=\"math\">8</span> students. How much string, in feet, will each student get?",
+      "stem": "A teacher has 20 feet of string to use for a class project. She uses all of the string and gives an equal amount to 8 students. How much string, in feet, will each student get?",
+      "prose": "A teacher has  feet of string to use for a class project. She uses all of the string and gives an equal amount to  students. How much string, in feet, will each student get?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>1</span><span>5</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>10</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 10,
+      "reviewed": true
+    },
+    "g5-2023-014": {
+      "id": "g5-2023-014",
+      "item": 14,
+      "stemHtml": "What digit will be in the tens place after 8,642 is divided by 10 ?",
+      "stem": "What digit will be in the tens place after 8,642 is divided by 10 ?",
+      "prose": "What digit will be in the tens place after 8,642 is divided by 10 ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "8",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 11,
+      "reviewed": true
+    },
+    "g5-2023-017": {
+      "id": "g5-2023-017",
+      "item": 17,
+      "stemHtml": "Which expression has a value less than <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span></span> ?",
+      "stem": "Which expression has a value less than 1 (1)/(2) ?",
+      "prose": "Which expression has a value less than  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>2</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × 2</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × 1</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 12,
+      "reviewed": true
+    },
+    "g5-2023-018": {
+      "id": "g5-2023-018",
+      "item": 18,
+      "stemHtml": "A diagram of two right rectangular prisms, each made with unit cubes, is shown below. What is the total volume, in cubic units, of Prism A and Prism B ?",
+      "stem": "A diagram of two right rectangular prisms, each made with unit cubes, is shown below. What is the total volume, in cubic units, of Prism A and Prism B ?",
+      "prose": "A diagram of two right rectangular prisms, each made with unit cubes, is shown below. What is the total volume, in cubic units, of Prism A and Prism B ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "18",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "27",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "36",
+          "isCorrect": true
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2023/q18.png",
+          "type": "Diagram",
+          "alt": "Two prisms built from unit cubes, labelled Prism A and Prism B, with a key.",
+          "longDescription": "Prism A is one layer of cubes, 3 long and 3 deep. Prism B is 3 long, 3 deep and 3 cubes tall. The key shows that one cube equals 1 cubic unit."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 12,
+      "reviewed": true
+    },
+    "g5-2023-020": {
+      "id": "g5-2023-020",
+      "item": 20,
+      "stemHtml": "The total snowfall for a town from Friday through Sunday was 34 inches. <span class=\"math\">•</span> On Friday, the snowfall was 11.25 inches. <span class=\"math\">•</span> On Saturday, the snowfall was 9.9 inches. How many inches of snow fell on Sunday?",
+      "stem": "The total snowfall for a town from Friday through Sunday was 34 inches. • On Friday, the snowfall was 11.25 inches. • On Saturday, the snowfall was 9.9 inches. How many inches of snow fell on Sunday?",
+      "prose": "The total snowfall for a town from Friday through Sunday was 34 inches. On Friday, the snowfall was 11.25 inches. On Saturday, the snowfall was 9.9 inches. How many inches of snow fell on Sunday?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "12.85",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "13.15",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "20.34",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "21.15",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 13,
+      "reviewed": true
+    },
+    "g5-2023-021": {
+      "id": "g5-2023-021",
+      "item": 21,
+      "stemHtml": "Dorian walks at an average speed of <span class=\"math\">2 <span class=\"frac\"><span>1</span><span>2</span></span></span> miles per hour. He walks for <span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> hour. How many miles does he walk?",
+      "stem": "Dorian walks at an average speed of 2 (1)/(2) miles per hour. He walks for (3)/(4) hour. How many miles does he walk?",
+      "prose": "Dorian walks at an average speed of  miles per hour. He walks for  hour. How many miles does he walk?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>7</span><span>8</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">3<span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 13,
+      "reviewed": true
+    },
+    "g5-2023-026": {
+      "id": "g5-2023-026",
+      "item": 26,
+      "stemHtml": "Ms. Roman buys 3.5 pounds of birdseed. She pays $4.28 per pound. How much did Ms. Roman pay for all of the birdseed?",
+      "stem": "Ms. Roman buys 3.5 pounds of birdseed. She pays $4.28 per pound. How much did Ms. Roman pay for all of the birdseed?",
+      "prose": "Ms. Roman buys 3.5 pounds of birdseed. She pays $4.28 per pound. How much did Ms. Roman pay for all of the birdseed?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4.28",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "$7.78",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "$12.84",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "$14.98",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 14,
+      "reviewed": true
+    },
+    "g5-2023-029": {
+      "id": "g5-2023-029",
+      "item": 29,
+      "stemHtml": "A store sells packages of black pens, blue pens, and red pens. <span class=\"math\">•</span> <span class=\"math\"><span class=\"frac\"><span>4</span><span>9</span></span></span> of the packages are black pens <span class=\"math\">•</span> <span class=\"math\"><span class=\"frac\"><span>1</span><span>6</span></span></span> of the packages are blue pens What fraction of the packages are red pens?",
+      "stem": "A store sells packages of black pens, blue pens, and red pens. • (4)/(9) of the packages are black pens • (1)/(6) of the packages are blue pens What fraction of the packages are red pens?",
+      "prose": "A store sells packages of black pens, blue pens, and red pens. of the packages are black pens of the packages are blue pens What fraction of the packages are red pens?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>15</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>7</span><span>18</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>10</span><span>15</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>11</span><span>18</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 15,
+      "reviewed": true
+    },
+    "g5-2023-031": {
+      "id": "g5-2023-031",
+      "item": 31,
+      "stemHtml": "A diagram of a right rectangular prism made of unit cubes is shown below. What is the volume, in cubic units, of the right rectangular prism?",
+      "stem": "A diagram of a right rectangular prism made of unit cubes is shown below. What is the volume, in cubic units, of the right rectangular prism?",
+      "prose": "A diagram of a right rectangular prism made of unit cubes is shown below. What is the volume, in cubic units, of the right rectangular prism?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "60",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "72",
+          "isCorrect": true
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2023/q31.png",
+          "type": "Diagram",
+          "alt": "A right rectangular prism built from unit cubes, with a key.",
+          "longDescription": "The prism is 4 cubes long, 6 cubes deep and 3 cubes tall. The key shows that one cube equals 1 cubic unit."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2023-032": {
+      "id": "g5-2023-032",
+      "item": 32,
+      "stemHtml": "There are 210 apples placed equally into 14 boxes. How many apples are in each box?",
+      "stem": "There are 210 apples placed equally into 14 boxes. How many apples are in each box?",
+      "prose": "There are 210 apples placed equally into 14 boxes. How many apples are in each box?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "15",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "21",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2023-033": {
+      "id": "g5-2023-033",
+      "item": 33,
+      "stemHtml": "Diane walks <span class=\"math\">3 <span class=\"frac\"><span>3</span><span>8</span></span></span> miles on Saturday. She walks <span class=\"math\">1 <span class=\"frac\"><span>5</span><span>6</span></span></span> fewer miles on Sunday than she does on Saturday. How many miles does Diane walk on Sunday?",
+      "stem": "Diane walks 3 (3)/(8) miles on Saturday. She walks 1 (5)/(6) fewer miles on Sunday than she does on Saturday. How many miles does Diane walk on Sunday?",
+      "prose": "Diane walks  miles on Saturday. She walks  fewer miles on Sunday than she does on Saturday. How many miles does Diane walk on Sunday?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>13</span><span>24</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>11</span><span>24</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>13</span><span>24</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">5 <span class=\"frac\"><span>5</span><span>24</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2023-034": {
+      "id": "g5-2023-034",
+      "item": 34,
+      "stemHtml": "Which statement about a rhombus and a square is always true?",
+      "stem": "Which statement about a rhombus and a square is always true?",
+      "prose": "Which statement about a rhombus and a square is always true?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both shapes are parallelograms that have four equal sides.",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Both shapes are parallelograms that have four right angles.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Both shapes are quadrilaterals with exactly two acute angles.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Both shapes are quadrilaterals with exactly one pair of parallel sides.",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2023-035": {
+      "id": "g5-2023-035",
+      "item": 35,
+      "stemHtml": "A cook in a restaurant has 13 gallons of milk. How much milk, in quarts, does the cook have?",
+      "stem": "A cook in a restaurant has 13 gallons of milk. How much milk, in quarts, does the cook have?",
+      "prose": "A cook in a restaurant has 13 gallons of milk. How much milk, in quarts, does the cook have?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "26",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "42",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "52",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2023-036": {
+      "id": "g5-2023-036",
+      "item": 36,
+      "stemHtml": "The heights, in inches, of four towers made from toothpicks are shown below. <span class=\"math\">•</span> 33.1 <span class=\"math\">•</span> 33.2 <span class=\"math\">•</span> 29.3 <span class=\"math\">•</span> 33.3 Write a number sentence comparing the heights, in inches, of the two tallest towers. Be sure to include the symbol >, <, or = in your answer.",
+      "stem": "The heights, in inches, of four towers made from toothpicks are shown below. • 33.1 • 33.2 • 29.3 • 33.3 Write a number sentence comparing the heights, in inches, of the two tallest towers. Be sure to include the symbol >, <, or = in your answer.",
+      "prose": "The heights, in inches, of four towers made from toothpicks are shown below. 33.1 33.2 29.3 33.3 Write a number sentence comparing the heights, in inches, of the two tallest towers. Be sure to include the symbol >, <, or = in your answer.",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 22,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "33.3 > 33.2, or 33.2 < 33.3",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 7 (PDF page 9)",
+        "check": "The two tallest of 33.1, 33.2, 29.3 and 33.3 are 33.3 and 33.2. All four heights are in this item's own transcribed stem."
+      }
+    },
+    "g5-2023-037": {
+      "id": "g5-2023-037",
+      "item": 37,
+      "stemHtml": "Andre is using a <span class=\"math\">15</span> -foot piece of ribbon for an art project. He cuts the ribbon into equal-sized pieces <span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span></span> foot in length. Using all of the ribbon, how many pieces of ribbon does Andre cut?",
+      "stem": "Andre is using a 15 -foot piece of ribbon for an art project. He cuts the ribbon into equal-sized pieces (1)/(3) foot in length. Using all of the ribbon, how many pieces of ribbon does Andre cut?",
+      "prose": "Andre is using a -foot piece of ribbon for an art project. He cuts the ribbon into equal-sized pieces  foot in length. Using all of the ribbon, how many pieces of ribbon does Andre cut?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer     pieces"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 23,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "45 pieces",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 12 (PDF page 14)",
+        "check": "15 divided by one third is 15 times 3, which is 45. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2023-038": {
+      "id": "g5-2023-038",
+      "item": 38,
+      "stemHtml": "What is the volume, in cubic inches, of the cube shown in the diagram below?",
+      "stem": "What is the volume, in cubic inches, of the cube shown in the diagram below?",
+      "prose": "What is the volume, in cubic inches, of the cube shown in the diagram below?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer     cubic inches"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2023/q38.png",
+          "type": "Diagram",
+          "alt": "A cube with one edge labelled 6 inches.",
+          "longDescription": "The cube's height is marked 6 in."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 24,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "216 cubic inches",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 17 (PDF page 19)",
+        "check": "A cube with 6-inch edges is 6 x 6 x 6 = 216. The edge length is in this item's figure."
+      }
+    },
+    "g5-2023-039": {
+      "id": "g5-2023-039",
+      "item": 39,
+      "stemHtml": "Josiah makes a total of 195 ounces of lemonade. He pours the lemonade into 16-ounce bottles until each bottle is full. What is the greatest number of bottles Josiah can fill completely with the lemonade?",
+      "stem": "Josiah makes a total of 195 ounces of lemonade. He pours the lemonade into 16-ounce bottles until each bottle is full. What is the greatest number of bottles Josiah can fill completely with the lemonade?",
+      "prose": "Josiah makes a total of 195 ounces of lemonade. He pours the lemonade into 16-ounce bottles until each bottle is full. What is the greatest number of bottles Josiah can fill completely with the lemonade?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer     bottles"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 25,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "12 bottles",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 22 (PDF page 24)",
+        "check": "195 divided by 16 is 12 remainder 3, so 12 bottles are full. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2023-040": {
+      "id": "g5-2023-040",
+      "item": 40,
+      "stemHtml": "A multiplication problem is shown below. A student claims that the product will be greater than <span class=\"math\">42</span>. Is the student’s claim correct?",
+      "stem": "A multiplication problem is shown below. A student claims that the product will be greater than 42. Is the student’s claim correct?",
+      "prose": "A multiplication problem is shown below. A student claims that the product will be greater than . Is the student’s claim correct?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain without calculating the product.",
+        "Explain how you know your answer is correct."
+      ],
+      "display": [
+        "<span class=\"math\">42 × <span class=\"frac\"><span>5</span><span>8</span></span></span>"
+      ],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 26,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "No: 5/8 is less than 1, so 42 x 5/8 is less than 42",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 32 (PDF page 34)",
+        "check": "Multiplying by a fraction less than one makes the product smaller. The expression 42 x 5/8 is this item's own displayed expression."
+      }
+    },
+    "g5-2023-041": {
+      "id": "g5-2023-041",
+      "item": 41,
+      "stemHtml": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic centimeters, of the figure?",
+      "stem": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic centimeters, of the figure?",
+      "prose": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic centimeters, of the figure?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer     cubic centimeters"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2023/q41.png",
+          "type": "Diagram",
+          "alt": "An L-shaped solid with its dimensions labelled in centimeters.",
+          "longDescription": "The solid is 7 cm long and 2 cm deep. At the left end a block 3 cm long rises to a height of 6 cm; the rest of the length is a base 1 cm tall."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 27,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "44 cubic centimeters",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 42 (PDF page 44)",
+        "check": "The tall part is 6 x 3 x 2 = 36 and the base beyond it is (7 - 3) x 2 x 1 = 8, so 44. Every dimension is in this item's figure."
+      }
+    },
+    "g5-2023-042": {
+      "id": "g5-2023-042",
+      "item": 42,
+      "stemHtml": "A student writes <span class=\"math\">67.203</span> in expanded form as shown below. The student made an error. Where did the student make an error? As part of your answer, write the number in the correct expanded form.",
+      "stem": "A student writes 67.203 in expanded form as shown below. The student made an error. Where did the student make an error? As part of your answer, write the number in the correct expanded form.",
+      "prose": "A student writes  in expanded form as shown below. The student made an error. Where did the student make an error? As part of your answer, write the number in the correct expanded form.",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain your answer."
+      ],
+      "display": [
+        "<span class=\"math\">(6 × 10) + (7 × 1) + (2 × <span class=\"frac\"><span>1</span><span>10</span></span>) + (3 × <span class=\"frac\"><span>1</span><span>100</span></span>)</span>"
+      ],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 28,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "The 3 was multiplied by 1/100 instead of 1/1,000; the correct form is (6 x 10) + (7 x 1) + (2 x 1/10) + (3 x 1/1,000)",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 52 (PDF page 54)",
+        "check": "67.203 has 3 in the thousandths place. The student's expression is this item's own displayed expression."
+      }
+    },
+    "g5-2023-043": {
+      "id": "g5-2023-043",
+      "item": 43,
+      "stemHtml": "Adam opens a <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> -pound can of tuna. He uses all the tuna to feed his cats. He puts an equal amount of tuna in <span class=\"math\">4</span> containers for his cats. How much tuna, in pounds, is in each container?",
+      "stem": "Adam opens a (1)/(2) -pound can of tuna. He uses all the tuna to feed his cats. He puts an equal amount of tuna in 4 containers for his cats. How much tuna, in pounds, is in each container?",
+      "prose": "Adam opens a -pound can of tuna. He uses all the tuna to feed his cats. He puts an equal amount of tuna in  containers for his cats. How much tuna, in pounds, is in each container?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer     pound(s)"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 29,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "1/8 pound",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 62 (PDF page 64)",
+        "check": "One half divided by 4 is one eighth. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2024-001": {
+      "id": "g5-2024-001",
+      "item": 1,
+      "stemHtml": "Carlos walks 3.65 kilometers on Saturday and 1.46 kilometers on Sunday. How many total kilometers does Carlos walk on Saturday and Sunday?",
+      "stem": "Carlos walks 3.65 kilometers on Saturday and 1.46 kilometers on Sunday. How many total kilometers does Carlos walk on Saturday and Sunday?",
+      "prose": "Carlos walks 3.65 kilometers on Saturday and 1.46 kilometers on Sunday. How many total kilometers does Carlos walk on Saturday and Sunday?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.19",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "2.29",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "5.01",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "5.11",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 7,
+      "reviewed": true
+    },
+    "g5-2024-002": {
+      "id": "g5-2024-002",
+      "item": 2,
+      "stemHtml": "Which expression is equivalent to <span class=\"math\">5 × <span class=\"frac\"><span>3</span><span>4</span></span></span> ?",
+      "stem": "Which expression is equivalent to 5 × (3)/(4) ?",
+      "prose": "Which expression is equivalent to  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>1</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>1</span></span> − <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 7,
+      "reviewed": true
+    },
+    "g5-2024-003": {
+      "id": "g5-2024-003",
+      "item": 3,
+      "stemHtml": "A diagram of a right rectangular prism made of unit cubes is shown below. What measurement for the right rectangular prism is equal to the total number of cubes?",
+      "stem": "A diagram of a right rectangular prism made of unit cubes is shown below. What measurement for the right rectangular prism is equal to the total number of cubes?",
+      "prose": "A diagram of a right rectangular prism made of unit cubes is shown below. What measurement for the right rectangular prism is equal to the total number of cubes?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "area",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "height",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "perimeter",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "volume",
+          "isCorrect": true
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2024/q03.png",
+          "type": "Diagram",
+          "alt": "A right rectangular prism built from unit cubes, 4 long, 2 deep and 2 tall, with a key.",
+          "longDescription": "The prism is 4 cubes long, 2 cubes deep and 2 cubes tall. The key shows that one cube equals 1 cubic unit."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 8,
+      "reviewed": true
+    },
+    "g5-2024-004": {
+      "id": "g5-2024-004",
+      "item": 4,
+      "stemHtml": "What is 34.275 rounded to the nearest hundredth?",
+      "stem": "What is 34.275 rounded to the nearest hundredth?",
+      "prose": "What is 34.275 rounded to the nearest hundredth?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "34.0",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "34.3",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "34.27",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "34.28",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 8,
+      "reviewed": true
+    },
+    "g5-2024-007": {
+      "id": "g5-2024-007",
+      "item": 7,
+      "stemHtml": "A group of <span class=\"math\">4</span> gold miners found <span class=\"math\">10</span> ounces of gold. The miners shared the gold equally. How much gold, in ounces, did each miner receive?",
+      "stem": "A group of 4 gold miners found 10 ounces of gold. The miners shared the gold equally. How much gold, in ounces, did each miner receive?",
+      "prose": "A group of  gold miners found  ounces of gold. The miners shared the gold equally. How much gold, in ounces, did each miner receive?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>4</span><span>10</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">2 <span class=\"frac\"><span>2</span><span>10</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">2 <span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 9,
+      "reviewed": true
+    },
+    "g5-2024-009": {
+      "id": "g5-2024-009",
+      "item": 9,
+      "stemHtml": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic inches, of the figure?",
+      "stem": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic inches, of the figure?",
+      "prose": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic inches, of the figure?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "35",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "184",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "240",
+          "isCorrect": false
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2024/q09.png",
+          "type": "Diagram",
+          "alt": "An L-shaped solid with its dimensions labelled in inches.",
+          "longDescription": "The solid is 10 in. long and 2 in. deep. Most of it is 8 in. tall; a section 3 in. long at the right end rises to 12 in."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 10,
+      "reviewed": true
+    },
+    "g5-2024-010": {
+      "id": "g5-2024-010",
+      "item": 10,
+      "stemHtml": "Steven has <span class=\"math\">3</span> cups of raisins. He shares all the raisins equally among himself and his friends. If each person gets <span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span> cup of raisins, how many people, in total, get raisins?",
+      "stem": "Steven has 3 cups of raisins. He shares all the raisins equally among himself and his friends. If each person gets (1)/(4) cup of raisins, how many people, in total, get raisins?",
+      "prose": "Steven has  cups of raisins. He shares all the raisins equally among himself and his friends. If each person gets  cup of raisins, how many people, in total, get raisins?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">1</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">4</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">7</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">12</span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 10,
+      "reviewed": true
+    },
+    "g5-2024-012": {
+      "id": "g5-2024-012",
+      "item": 12,
+      "stemHtml": "Saul has $6.00 in quarters. He uses all of the quarters to play video games. If each game requires 3 quarters, what is the total number of video games that Saul plays?",
+      "stem": "Saul has $6.00 in quarters. He uses all of the quarters to play video games. If each game requires 3 quarters, what is the total number of video games that Saul plays?",
+      "prose": "Saul has $6.00 in quarters. He uses all of the quarters to play video games. If each game requires 3 quarters, what is the total number of video games that Saul plays?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "8",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "18",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 11,
+      "reviewed": true
+    },
+    "g5-2024-015": {
+      "id": "g5-2024-015",
+      "item": 15,
+      "stemHtml": "A company has an annual employee picnic. The company rents buses to transport the employees to the picnic area. There are 1,320 employees. Each bus carries a total of 54 employees. What is the minimum number of buses the company needs to transport all of the employees to the picnic area?",
+      "stem": "A company has an annual employee picnic. The company rents buses to transport the employees to the picnic area. There are 1,320 employees. Each bus carries a total of 54 employees. What is the minimum number of buses the company needs to transport all of the employees to the picnic area?",
+      "prose": "A company has an annual employee picnic. The company rents buses to transport the employees to the picnic area. There are 1,320 employees. Each bus carries a total of 54 employees. What is the minimum number of buses the company needs to transport all of the employees to the picnic area?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "25",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "26",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "27",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 12,
+      "reviewed": true
+    },
+    "g5-2024-016": {
+      "id": "g5-2024-016",
+      "item": 16,
+      "stemHtml": "Which comparison is true?",
+      "stem": "Which comparison is true?",
+      "prose": "Which comparison is true?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">0.04 &gt; 0.14</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">0.83 &gt; 0.92</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">0.27 &lt; 0.36</span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">0.52 &lt; 0.49</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 12,
+      "reviewed": true
+    },
+    "g5-2024-019": {
+      "id": "g5-2024-019",
+      "item": 19,
+      "stemHtml": "Which statement about the relationship between parallelograms and rectangles is true?",
+      "stem": "Which statement about the relationship between parallelograms and rectangles is true?",
+      "prose": "Which statement about the relationship between parallelograms and rectangles is true?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "All parallelograms are rectangles, but not all rectangles are parallelograms.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "All rectangles are parallelograms, but not all parallelograms are rectangles.",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "All rectangles are parallelograms, and all parallelograms are rectangles.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Not all parallelograms are rectangles, and not all rectangles are parallelograms.",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 13,
+      "reviewed": true
+    },
+    "g5-2024-027": {
+      "id": "g5-2024-027",
+      "item": 27,
+      "stemHtml": "What is the value of the expression <span class=\"math\"><span class=\"frac\"><span>1</span><span>7</span></span></span> <span class=\"math\">÷ 5</span> ?",
+      "stem": "What is the value of the expression (1)/(7) ÷ 5 ?",
+      "prose": "What is the value of the expression  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>35</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>12</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>7</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>6</span><span>7</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 14,
+      "reviewed": true
+    },
+    "g5-2024-028": {
+      "id": "g5-2024-028",
+      "item": 28,
+      "stemHtml": "Marcel has <span class=\"math\">2 <span class=\"frac\"><span>1</span><span>3</span></span></span> cups of milk. He uses <span class=\"math\"><span class=\"frac\"><span>2</span><span>3</span></span></span> cup for his cereal and <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>4</span></span></span> cups for a pancake recipe. How much milk, in cups, does Marcel have remaining?",
+      "stem": "Marcel has 2 (1)/(3) cups of milk. He uses (2)/(3) cup for his cereal and 1 (1)/(4) cups for a pancake recipe. How much milk, in cups, does Marcel have remaining?",
+      "prose": "Marcel has  cups of milk. He uses  cup for his cereal and  cups for a pancake recipe. How much milk, in cups, does Marcel have remaining?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>12</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>7</span><span>12</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>12</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>11</span><span>12</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 14,
+      "reviewed": true
+    },
+    "g5-2024-030": {
+      "id": "g5-2024-030",
+      "item": 30,
+      "stemHtml": "What is the area, in square units, of a rectangle with side lengths <span class=\"math\">3 <span class=\"frac\"><span>3</span><span>4</span></span></span> units and <span class=\"math\">9 <span class=\"frac\"><span>1</span><span>2</span></span></span> units?",
+      "stem": "What is the area, in square units, of a rectangle with side lengths 3 (3)/(4) units and 9 (1)/(2) units?",
+      "prose": "What is the area, in square units, of a rectangle with side lengths  units and  units?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">13 <span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">27<span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">35 <span class=\"frac\"><span>5</span><span>8</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">47<span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 15,
+      "reviewed": true
+    },
+    "g5-2024-031": {
+      "id": "g5-2024-031",
+      "item": 31,
+      "stemHtml": "Rida is walking on a trail that is 2.5 kilometers long. She has walked 0.72 kilometer of the trail so far. How many more kilometers does Rida still need to walk to complete the trail?",
+      "stem": "Rida is walking on a trail that is 2.5 kilometers long. She has walked 0.72 kilometer of the trail so far. How many more kilometers does Rida still need to walk to complete the trail?",
+      "prose": "Rida is walking on a trail that is 2.5 kilometers long. She has walked 0.72 kilometer of the trail so far. How many more kilometers does Rida still need to walk to complete the trail?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.53",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "0.97",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "1.78",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "3.22",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2024-032": {
+      "id": "g5-2024-032",
+      "item": 32,
+      "stemHtml": "What is the value of the expression shown below?",
+      "stem": "What is the value of the expression shown below?",
+      "prose": "What is the value of the expression shown below?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [
+        "<span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>2</span><span>3</span></span> − <span class=\"frac\"><span>1</span><span>4</span></span></span>"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>2</span><span>1</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>4</span><span>9</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>11</span><span>12</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>17</span><span>12</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2024-033": {
+      "id": "g5-2024-033",
+      "item": 33,
+      "stemHtml": "Lisa drew a four-sided shape that had exactly one pair of parallel lines and t wo right angles. Which list correctly classifies the shape Lisa drew?",
+      "stem": "Lisa drew a four-sided shape that had exactly one pair of parallel lines and t wo right angles. Which list correctly classifies the shape Lisa drew?",
+      "prose": "Lisa drew a four-sided shape that had exactly one pair of parallel lines and t wo right angles. Which list correctly classifies the shape Lisa drew?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "square, rhombus, quadrilateral",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "trapezoid, quadrilateral, polygon",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "rectangle, parallelogram, polygon",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "rhombus, parallelogram, quadrilateral",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2024-034": {
+      "id": "g5-2024-034",
+      "item": 34,
+      "stemHtml": "Elsie has two equal-sized bags of rice. One bag is <span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span></span> full, and the other bag is <span class=\"math\"><span class=\"frac\"><span>1</span><span>5</span></span></span> full. She combines the rice into one of the bags. What fraction of a full bag of rice does Elsie now have after combining the rice?",
+      "stem": "Elsie has two equal-sized bags of rice. One bag is (1)/(3) full, and the other bag is (1)/(5) full. She combines the rice into one of the bags. What fraction of a full bag of rice does Elsie now have after combining the rice?",
+      "prose": "Elsie has two equal-sized bags of rice. One bag is  full, and the other bag is  full. She combines the rice into one of the bags. What fraction of a full bag of rice does Elsie now have after combining the rice?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>2</span><span>15</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>8</span><span>15</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2024-035": {
+      "id": "g5-2024-035",
+      "item": 35,
+      "stemHtml": "The distance between two houses on a street is 450 meters. What is the distance measured in kilometers?",
+      "stem": "The distance between two houses on a street is 450 meters. What is the distance measured in kilometers?",
+      "prose": "The distance between two houses on a street is 450 meters. What is the distance measured in kilometers?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "45",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "4.5",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "0.45",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "0.045",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2024-036": {
+      "id": "g5-2024-036",
+      "item": 36,
+      "stemHtml": "Calvin has a box in the shape of a right rectangular prism. He packs it with unit cubes to determine its volume. The dimensions of the box are listed below. <span class=\"math\">•</span> length: 16 inches <span class=\"math\">•</span> width: 7 inches <span class=\"math\">•</span> height: 8 inches Each unit cube is 1 cubic inch. How many unit cubes will Calvin need to completely fill the box?",
+      "stem": "Calvin has a box in the shape of a right rectangular prism. He packs it with unit cubes to determine its volume. The dimensions of the box are listed below. • length: 16 inches • width: 7 inches • height: 8 inches Each unit cube is 1 cubic inch. How many unit cubes will Calvin need to completely fill the box?",
+      "prose": "Calvin has a box in the shape of a right rectangular prism. He packs it with unit cubes to determine its volume. The dimensions of the box are listed below. length: 16 inches width: 7 inches height: 8 inches Each unit cube is 1 cubic inch. How many unit cubes will Calvin need to completely fill the box?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer    unit cubes"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 22,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "896 unit cubes",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 7 (PDF page 9)",
+        "check": "16 x 7 x 8 = 896. All three dimensions are in this item's own stem."
+      }
+    },
+    "g5-2024-037": {
+      "id": "g5-2024-037",
+      "item": 37,
+      "stemHtml": "A family takes a cake to a party. When the family is ready to leave the party, <span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> of the cake is left. The family leaves <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> of the leftover cake at the party and takes the remaining cake home. What fraction of all of the cake does the family take home?",
+      "stem": "A family takes a cake to a party. When the family is ready to leave the party, (3)/(4) of the cake is left. The family leaves (1)/(2) of the leftover cake at the party and takes the remaining cake home. What fraction of all of the cake does the family take home?",
+      "prose": "A family takes a cake to a party. When the family is ready to leave the party,  of the cake is left. The family leaves  of the leftover cake at the party and takes the remaining cake home. What fraction of all of the cake does the family take home?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer    of the cake"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 23,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "3/8 of the cake",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 12 (PDF page 14)",
+        "check": "Half of the 3/4 left over is 3/8. Both fractions are in this item's own stem."
+      }
+    },
+    "g5-2024-038": {
+      "id": "g5-2024-038",
+      "item": 38,
+      "stemHtml": "A teacher has 55 sheets of stickers with a total of 1,320 stickers. Each sheet has the same number of stickers. How many stickers are on each sheet?",
+      "stem": "A teacher has 55 sheets of stickers with a total of 1,320 stickers. Each sheet has the same number of stickers. How many stickers are on each sheet?",
+      "prose": "A teacher has 55 sheets of stickers with a total of 1,320 stickers. Each sheet has the same number of stickers. How many stickers are on each sheet?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer    stickers"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 24,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "24 stickers",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 17 (PDF page 19)",
+        "check": "1,320 divided by 55 is 24. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2024-039": {
+      "id": "g5-2024-039",
+      "item": 39,
+      "stemHtml": "Students in a fifth-grade math class measured the lengths of 12 erasers. The line plot below shows the results. What is the total length, in inches, of all the erasers when they are lined up end to end?",
+      "stem": "Students in a fifth-grade math class measured the lengths of 12 erasers. The line plot below shows the results. What is the total length, in inches, of all the erasers when they are lined up end to end?",
+      "prose": "Students in a fifth-grade math class measured the lengths of 12 erasers. The line plot below shows the results. What is the total length, in inches, of all the erasers when they are lined up end to end?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer    inches"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2024/q39.png",
+          "type": "Dot Plot",
+          "alt": "A line plot titled Eraser Lengths, in inches, from 0 to 1 in quarters.",
+          "longDescription": "The line plot is titled Eraser Lengths, with the axis labeled Length (inches), marked 0, 1/4, 1/2, 3/4 and 1. There are 6 Xs above 1/4, 3 above 1/2 and 3 above 3/4."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 25,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "5 1/4 inches, or 21/4",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 22 (PDF page 24)",
+        "check": "Six erasers of 1/4, three of 1/2 and three of 3/4 make 6/4 + 6/4 + 9/4 = 21/4. The counts are in this item's line plot."
+      }
+    },
+    "g5-2024-040": {
+      "id": "g5-2024-040",
+      "item": 40,
+      "stemHtml": "A table top is completely covered with square tiles as shown below. Each square tile has a side length of <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> foot. What is the area, in square feet, of the table top?",
+      "stem": "A table top is completely covered with square tiles as shown below. Each square tile has a side length of (1)/(2) foot. What is the area, in square feet, of the table top?",
+      "prose": "A table top is completely covered with square tiles as shown below. Each square tile has a side length of foot. What is the area, in square feet, of the table top?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer    square feet"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2024/q40.png",
+          "type": "Diagram",
+          "alt": "A rectangle covered by a grid of square tiles, one tile's sides marked one half foot.",
+          "longDescription": "The grid is 5 tiles wide and 7 tiles tall. The width and height of one tile are each labeled 1/2 ft."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 26,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "8 3/4 square feet, or 35/4",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 32 (PDF page 34)",
+        "check": "The top is 5 tiles by 7 tiles, so 5/2 by 7/2 feet, which is 35/4. The tile count is in this item's figure and the side length in its stem."
+      }
+    },
+    "g5-2024-041": {
+      "id": "g5-2024-041",
+      "item": 41,
+      "stemHtml": "Rosa and Steve each have a baseball card collection. Steve has <span class=\"math\"><span class=\"frac\"><span>1</span><span>8</span></span></span> as many baseball cards in his collection as Rosa. Who has more baseball cards? Be sure to include what you know about fractions in your answer.",
+      "stem": "Rosa and Steve each have a baseball card collection. Steve has (1)/(8) as many baseball cards in his collection as Rosa. Who has more baseball cards? Be sure to include what you know about fractions in your answer.",
+      "prose": "Rosa and Steve each have a baseball card collection. Steve has  as many baseball cards in his collection as Rosa. Who has more baseball cards? Be sure to include what you know about fractions in your answer.",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain your answer."
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 27,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "Rosa has more cards: multiplying Rosa's number by 1/8, a fraction less than one, gives a smaller number",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 42 (PDF page 44)",
+        "check": "Steve has 1/8 as many as Rosa. The fraction is in this item's own stem."
+      }
+    },
+    "g5-2024-042": {
+      "id": "g5-2024-042",
+      "item": 42,
+      "stemHtml": "A student incorrectly wrote the number three hundred sixty-two and four hundred eight thousandths in expanded form as shown below. What error did the student make when writing the number in expanded form?",
+      "stem": "A student incorrectly wrote the number three hundred sixty-two and four hundred eight thousandths in expanded form as shown below. What error did the student make when writing the number in expanded form?",
+      "prose": "A student incorrectly wrote the number three hundred sixty-two and four hundred eight thousandths in expanded form as shown below. What error did the student make when writing the number in expanded form?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Be sure to include the correct number in standard form in your answer.",
+        "Explain your answer."
+      ],
+      "display": [
+        "<span class=\"math\">(3 × 100) + (6 × 10) + (2 × 1) + (4 × <span class=\"frac\"><span>1</span><span>10</span></span>) + (8 × <span class=\"frac\"><span>1</span><span>100</span></span>)</span>"
+      ],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 28,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "362.408: the 0 belongs in the hundredths (x 1/100) and the 8 in the thousandths (x 1/1,000)",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 52 (PDF page 54)",
+        "check": "Three hundred sixty-two and four hundred eight thousandths is 362.408. The student's expression is this item's own displayed expression."
+      }
+    },
+    "g5-2024-043": {
+      "id": "g5-2024-043",
+      "item": 43,
+      "stemHtml": "The base of the right rectangular prism shown below is filled with unit cubes. How many more unit cubes are needed to completely fill the right rectangular prism?",
+      "stem": "The base of the right rectangular prism shown below is filled with unit cubes. How many more unit cubes are needed to completely fill the right rectangular prism?",
+      "prose": "The base of the right rectangular prism shown below is filled with unit cubes. How many more unit cubes are needed to completely fill the right rectangular prism?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain how you determined your answer."
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2024/q43.png",
+          "type": "Diagram",
+          "alt": "A right rectangular prism whose bottom layer is filled with unit cubes, with a key.",
+          "longDescription": "The prism is 6 units long, 2 units deep and 8 units tall. Its bottom layer is filled with unit cubes, 6 by 2. The key shows that one cube equals 1 cubic unit."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 29,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "84 more cubes",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 62 (PDF page 64)",
+        "check": "The prism holds 6 x 2 x 8 = 96 and the base layer already has 12. All three dimensions are in this item's figure."
+      }
+    },
+    "g5-2024-044": {
+      "id": "g5-2024-044",
+      "item": 44,
+      "stemHtml": "Liam makes and sells handmade blankets. He buys 18 yards of fabric at a rate of $6.75 per yard. Liam uses 1.5 yards of fabric to make each blanket, and uses all of the fabric. Liam sells each blanket for $18.75. What is the profit Liam makes after buying the fabric and selling all the blankets?",
+      "stem": "Liam makes and sells handmade blankets. He buys 18 yards of fabric at a rate of $6.75 per yard. Liam uses 1.5 yards of fabric to make each blanket, and uses all of the fabric. Liam sells each blanket for $18.75. What is the profit Liam makes after buying the fabric and selling all the blankets?",
+      "prose": "Liam makes and sells handmade blankets. He buys 18 yards of fabric at a rate of $6.75 per yard. Liam uses 1.5 yards of fabric to make each blanket, and uses all of the fabric. Liam sells each blanket for $18.75. What is the profit Liam makes after buying the fabric and selling all the blankets?",
+      "creditLine": "This question is worth 3 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer   $"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 30,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "$103.50",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 72 (PDF page 74)",
+        "check": "Fabric costs 18 x $6.75 = $121.50; 18 / 1.5 = 12 blankets sell for $225; $225 - $121.50 = $103.50. Every number is in this item's own stem."
+      }
+    },
+    "g5-2025-003": {
+      "id": "g5-2025-003",
+      "item": 3,
+      "stemHtml": "What is the quotient of <span class=\"math\">2,550 ÷ 25</span> ?",
+      "stem": "What is the quotient of 2,550 ÷ 25 ?",
+      "prose": "What is the quotient of  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">100</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">102</span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">105</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">120</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 7,
+      "reviewed": true
+    },
+    "g5-2025-005": {
+      "id": "g5-2025-005",
+      "item": 5,
+      "stemHtml": "Which number has a 2 in the tens place?",
+      "stem": "Which number has a 2 in the tens place?",
+      "prose": "Which number has a 2 in the tens place?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.26",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "2.09",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "3.726",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "425.9",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 7,
+      "reviewed": true
+    },
+    "g5-2025-009": {
+      "id": "g5-2025-009",
+      "item": 9,
+      "stemHtml": "Which expression is equivalent to <span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span> × 7</span> ?",
+      "stem": "Which expression is equivalent to (3)/(4) × 7 ?",
+      "prose": "Which expression is equivalent to  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">3 × 4 ÷ 7</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">3 × 7 ÷ 4</span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">3 ÷ 4 ÷ 7</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">3 × 7 × 4</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 8,
+      "reviewed": true
+    },
+    "g5-2025-010": {
+      "id": "g5-2025-010",
+      "item": 10,
+      "stemHtml": "The first layer of a right rectangular prism is shown below. Each small cube has a volume of 1 cubic unit. The height of the entire right rectangular prism is 6 unit cubes. What is the volume, in cubic units, of this prism?",
+      "stem": "The first layer of a right rectangular prism is shown below. Each small cube has a volume of 1 cubic unit. The height of the entire right rectangular prism is 6 unit cubes. What is the volume, in cubic units, of this prism?",
+      "prose": "The first layer of a right rectangular prism is shown below. Each small cube has a volume of 1 cubic unit. The height of the entire right rectangular prism is 6 unit cubes. What is the volume, in cubic units, of this prism?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "15",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "23",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "60",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "90",
+          "isCorrect": true
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2025/q10.png",
+          "type": "Diagram",
+          "alt": "One layer of unit cubes, the first layer of a prism, with a key.",
+          "longDescription": "The layer is 5 cubes long and 3 cubes deep. The key shows that one cube equals 1 cubic unit."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 9,
+      "reviewed": true
+    },
+    "g5-2025-011": {
+      "id": "g5-2025-011",
+      "item": 11,
+      "stemHtml": "A baker has <span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span> of a box of muffin mix. He pours all the muffin mix equally into <span class=\"math\">3</span> bowls. What fraction of the whole box of muffin mix is in each bowl?",
+      "stem": "A baker has (1)/(4) of a box of muffin mix. He pours all the muffin mix equally into 3 bowls. What fraction of the whole box of muffin mix is in each bowl?",
+      "prose": "A baker has  of a box of muffin mix. He pours all the muffin mix equally into  bowls. What fraction of the whole box of muffin mix is in each bowl?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>12</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 9,
+      "reviewed": true
+    },
+    "g5-2025-013": {
+      "id": "g5-2025-013",
+      "item": 13,
+      "stemHtml": "Jamie has aquarium rocks that come in bags that weigh <span class=\"math\">2 <span class=\"frac\"><span>2</span><span>5</span></span></span> pounds each. She has <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span></span> bags of rocks. What is the total weight, in pounds, of the aquarium rocks that Jamie has?",
+      "stem": "Jamie has aquarium rocks that come in bags that weigh 2 (2)/(5) pounds each. She has 1 (1)/(2) bags of rocks. What is the total weight, in pounds, of the aquarium rocks that Jamie has?",
+      "prose": "Jamie has aquarium rocks that come in bags that weigh  pounds each. She has  bags of rocks. What is the total weight, in pounds, of the aquarium rocks that Jamie has?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>3</span><span>5</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>3</span><span>7</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>3</span><span>5</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>9</span><span>10</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 10,
+      "reviewed": true
+    },
+    "g5-2025-014": {
+      "id": "g5-2025-014",
+      "item": 14,
+      "stemHtml": "What is the value of <span class=\"math\"><span class=\"frac\"><span>34</span><span>100</span></span> + <span class=\"frac\"><span>2</span><span>10</span></span></span> ?",
+      "stem": "What is the value of (34)/(100) + (2)/(10) ?",
+      "prose": "What is the value of  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>54</span><span>100</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>54</span><span>10</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>36</span><span>100</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>36</span><span>10</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 10,
+      "reviewed": true
+    },
+    "g5-2025-015": {
+      "id": "g5-2025-015",
+      "item": 15,
+      "stemHtml": "Which shape always has four sides of equal length?",
+      "stem": "Which shape always has four sides of equal length?",
+      "prose": "Which shape always has four sides of equal length?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "rectangle",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "rhombus",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "parallelogram",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "trapezoid",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 11,
+      "reviewed": true
+    },
+    "g5-2025-020": {
+      "id": "g5-2025-020",
+      "item": 20,
+      "stemHtml": "What is 63.4368 rounded to the nearest hundredth?",
+      "stem": "What is 63.4368 rounded to the nearest hundredth?",
+      "prose": "What is 63.4368 rounded to the nearest hundredth?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "63.4",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "63.43",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "63.44",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "63.437",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 12,
+      "reviewed": true
+    },
+    "g5-2025-026": {
+      "id": "g5-2025-026",
+      "item": 26,
+      "stemHtml": "Sheri walks <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>3</span></span></span> miles to the store. From the store she walks <span class=\"math\"><span class=\"frac\"><span>2</span><span>5</span></span></span> of a mile to a friend’s house. What is the total distance, in miles, that Sheri walks?",
+      "stem": "Sheri walks 1 (1)/(3) miles to the store. From the store she walks (2)/(5) of a mile to a friend’s house. What is the total distance, in miles, that Sheri walks?",
+      "prose": "Sheri walks  miles to the store. From the store she walks  of a mile to a friend’s house. What is the total distance, in miles, that Sheri walks?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>8</span><span>15</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>6</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>11</span><span>15</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 14,
+      "reviewed": true
+    },
+    "g5-2025-028": {
+      "id": "g5-2025-028",
+      "item": 28,
+      "stemHtml": "In which number does the digit 6 represent a value that is one tenth the value represented by the digit 6 in the number 506.42 ?",
+      "stem": "In which number does the digit 6 represent a value that is one tenth the value represented by the digit 6 in the number 506.42 ?",
+      "prose": "In which number does the digit 6 represent a value that is one tenth the value represented by the digit 6 in the number 506.42 ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "504.26",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "540.62",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "560.42",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "604.25",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 15,
+      "reviewed": true
+    },
+    "g5-2025-029": {
+      "id": "g5-2025-029",
+      "item": 29,
+      "stemHtml": "The figure shown below is made of unit cubes. The bottom layer of the figure is identical to the top layer. What is the volume, in cubic units, of the figure?",
+      "stem": "The figure shown below is made of unit cubes. The bottom layer of the figure is identical to the top layer. What is the volume, in cubic units, of the figure?",
+      "prose": "The figure shown below is made of unit cubes. The bottom layer of the figure is identical to the top layer. What is the volume, in cubic units, of the figure?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "16",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "30",
+          "isCorrect": false
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2025/q29.png",
+          "type": "Diagram",
+          "alt": "A figure two cubes tall made of unit cubes, its two layers identical.",
+          "longDescription": "Each layer is a row of 5 cubes with 1 cube behind it near the left end and 2 cubes in front of it, 8 cubes a layer."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 15,
+      "reviewed": true
+    },
+    "g5-2025-031": {
+      "id": "g5-2025-031",
+      "item": 31,
+      "stemHtml": "A company owner spends $1,488 for tickets to a baseball game. The price of each ticket is $24. How many tickets does the company owner buy?",
+      "stem": "A company owner spends $1,488 for tickets to a baseball game. The price of each ticket is $24. How many tickets does the company owner buy?",
+      "prose": "A company owner spends $1,488 for tickets to a baseball game. The price of each ticket is $24. How many tickets does the company owner buy?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "62",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "68",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "74",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "75",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2025-032": {
+      "id": "g5-2025-032",
+      "item": 32,
+      "stemHtml": "An art teacher makes green paint by combining 2 quarts of yellow paint and 3 pints of blue paint. How much green paint, in cups, does the art teacher make?",
+      "stem": "An art teacher makes green paint by combining 2 quarts of yellow paint and 3 pints of blue paint. How much green paint, in cups, does the art teacher make?",
+      "prose": "An art teacher makes green paint by combining 2 quarts of yellow paint and 3 pints of blue paint. How much green paint, in cups, does the art teacher make?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "14",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "20",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2025-033": {
+      "id": "g5-2025-033",
+      "item": 33,
+      "stemHtml": "Which expression is equivalent to <span class=\"math\">1 <span class=\"frac\"><span>5</span><span>14</span></span> − <span class=\"frac\"><span>3</span><span>4</span></span></span> ?",
+      "stem": "Which expression is equivalent to 1 (5)/(14) − (3)/(4) ?",
+      "prose": "Which expression is equivalent to  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>15</span><span>14</span></span> − <span class=\"frac\"><span>13</span><span>14</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>33</span><span>28</span></span> − <span class=\"frac\"><span>3</span><span>28</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>38</span><span>28</span></span> − <span class=\"frac\"><span>21</span><span>28</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>19</span><span>56</span></span> − <span class=\"frac\"><span>3</span><span>56</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 20,
+      "reviewed": true
+    },
+    "g5-2025-034": {
+      "id": "g5-2025-034",
+      "item": 34,
+      "stemHtml": "Jaylah is buying her favorite candy at a store. The cost for each piece of candy is $0.63. Jaylah buys 5 pieces of candy. She pays with a $5.00 bill. What is the total amount of money she should get in change?",
+      "stem": "Jaylah is buying her favorite candy at a store. The cost for each piece of candy is $0.63. Jaylah buys 5 pieces of candy. She pays with a $5.00 bill. What is the total amount of money she should get in change?",
+      "prose": "Jaylah is buying her favorite candy at a store. The cost for each piece of candy is $0.63. Jaylah buys 5 pieces of candy. She pays with a $5.00 bill. What is the total amount of money she should get in change?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.55",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "$1.85",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "$3.05",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "$3.15",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2025-035": {
+      "id": "g5-2025-035",
+      "item": 35,
+      "stemHtml": "Which statement about parallelograms is true?",
+      "stem": "Which statement about parallelograms is true?",
+      "prose": "Which statement about parallelograms is true?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "All parallelograms are squares.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "All parallelograms are rectangles.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "All parallelograms are rhombuses.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "All parallelograms are quadrilaterals.",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2025-036": {
+      "id": "g5-2025-036",
+      "item": 36,
+      "stemHtml": "A right rectangular prism is shown below. The volume of the prism is 90 cubic feet. What is the width, w, in feet, of the prism?",
+      "stem": "A right rectangular prism is shown below. The volume of the prism is 90 cubic feet. What is the width, w, in feet, of the prism?",
+      "prose": "A right rectangular prism is shown below. The volume of the prism is 90 cubic feet. What is the width, w, in feet, of the prism?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer   w =  feet"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2025/q36.png",
+          "type": "Diagram",
+          "alt": "A right rectangular prism 6 feet long and 3 feet tall, its width labelled w.",
+          "longDescription": "The length is marked 6 ft, the height 3 ft, and the width w."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 22,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "w = 5 feet",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 7 (PDF page 9)",
+        "check": "90 divided by 6 x 3 = 18 is 5. All three numbers are in this item's figure and stem."
+      }
+    },
+    "g5-2025-037": {
+      "id": "g5-2025-037",
+      "item": 37,
+      "stemHtml": "Last week, Nancy hiked <span class=\"math\">7<span class=\"frac\"><span>3</span><span>4</span></span></span> miles. This week, she swam <span class=\"math\"><span class=\"frac\"><span>2</span><span>3</span></span></span> the distance she hiked last week. How many miles did Nancy swim this week?",
+      "stem": "Last week, Nancy hiked 7(3)/(4) miles. This week, she swam (2)/(3) the distance she hiked last week. How many miles did Nancy swim this week?",
+      "prose": "Last week, Nancy hiked  miles. This week, she swam  the distance she hiked last week. How many miles did Nancy swim this week?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer    miles"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 23,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "5 1/6 miles, or 31/6",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 12 (PDF page 14)",
+        "check": "7 3/4 x 2/3 = 31/4 x 2/3 = 62/12 = 5 1/6. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2025-038": {
+      "id": "g5-2025-038",
+      "item": 38,
+      "stemHtml": "Leia has <span class=\"math\">5</span> pounds of chocolate that she will put into bags. She puts <span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span></span> pound of the chocolate into each bag. Into how many bags does Leia put the chocolate?",
+      "stem": "Leia has 5 pounds of chocolate that she will put into bags. She puts (1)/(3) pound of the chocolate into each bag. Into how many bags does Leia put the chocolate?",
+      "prose": "Leia has  pounds of chocolate that she will put into bags. She puts  pound of the chocolate into each bag. Into how many bags does Leia put the chocolate?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer    bags"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 24,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "15 bags",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 17 (PDF page 19)",
+        "check": "5 divided by 1/3 is 15. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2025-039": {
+      "id": "g5-2025-039",
+      "item": 39,
+      "stemHtml": "A diagram of a rectangle with given dimensions is shown below. What is the area, in square feet, of the rectangle?",
+      "stem": "A diagram of a rectangle with given dimensions is shown below. What is the area, in square feet, of the rectangle?",
+      "prose": "A diagram of a rectangle with given dimensions is shown below. What is the area, in square feet, of the rectangle?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer    square feet"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2025/q39.png",
+          "type": "Diagram",
+          "alt": "A rectangle with its length and width labelled in feet.",
+          "longDescription": "The rectangle is 2 3/4 ft long and 1 1/2 ft wide."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 25,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "4 1/8 square feet, or 33/8",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 22 (PDF page 24)",
+        "check": "1 1/2 x 2 3/4 = 3/2 x 11/4 = 33/8. Both dimensions are in this item's figure."
+      }
+    },
+    "g5-2025-040": {
+      "id": "g5-2025-040",
+      "item": 40,
+      "stemHtml": "Write a comparison statement using <span class=\"math\">&gt;</span>, <span class=\"math\">&lt;</span>, or <span class=\"math\">=</span> that shows the relationship between the numbers <span class=\"math\">157.890</span> and <span class=\"math\">157.809</span>.",
+      "stem": "Write a comparison statement using >, <, or = that shows the relationship between the numbers 157.890 and 157.809.",
+      "prose": "Write a comparison statement using , , or  that shows the relationship between the numbers and .",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain how you know your answer is correct."
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 26,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "157.890 > 157.809: the hundredths digit is larger in 157.890",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 32 (PDF page 34)",
+        "check": "The whole number and tenths agree, and 9 hundredths beat 0. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2025-041": {
+      "id": "g5-2025-041",
+      "item": 41,
+      "stemHtml": "Two right rectangular prisms were combined to make the figure shown below. What is the total volume, in cubic centimeters, of the figure?",
+      "stem": "Two right rectangular prisms were combined to make the figure shown below. What is the total volume, in cubic centimeters, of the figure?",
+      "prose": "Two right rectangular prisms were combined to make the figure shown below. What is the total volume, in cubic centimeters, of the figure?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answercubic centimeters"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2025/q41.png",
+          "type": "Diagram",
+          "alt": "A solid made of two right rectangular prisms, with its dimensions labelled in centimeters.",
+          "longDescription": "The solid is 12 cm long and 6 cm deep. A base 2 cm tall runs the whole length, and at the left end a block 4 cm long rises to a total height of 5 cm."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 27,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "216 cubic centimeters",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 42 (PDF page 44)",
+        "check": "The base is 12 x 6 x 2 = 144 and the raised block is 4 x 6 x 3 = 72. Every dimension is in this item's figure."
+      }
+    },
+    "g5-2025-042": {
+      "id": "g5-2025-042",
+      "item": 42,
+      "stemHtml": "A teacher writes the equation <span class=\"math\">6 × <span class=\"frac\"><span>3</span><span>3</span></span></span> <span class=\"math\">= 6</span> on the board. A student says the equation is wrong because multiplying <span class=\"math\">6</span> by a fraction results in a product that is less than <span class=\"math\">6</span>. Is the student correct?",
+      "stem": "A teacher writes the equation 6 × (3)/(3) = 6 on the board. A student says the equation is wrong because multiplying 6 by a fraction results in a product that is less than 6. Is the student correct?",
+      "prose": "A teacher writes the equation  on the board. A student says the equation is wrong because multiplying  by a fraction results in a product that is less than . Is the student correct?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain your answer."
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 28,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "The student is incorrect: 3/3 equals 1, so 6 x 3/3 = 6",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 52 (PDF page 54)",
+        "check": "Multiplying by a fraction equal to one leaves the number unchanged. The equation is in this item's own stem."
+      }
+    },
+    "g5-2025-043": {
+      "id": "g5-2025-043",
+      "item": 43,
+      "stemHtml": "The Science Club tests paper airplane designs by measuring how far they fly. The results are recorded in the line plot shown below. What is the difference, in yards, between the longest and shortest flights?",
+      "stem": "The Science Club tests paper airplane designs by measuring how far they fly. The results are recorded in the line plot shown below. What is the difference, in yards, between the longest and shortest flights?",
+      "prose": "The Science Club tests paper airplane designs by measuring how far they fly. The results are recorded in the line plot shown below. What is the difference, in yards, between the longest and shortest flights?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer   yards"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2025/q43.png",
+          "type": "Dot Plot",
+          "alt": "A line plot titled Paper Airplane Flights, in yards, from 9 to 12 in quarters.",
+          "longDescription": "The axis is labeled Distance (yards), marked from 9 to 12 in quarters. There is 1 X above 9 3/4, 4 above 10, 3 above 10 1/4, 2 above 10 1/2, 3 above 10 3/4, 6 above 11, 2 above 11 1/4 and 1 above 11 1/2."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 29,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "1 3/4 yards",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 62 (PDF page 64)",
+        "check": "The longest flight is 11 1/2 and the shortest 9 3/4. Both are in this item's line plot."
+      }
+    },
+    "g5-2025-044": {
+      "id": "g5-2025-044",
+      "item": 44,
+      "stemHtml": "Josh is training for a race. The number of miles he runs each month for three months is shown below. <span class=\"math\">•</span> Josh runs 12.35 miles in March. <span class=\"math\">•</span> Josh runs 3 times as many miles in April as in March. <span class=\"math\">•</span> Josh runs 43.1 more miles in May than he ran in March. What is the total number of miles Josh runs for these three months?",
+      "stem": "Josh is training for a race. The number of miles he runs each month for three months is shown below. • Josh runs 12.35 miles in March. • Josh runs 3 times as many miles in April as in March. • Josh runs 43.1 more miles in May than he ran in March. What is the total number of miles Josh runs for these three months?",
+      "prose": "Josh is training for a race. The number of miles he runs each month for three months is shown below. Josh runs 12.35 miles in March. Josh runs 3 times as many miles in April as in March. Josh runs 43.1 more miles in May than he ran in March. What is the total number of miles Josh runs for these three months?",
+      "creditLine": "This question is worth 3 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer    miles"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 30,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "104.85 miles",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 72 (PDF page 74)",
+        "check": "March 12.35, April 12.35 x 3 = 37.05, May 12.35 + 43.1 = 55.45; the total is 104.85. Every number is in this item's own stem."
+      }
+    },
+    "g5-2026-001": {
+      "id": "g5-2026-001",
+      "item": 1,
+      "stemHtml": "Which number makes the comparison shown below true? 44.325 > <span class=\"math\">____</span>",
+      "stem": "Which number makes the comparison shown below true? 44.325 > ____",
+      "prose": "Which number makes the comparison shown below true? 44.325 >",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "44.235",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "44.325",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "44.352",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "44.532",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 4,
+      "reviewed": true
+    },
+    "g5-2026-002": {
+      "id": "g5-2026-002",
+      "item": 2,
+      "stemHtml": "Which expression shows the number <span class=\"math\">43.564</span> in expanded form?",
+      "stem": "Which expression shows the number 43.564 in expanded form?",
+      "prose": "Which expression shows the number  in expanded form?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">(4 × 100) + (3 × 10) + (5 × 1) + (6 × <span class=\"frac\"><span>1</span><span>10</span></span>) + (4 × <span class=\"frac\"><span>1</span><span>100</span></span>)</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">(4 × 10) + (3 × 1) + (5 × <span class=\"frac\"><span>1</span><span>10</span></span>) + (6 × <span class=\"frac\"><span>1</span><span>100</span></span>) + (4 × <span class=\"frac\"><span>1</span><span>1,000</span></span>)</span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">(4 × 10) + (3 × 1) + (5 × <span class=\"frac\"><span>1</span><span>1,000</span></span>) + (6 × <span class=\"frac\"><span>1</span><span>100</span></span>) + (4 × <span class=\"frac\"><span>1</span><span>10</span></span>)</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">(4 × 100) + (3 × 10) + (5 × <span class=\"frac\"><span>1</span><span>1,000</span></span>) + (6 × <span class=\"frac\"><span>1</span><span>100</span></span>) + (4 × <span class=\"frac\"><span>1</span><span>10</span></span>)</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 4,
+      "reviewed": true
+    },
+    "g5-2026-003": {
+      "id": "g5-2026-003",
+      "item": 3,
+      "stemHtml": "A diagram of a right rectangular prism is shown below. What is the volume, in cubic feet, of the right rectangular prism?",
+      "stem": "A diagram of a right rectangular prism is shown below. What is the volume, in cubic feet, of the right rectangular prism?",
+      "prose": "A diagram of a right rectangular prism is shown below. What is the volume, in cubic feet, of the right rectangular prism?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "280",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "210",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "41",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "35",
+          "isCorrect": false
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2026/q03.png",
+          "type": "Diagram",
+          "alt": "A right rectangular prism with its dimensions labelled in feet.",
+          "longDescription": "The prism is 7 ft long, 5 ft deep and 6 ft tall. Hidden edges are drawn dashed."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 5,
+      "reviewed": true
+    },
+    "g5-2026-004": {
+      "id": "g5-2026-004",
+      "item": 4,
+      "stemHtml": "Gina works <span class=\"math\">6 <span class=\"frac\"><span>1</span><span>3</span></span></span> hours on Tuesday and <span class=\"math\">4<span class=\"frac\"><span>1</span><span>2</span></span></span> hours on Thursday. What is the total number of hours Gina works on these two days?",
+      "stem": "Gina works 6 (1)/(3) hours on Tuesday and 4(1)/(2) hours on Thursday. What is the total number of hours Gina works on these two days?",
+      "prose": "Gina works  hours on Tuesday and  hours on Thursday. What is the total number of hours Gina works on these two days?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">10 <span class=\"frac\"><span>1</span><span>6</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">10 <span class=\"frac\"><span>1</span><span>5</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">10 <span class=\"frac\"><span>2</span><span>5</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">10 <span class=\"frac\"><span>5</span><span>6</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 5,
+      "reviewed": true
+    },
+    "g5-2026-005": {
+      "id": "g5-2026-005",
+      "item": 5,
+      "stemHtml": "A teacher buys 1,176 prizes for a school event. The teacher places all the prizes into 14 baskets with the same number of prizes in each basket. How many prizes are in each basket?",
+      "stem": "A teacher buys 1,176 prizes for a school event. The teacher places all the prizes into 14 baskets with the same number of prizes in each basket. How many prizes are in each basket?",
+      "prose": "A teacher buys 1,176 prizes for a school event. The teacher places all the prizes into 14 baskets with the same number of prizes in each basket. How many prizes are in each basket?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "74",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "76",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "84",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "86",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 6,
+      "reviewed": true
+    },
+    "g5-2026-006": {
+      "id": "g5-2026-006",
+      "item": 6,
+      "stemHtml": "Mariam draws a quadrilateral with exactly one set of parallel lines. Which type of figure does she draw?",
+      "stem": "Mariam draws a quadrilateral with exactly one set of parallel lines. Which type of figure does she draw?",
+      "prose": "Mariam draws a quadrilateral with exactly one set of parallel lines. Which type of figure does she draw?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "square",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "rectangle",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "trapezoid",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "parallelogram",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 6,
+      "reviewed": true
+    },
+    "g5-2026-007": {
+      "id": "g5-2026-007",
+      "item": 7,
+      "stemHtml": "Savannah walks a total of 21.7 miles in 7 days. She walks the same distance every day. How many miles does she walk each day?",
+      "stem": "Savannah walks a total of 21.7 miles in 7 days. She walks the same distance every day. How many miles does she walk each day?",
+      "prose": "Savannah walks a total of 21.7 miles in 7 days. She walks the same distance every day. How many miles does she walk each day?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.01",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "3.10",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "30.1",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "31.0",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 6,
+      "reviewed": true
+    },
+    "g5-2026-009": {
+      "id": "g5-2026-009",
+      "item": 9,
+      "stemHtml": "Which statement describes the product of the expression <span class=\"math\"><span class=\"frac\"><span>2</span><span>5</span></span> × <span class=\"frac\"><span>3</span><span>3</span></span></span> ?",
+      "stem": "Which statement describes the product of the expression (2)/(5) × (3)/(3) ?",
+      "prose": "Which statement describes the product of the expression  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is between <span class=\"math\">1</span> and <span class=\"math\">2</span>.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "It is between <span class=\"math\"><span class=\"frac\"><span>2</span><span>5</span></span></span> and <span class=\"math\">1</span>.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "It is equal to <span class=\"math\"><span class=\"frac\"><span>2</span><span>5</span></span></span>.",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "It is less than <span class=\"math\"><span class=\"frac\"><span>2</span><span>5</span></span></span>.",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 7,
+      "reviewed": true
+    },
+    "g5-2026-010": {
+      "id": "g5-2026-010",
+      "item": 10,
+      "stemHtml": "The table below shows the amount of snow that fell in Mr. Green’s yard each month for five months. What is the total amount of snow, in inches, that fell in Mr. Green’s yard during the five months?",
+      "stem": "The table below shows the amount of snow that fell in Mr. Green’s yard each month for five months. What is the total amount of snow, in inches, that fell in Mr. Green’s yard during the five months?",
+      "prose": "The table below shows the amount of snow that fell in Mr. Green’s yard each month for five months. What is the total amount of snow, in inches, that fell in Mr. Green’s yard during the five months?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "42",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "46",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "82",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "90",
+          "isCorrect": true
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2026/q10.png",
+          "type": "Data Table",
+          "alt": "A table titled Snow in Mr. Green's Yard, giving the snowfall for five months.",
+          "longDescription": "The table has two columns, Month and Amount of Snow. November, 10 in.; December, 1 ft 7 in.; January, 2 ft 5 in.; February, 1 ft 9 in.; March, 11 in."
+        }
+      ],
+      "tablesInImage": true,
+      "choicesInImage": false,
+      "sourcePage": 8,
+      "reviewed": true
+    },
+    "g5-2026-011": {
+      "id": "g5-2026-011",
+      "item": 11,
+      "stemHtml": "Zahra has <span class=\"math\">7<span class=\"frac\"><span>3</span><span>8</span></span></span> yards of string. She uses <span class=\"math\">5 <span class=\"frac\"><span>1</span><span>4</span></span></span> yards of the string to wrap gifts. What is the length, in yards, of the remaining string?",
+      "stem": "Zahra has 7(3)/(8) yards of string. She uses 5 (1)/(4) yards of the string to wrap gifts. What is the length, in yards, of the remaining string?",
+      "prose": "Zahra has  yards of string. She uses  yards of the string to wrap gifts. What is the length, in yards, of the remaining string?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">2 <span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">2 <span class=\"frac\"><span>1</span><span>3</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">2 <span class=\"frac\"><span>1</span><span>8</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 8,
+      "reviewed": true
+    },
+    "g5-2026-012": {
+      "id": "g5-2026-012",
+      "item": 12,
+      "stemHtml": "In which number does the digit 6 represent a value that is one tenth the value represented by the digit 6 in 786,543 ?",
+      "stem": "In which number does the digit 6 represent a value that is one tenth the value represented by the digit 6 in 786,543 ?",
+      "prose": "In which number does the digit 6 represent a value that is one tenth the value represented by the digit 6 in 786,543 ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "589,632",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "675,432",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "764,132",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "798,562",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 9,
+      "reviewed": true
+    },
+    "g5-2026-013": {
+      "id": "g5-2026-013",
+      "item": 13,
+      "stemHtml": "A student records the time they spend reading each day for 8 days. They start to make a line plot using the data collected. The data table and the line plot are shown below. What data points does the student need to add to complete the line plot?",
+      "stem": "A student records the time they spend reading each day for 8 days. They start to make a line plot using the data collected. The data table and the line plot are shown below. What data points does the student need to add to complete the line plot?",
+      "prose": "A student records the time they spend reading each day for 8 days. They start to make a line plot using the data collected. The data table and the line plot are shown below. What data points does the student need to add to complete the line plot?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span> and <span class=\"math\">1 <span class=\"frac\"><span>2</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>2</span><span>4</span></span></span> and <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> and <span class=\"math\">1 <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> and <span class=\"math\">1 <span class=\"frac\"><span>2</span><span>4</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2026/q13.png",
+          "type": "Data Table and Dot Plot",
+          "alt": "A table of eight reading times in hours beside an unfinished line plot of them.",
+          "longDescription": "The table, titled Time Spent Reading (Hours), lists 1 3/4, 1 1/4, 3/4, 3/4, 2/4, 1 2/4, 0 and 2. The line plot, titled Time Spent Reading, runs from 0 to 2 in quarters with the axis labeled Time (hours), and has one X each above 0, 2/4, 3/4, 1 1/4, 1 3/4 and 2."
+        }
+      ],
+      "tablesInImage": true,
+      "choicesInImage": false,
+      "sourcePage": 9,
+      "reviewed": true
+    },
+    "g5-2026-015": {
+      "id": "g5-2026-015",
+      "item": 15,
+      "stemHtml": "A student uses unit cubes to build the figure shown below. What is the volume, in cubic units, of the figure?",
+      "stem": "A student uses unit cubes to build the figure shown below. What is the volume, in cubic units, of the figure?",
+      "prose": "A student uses unit cubes to build the figure shown below. What is the volume, in cubic units, of the figure?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "22",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "34",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "40",
+          "isCorrect": false
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2026/q15.png",
+          "type": "Diagram",
+          "alt": "A U-shaped figure two cubes tall built from unit cubes, with a key.",
+          "longDescription": "The figure is two identical layers of cubes, each a U shape of 11 cubes. The key shows that one cube equals 1 unit cube."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 10,
+      "reviewed": true
+    },
+    "g5-2026-016": {
+      "id": "g5-2026-016",
+      "item": 16,
+      "stemHtml": "A division equation is shown below. <span class=\"math\">4 ÷ <span class=\"frac\"><span>1</span><span>5</span></span></span> <span class=\"math\">= ____</span> Which related multiplication equation can be used to find the solution?",
+      "stem": "A division equation is shown below. 4 ÷ (1)/(5) = ____ Which related multiplication equation can be used to find the solution?",
+      "prose": "A division equation is shown below.  Which related multiplication equation can be used to find the solution?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">4 × 5 = ____</span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">4 × <span class=\"frac\"><span>1</span><span>5</span></span></span> <span class=\"math\">= ____</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">4 × ____ = 5</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">4 × ____ = <span class=\"frac\"><span>1</span><span>5</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 11,
+      "reviewed": true
+    },
+    "g5-2026-017": {
+      "id": "g5-2026-017",
+      "item": 17,
+      "stemHtml": "A bakery uses <span class=\"math\">5</span> kilograms of flour to make <span class=\"math\">8</span> batches of cookies. Each batch uses the same amount of flour. How much flour is needed for <span class=\"math\">1</span> batch of cookies?",
+      "stem": "A bakery uses 5 kilograms of flour to make 8 batches of cookies. Each batch uses the same amount of flour. How much flour is needed for 1 batch of cookies?",
+      "prose": "A bakery uses  kilograms of flour to make  batches of cookies. Each batch uses the same amount of flour. How much flour is needed for  batch of cookies?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>5</span></span></span> kilogram",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>8</span></span></span> kilogram",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>3</span><span>8</span></span></span> kilograms",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>3</span><span>5</span></span></span> kilograms",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 11,
+      "reviewed": true
+    },
+    "g5-2026-018": {
+      "id": "g5-2026-018",
+      "item": 18,
+      "stemHtml": "Nicole drew the fraction models shown below to help her find the value of <span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span> <span class=\"math\">+ <span class=\"frac\"><span>2</span><span>3</span></span></span>. What is the value of <span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span> <span class=\"math\">+ <span class=\"frac\"><span>2</span><span>3</span></span></span>?",
+      "stem": "Nicole drew the fraction models shown below to help her find the value of (1)/(4) + (2)/(3). What is the value of (1)/(4) + (2)/(3)?",
+      "prose": "Nicole drew the fraction models shown below to help her find the value of. What is the value of?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>7</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>11</span><span>12</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>11</span><span>24</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2026/q18.png",
+          "type": "Diagram",
+          "alt": "Two fraction models, each a rectangle divided into 12 equal parts in 3 rows of 4.",
+          "longDescription": "In the left model the first column is shaded, 3 of the 12 parts, showing 1/4. In the right model the top two rows are shaded, 8 of the 12 parts, showing 2/3."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 12,
+      "reviewed": true
+    },
+    "g5-2026-019": {
+      "id": "g5-2026-019",
+      "item": 19,
+      "stemHtml": "A right rectangular prism has a volume of 90 cubic inches. The height of the prism is 6 inches and the width of the prism is 3 inches. What is the length, in inches, of the prism?",
+      "stem": "A right rectangular prism has a volume of 90 cubic inches. The height of the prism is 6 inches and the width of the prism is 3 inches. What is the length, in inches, of the prism?",
+      "prose": "A right rectangular prism has a volume of 90 cubic inches. The height of the prism is 6 inches and the width of the prism is 3 inches. What is the length, in inches, of the prism?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "72",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "99",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 12,
+      "reviewed": true
+    },
+    "g5-2026-020": {
+      "id": "g5-2026-020",
+      "item": 20,
+      "stemHtml": "Which value is equivalent to <span class=\"math\">0.35</span> ?",
+      "stem": "Which value is equivalent to 0.35 ?",
+      "prose": "Which value is equivalent to  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>35</span><span>10</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>35</span><span>100</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>5</span><span>10</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>5</span><span>100</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 13,
+      "reviewed": true
+    },
+    "g5-2026-021": {
+      "id": "g5-2026-021",
+      "item": 21,
+      "stemHtml": "Caleb has two pets. His cat weighs <span class=\"math\">8<span class=\"frac\"><span>3</span><span>4</span></span></span> pounds. His dog weighs <span class=\"math\">4<span class=\"frac\"><span>1</span><span>2</span></span></span> times as much as his cat. What is the weight, in pounds, of Caleb’s dog?",
+      "stem": "Caleb has two pets. His cat weighs 8(3)/(4) pounds. His dog weighs 4(1)/(2) times as much as his cat. What is the weight, in pounds, of Caleb’s dog?",
+      "prose": "Caleb has two pets. His cat weighs  pounds. His dog weighs  times as much as his cat. What is the weight, in pounds, of Caleb’s dog?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">12 <span class=\"frac\"><span>4</span><span>6</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">13 <span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">32 <span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">39 <span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 13,
+      "reviewed": true
+    },
+    "g5-2026-023": {
+      "id": "g5-2026-023",
+      "item": 23,
+      "stemHtml": "Jamal lives 3.65 miles away from school. Terry lives 1.78 miles farther from school than Jamal. How many miles from school does Terry live?",
+      "stem": "Jamal lives 3.65 miles away from school. Terry lives 1.78 miles farther from school than Jamal. How many miles from school does Terry live?",
+      "prose": "Jamal lives 3.65 miles away from school. Terry lives 1.78 miles farther from school than Jamal. How many miles from school does Terry live?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.87",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "2.13",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "4.33",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "5.43",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 14,
+      "reviewed": true
+    },
+    "g5-2026-024": {
+      "id": "g5-2026-024",
+      "item": 24,
+      "stemHtml": "What is the value of the expression shown below?",
+      "stem": "What is the value of the expression shown below?",
+      "prose": "What is the value of the expression shown below?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [
+        "<span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span> ÷ 15</span>"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>45</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>5</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">5</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">45</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 14,
+      "reviewed": true
+    },
+    "g5-2026-025": {
+      "id": "g5-2026-025",
+      "item": 25,
+      "stemHtml": "What is the area, in square units, of a rectangle with side lengths of <span class=\"math\"><span class=\"frac\"><span>4</span><span>12</span></span></span> units and <span class=\"math\"><span class=\"frac\"><span>7</span><span>8</span></span></span> units?",
+      "stem": "What is the area, in square units, of a rectangle with side lengths of (4)/(12) units and (7)/(8) units?",
+      "prose": "What is the area, in square units, of a rectangle with side lengths of  units and  units?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>11</span><span>20</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>22</span><span>40</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>28</span><span>86</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>28</span><span>96</span></span></span>",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 14,
+      "reviewed": true
+    },
+    "g5-2026-026": {
+      "id": "g5-2026-026",
+      "item": 26,
+      "stemHtml": "What is the number 256.754 rounded to the nearest hundredth?",
+      "stem": "What is the number 256.754 rounded to the nearest hundredth?",
+      "prose": "What is the number 256.754 rounded to the nearest hundredth?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "256.7",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "256.8",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "256.75",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "256.76",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 15,
+      "reviewed": true
+    },
+    "g5-2026-028": {
+      "id": "g5-2026-028",
+      "item": 28,
+      "stemHtml": "Val combines the ingredients shown below to make fruit punch. <span class=\"math\">•</span> 3 cups water <span class=\"math\">•</span> 4 pints pineapple juice <span class=\"math\">•</span> 8 fluid ounces orange juice <span class=\"math\">•</span> 16 fluid ounces lemonade How many cups of fruit punch does Val make?",
+      "stem": "Val combines the ingredients shown below to make fruit punch. • 3 cups water • 4 pints pineapple juice • 8 fluid ounces orange juice • 16 fluid ounces lemonade How many cups of fruit punch does Val make?",
+      "prose": "Val combines the ingredients shown below to make fruit punch. 3 cups water 4 pints pineapple juice 8 fluid ounces orange juice 16 fluid ounces lemonade How many cups of fruit punch does Val make?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "14",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "31",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 15,
+      "reviewed": true
+    },
+    "g5-2026-029": {
+      "id": "g5-2026-029",
+      "item": 29,
+      "stemHtml": "What is the value of the expression <span class=\"math\">5 <span class=\"frac\"><span>1</span><span>4</span></span></span> <span class=\"math\">− 2 <span class=\"frac\"><span>5</span><span>6</span></span></span> ?",
+      "stem": "What is the value of the expression 5 (1)/(4) − 2 (5)/(6) ?",
+      "prose": "What is the value of the expression  ?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">2 <span class=\"frac\"><span>5</span><span>12</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">2 <span class=\"frac\"><span>7</span><span>12</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>5</span><span>12</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">3 <span class=\"frac\"><span>7</span><span>12</span></span></span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 16,
+      "reviewed": true
+    },
+    "g5-2026-030": {
+      "id": "g5-2026-030",
+      "item": 30,
+      "stemHtml": "Julia uses 1inch cubes to build a right rectangular prism. The base of the prism is 4 inches by 6 inches. The prism is 7 inches tall. What is the total number of 1inch cubes she uses to build the prism?",
+      "stem": "Julia uses 1inch cubes to build a right rectangular prism. The base of the prism is 4 inches by 6 inches. The prism is 7 inches tall. What is the total number of 1inch cubes she uses to build the prism?",
+      "prose": "Julia uses 1inch cubes to build a right rectangular prism. The base of the prism is 4 inches by 6 inches. The prism is 7 inches tall. What is the total number of 1inch cubes she uses to build the prism?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "24",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "168",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "280",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 16,
+      "reviewed": true
+    },
+    "g5-2026-031": {
+      "id": "g5-2026-031",
+      "item": 31,
+      "stemHtml": "The list below shows the number of pounds of blueberries a farmer sold on two different days. <span class=\"math\">•</span> Monday: <span class=\"math\">3 <span class=\"frac\"><span>1</span><span>2</span></span></span> pounds <span class=\"math\">•</span> Wednesday: <span class=\"math\">4<span class=\"frac\"><span>7</span><span>8</span></span></span> pounds How many fewer pounds of blueberries did the farmer sell on Monday than on Wednesday?",
+      "stem": "The list below shows the number of pounds of blueberries a farmer sold on two different days. • Monday: 3 (1)/(2) pounds • Wednesday: 4(7)/(8) pounds How many fewer pounds of blueberries did the farmer sell on Monday than on Wednesday?",
+      "prose": "The list below shows the number of pounds of blueberries a farmer sold on two different days. Monday:  pounds Wednesday:  pounds How many fewer pounds of blueberries did the farmer sell on Monday than on Wednesday?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">1 <span class=\"frac\"><span>6</span><span>8</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">2</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2026-032": {
+      "id": "g5-2026-032",
+      "item": 32,
+      "stemHtml": "Melissa bought 2 binders with a price of $3.49 each and 1 pack of pencils with a price of $2.79. What is the total amount Melissa paid for the binders and pencils?",
+      "stem": "Melissa bought 2 binders with a price of $3.49 each and 1 pack of pencils with a price of $2.79. What is the total amount Melissa paid for the binders and pencils?",
+      "prose": "Melissa bought 2 binders with a price of $3.49 each and 1 pack of pencils with a price of $2.79. What is the total amount Melissa paid for the binders and pencils?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$9.77",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "$8.57",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "$6.98",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "$6.28",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 21,
+      "reviewed": true
+    },
+    "g5-2026-033": {
+      "id": "g5-2026-033",
+      "item": 33,
+      "stemHtml": "Which statement about the quotient of <span class=\"math\">267.354 ÷ 10<sup>2</sup></span> is true?",
+      "stem": "Which statement about the quotient of 267.354 ÷ 10^2 is true?",
+      "prose": "Which statement about the quotient of  is true?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The decimal point is between the <span class=\"math\">5</span> and the <span class=\"math\">4</span>.",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "The decimal point is between the <span class=\"math\">3</span> and the <span class=\"math\">5</span>.",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "The decimal point is between the <span class=\"math\">6</span> and the <span class=\"math\">7</span>.",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "The decimal point is between the <span class=\"math\">2</span> and the <span class=\"math\">6</span>.",
+          "isCorrect": true
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 22,
+      "reviewed": true
+    },
+    "g5-2026-034": {
+      "id": "g5-2026-034",
+      "item": 34,
+      "stemHtml": "There are <span class=\"math\">624</span> books in the library and <span class=\"math\"><span class=\"frac\"><span>3</span><span>8</span></span></span> of them are fiction books. Which expression represents the number of fiction books in the library?",
+      "stem": "There are 624 books in the library and (3)/(8) of them are fiction books. Which expression represents the number of fiction books in the library?",
+      "prose": "There arebooks in the library andof them are fiction books. Which expression represents the number of fiction books in the library?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">3 × (8 × 624)</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">3 × (624 ÷ 8)</span>",
+          "isCorrect": true
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">(624 ÷ 3) × 8</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">(624 ÷ 3) ÷ 8</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 22,
+      "reviewed": true
+    },
+    "g5-2026-035": {
+      "id": "g5-2026-035",
+      "item": 35,
+      "stemHtml": "The line plot below shows the weights of several bags of jelly beans. What is the total weight, in pounds, of all the bags of jelly beans?",
+      "stem": "The line plot below shows the weights of several bags of jelly beans. What is the total weight, in pounds, of all the bags of jelly beans?",
+      "prose": "The line plot below shows the weights of several bags of jelly beans. What is the total weight, in pounds, of all the bags of jelly beans?",
+      "creditLine": null,
+      "instructions": [],
+      "display": [],
+      "choices": [
+        {
+          "label": "A",
+          "text": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "isCorrect": false
+        },
+        {
+          "label": "B",
+          "text": "<span class=\"math\">8</span>",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "<span class=\"math\">9 <span class=\"frac\"><span>7</span><span>8</span></span></span>",
+          "isCorrect": true
+        },
+        {
+          "label": "D",
+          "text": "<span class=\"math\">10</span>",
+          "isCorrect": false
+        }
+      ],
+      "figures": [
+        {
+          "file": "G5-2026/q35.png",
+          "type": "Dot Plot",
+          "alt": "A line plot titled Bags of Jelly Beans, in pounds, from 0 to 1 1/2 in eighths.",
+          "longDescription": "The axis is labeled Weight (pounds), marked from 0 to 1 1/2 in eighths. There are 2 Xs above 1/2, 3 above 3/4, 1 above 1 1/8 and 4 above 1 3/8."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 23,
+      "reviewed": true
+    },
+    "g5-2026-037": {
+      "id": "g5-2026-037",
+      "item": 37,
+      "stemHtml": "Ms. Roberts has <span class=\"math\">3</span> packages of paper. She gives each student in her class <span class=\"math\"><span class=\"frac\"><span>1</span><span>8</span></span></span> of a package of paper for a project. If she gives out all of the paper to her students, how many students are in her class?",
+      "stem": "Ms. Roberts has 3 packages of paper. She gives each student in her class (1)/(8) of a package of paper for a project. If she gives out all of the paper to her students, how many students are in her class?",
+      "prose": "Ms. Roberts has  packages of paper. She gives each student in her class  of a package of paper for a project. If she gives out all of the paper to her students, how many students are in her class?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answer    students"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 24,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "24 students",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 12 (PDF page 9)",
+        "check": "3 divided by 1/8 is 24. Both numbers are in this item's own stem."
+      }
+    },
+    "g5-2026-038": {
+      "id": "g5-2026-038",
+      "item": 38,
+      "stemHtml": "The distance from a school to a post office is 5 miles. What is this distance in yards?",
+      "stem": "The distance from a school to a post office is 5 miles. What is this distance in yards?",
+      "prose": "The distance from a school to a post office is 5 miles. What is this distance in yards?",
+      "creditLine": "This question is worth 1 credit.",
+      "instructions": [
+        "Answeryards"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 25,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "8,800 yards",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 17 (PDF page 14)",
+        "check": "A mile is 1,760 yards, and 5 x 1,760 = 8,800. The distance is in this item's own stem."
+      }
+    },
+    "g5-2026-040": {
+      "id": "g5-2026-040",
+      "item": 40,
+      "stemHtml": "A student states that a square cannot also be considered a rectangle because a rectangle does not have four sides of equal length. Is the student correct? Be sure to include properties of rectangles and squares to support your answer.",
+      "stem": "A student states that a square cannot also be considered a rectangle because a rectangle does not have four sides of equal length. Is the student correct? Be sure to include properties of rectangles and squares to support your answer.",
+      "prose": "A student states that a square cannot also be considered a rectangle because a rectangle does not have four sides of equal length. Is the student correct? Be sure to include properties of rectangles and squares to support your answer.",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain how you know your answer is correct."
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 26,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "No: a rectangle is any quadrilateral with 4 right angles, and a square has four, so a square is also a rectangle",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 32 (PDF page 19)",
+        "check": "The student's claim is in this item's own stem."
+      }
+    },
+    "g5-2026-041": {
+      "id": "g5-2026-041",
+      "item": 41,
+      "stemHtml": "Bill has a rectangular shaped garden that is <span class=\"math\">16 <span class=\"frac\"><span>1</span><span>3</span></span></span> feet long and <span class=\"math\">12 <span class=\"frac\"><span>1</span><span>2</span></span></span> feet wide. What is the area, in square feet, of Bill’s garden?",
+      "stem": "Bill has a rectangular shaped garden that is 16 (1)/(3) feet long and 12 (1)/(2) feet wide. What is the area, in square feet, of Bill’s garden?",
+      "prose": "Bill has a rectangular shaped garden that is  feet long and  feet wide. What is the area, in square feet, of Bill’s garden?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer    square feet"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 27,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "204 1/6 square feet",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 42 (PDF page 29)",
+        "check": "16 1/3 x 12 1/2 = 49/3 x 25/2 = 1,225/6 = 204 1/6. Both dimensions are in this item's own stem."
+      }
+    },
+    "g5-2026-042": {
+      "id": "g5-2026-042",
+      "item": 42,
+      "stemHtml": "A number sentence is shown below. What is one value of <span class=\"math\">n</span> that will make the number sentence true?",
+      "stem": "A number sentence is shown below. What is one value of n that will make the number sentence true?",
+      "prose": "A number sentence is shown below. What is one value of  that will make the number sentence true?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Explain how you know your answer is correct."
+      ],
+      "display": [
+        "<span class=\"math\">8 × <span class=\"frac\"><span>n</span><span>5</span></span> &gt; 8</span>"
+      ],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 28,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "Any n greater than 5, for example 6, because n/5 is then more than one whole",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 52 (PDF page 39)",
+        "check": "8 x 5/5 is exactly 8, so n must exceed 5. The number sentence is this item's own displayed expression."
+      }
+    },
+    "g5-2026-043": {
+      "id": "g5-2026-043",
+      "item": 43,
+      "stemHtml": "A baker makes a cake in the shape of two right rectangular prisms, as shown below. What is the total volume, in cubic inches, of the cake?",
+      "stem": "A baker makes a cake in the shape of two right rectangular prisms, as shown below. What is the total volume, in cubic inches, of the cake?",
+      "prose": "A baker makes a cake in the shape of two right rectangular prisms, as shown below. What is the total volume, in cubic inches, of the cake?",
+      "creditLine": "This question is worth 2 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answer    cubic inches"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [
+        {
+          "file": "G5-2026/q43.png",
+          "type": "Diagram",
+          "alt": "A cake made of two right rectangular prisms, one on top of the other, with dimensions in inches.",
+          "longDescription": "The bottom prism is 15 in. long, 5 in. deep and 3 in. tall. The top prism sits at its left end and is 7 in. long and 4 in. deep; the whole cake is 8 in. tall."
+        }
+      ],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 29,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "365 cubic inches",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 62 (PDF page 49)",
+        "check": "The top prism is 7 x 4 x 5 = 140 and the bottom one 15 x 5 x 3 = 225. Every dimension is in this item's figure; the top block's height is 8 - 3."
+      }
+    },
+    "g5-2026-044": {
+      "id": "g5-2026-044",
+      "item": 44,
+      "stemHtml": "Marcus is storing his football card collection in binders. <span class=\"math\">•</span> He has 3,724 cards. <span class=\"math\">•</span> Each binder can hold 88 cards. What is the total number of binders Marcus can completely fill with his card collection? How many more cards will Marcus need to completely fill one more binder?",
+      "stem": "Marcus is storing his football card collection in binders. • He has 3,724 cards. • Each binder can hold 88 cards. What is the total number of binders Marcus can completely fill with his card collection? How many more cards will Marcus need to completely fill one more binder?",
+      "prose": "Marcus is storing his football card collection in binders. He has 3,724 cards. Each binder can hold 88 cards. What is the total number of binders Marcus can completely fill with his card collection? How many more cards will Marcus need to completely fill one more binder?",
+      "creditLine": "This question is worth 3 credits.",
+      "instructions": [
+        "Show your work.",
+        "Answerbinders",
+        "Show your work.",
+        "Answercards"
+      ],
+      "display": [],
+      "choices": [],
+      "figures": [],
+      "tablesInImage": false,
+      "choicesInImage": false,
+      "sourcePage": 30,
+      "reviewed": true,
+      "constructedResponse": {
+        "answer": "42 binders; 60 more cards",
+        "note": null,
+        "source": "NYSED exemplary response, scoring materials page 72 (PDF page 59)",
+        "check": "3,724 divided by 88 is 42 remainder 28, and 88 - 28 = 60. Both numbers are in this item's own stem."
+      }
+    },
     "g6-2023-002": {
       "id": "g6-2023-002",
       "item": 2,
@@ -2992,12 +7074,13 @@
     "g6-2025-046": {
       "id": "g6-2025-046",
       "item": 46,
-      "stemHtml": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
-      "stem": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
-      "prose": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
+      "stemHtml": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
+      "stem": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
+      "prose": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
       "creditLine": "This question is worth 3 credits.",
       "instructions": [
         "Show your work.",
+        "Answerx =",
         "Show your work.",
         "Answer$"
       ],
@@ -6587,7 +10670,7 @@
       "creditLine": null,
       "instructions": [],
       "display": [
-        "<span class=\"math\">−6.8 + 6.4 + = 0 ____</span>"
+        "<span class=\"math\">−6.8 + 6.4 + ____ = 0</span>"
       ],
       "choices": [
         {
@@ -8948,12 +13031,13 @@
     "g7-2026-045": {
       "id": "g7-2026-045",
       "item": 45,
-      "stemHtml": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of <span class=\"math\">120</span> students in the sixth grade? Answerstudents",
-      "stem": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of 120 students in the sixth grade? Answerstudents",
-      "prose": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of  students in the sixth grade? Answerstudents",
+      "stemHtml": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of <span class=\"math\">120</span> students in the sixth grade?",
+      "stem": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of 120 students in the sixth grade?",
+      "prose": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of  students in the sixth grade?",
       "creditLine": "This question is worth 2 credits.",
       "instructions": [
-        "Show your work."
+        "Show your work.",
+        "Answerstudents"
       ],
       "display": [],
       "choices": [],
@@ -11080,12 +15164,13 @@
     "g8-2024-042": {
       "id": "g8-2024-042",
       "item": 42,
-      "stemHtml": "In the figure below, line p is parallel to line q and lines <span class=\"math\">AD</span> and <span class=\"math\">AF</span> are transversals. What is the measure, in degrees, of <span class=\"math\">∠BAC</span>? Answerdegrees",
-      "stem": "In the figure below, line p is parallel to line q and lines AD and AF are transversals. What is the measure, in degrees, of ∠BAC? Answerdegrees",
-      "prose": "In the figure below, line p is parallel to line q and linesandare transversals. What is the measure, in degrees, of? Answerdegrees",
+      "stemHtml": "In the figure below, line p is parallel to line q and lines <span class=\"math\">AD</span> and <span class=\"math\">AF</span> are transversals. What is the measure, in degrees, of <span class=\"math\">∠BAC</span>?",
+      "stem": "In the figure below, line p is parallel to line q and lines AD and AF are transversals. What is the measure, in degrees, of ∠BAC?",
+      "prose": "In the figure below, line p is parallel to line q and linesandare transversals. What is the measure, in degrees, of?",
       "creditLine": "This question is worth 2 credits.",
       "instructions": [
-        "Show your work."
+        "Show your work.",
+        "Answerdegrees"
       ],
       "display": [],
       "choices": [],

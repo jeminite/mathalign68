@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "generatedBy": "tools/extract_item_map.py",
+    "generated": "2026-12-19",
+    "testId": "g5-2024",
+    "grade": 5,
+    "year": 2024,
+    "source": "sources/2024-released-items-math-g5.pdf",
+    "pdfPageCount": 32,
+    "mapPages": [
+      32
+    ],
+    "headerPage": 32,
+    "columns": [
+      "Question",
+      "Type",
+      "Key",
+      "Points",
+      "Standard",
+      "Domain",
+      "Secondary"
+    ],
+    "standardsEra": "nextgen",
+    "releasedItems": 28,
+    "multipleChoice": 19,
+    "constructedResponse": 9,
+    "creditsReleased": 35,
+    "repairs": []
+  },
+  "items": [
+    {
+      "item": 1,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "D",
+      "credits": 1,
+      "standard": "NY-5.NBT.7",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.89,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 123.2,
+        "raw": "1 | Multiple | Choice | D | 1 | NGLS.Math.Content.NY-5.NBT.7 | Number | and | Operations | in | Base | Ten | 0.89",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 2,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "C",
+      "credits": 1,
+      "standard": "NY-5.NF.4a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.75,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 136.5,
+        "raw": "2 | Multiple | Choice | C | 1 | NGLS.Math.Content.NY-5.NF.4a | Number | and | Operations | - | Fractions | 0.75",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 3,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "D",
+      "credits": 1,
+      "standard": "NY-5.MD.3a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Measurement and Data",
+      "subscore": null,
+      "pValue": 0.7,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 149.9,
+        "raw": "3 | Multiple | Choice | D | 1 | NGLS.Math.Content.NY-5.MD.3a | Measurement | and | Data | 0.70",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 4,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "D",
+      "credits": 1,
+      "standard": "NY-5.NBT.4",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.62,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 163.2,
+        "raw": "4 | Multiple | Choice | D | 1 | NGLS.Math.Content.NY-5.NBT.4 | Number | and | Operations | in | Base | Ten | 0.62",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 7,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "D",
+      "credits": 1,
+      "standard": "NY-5.NF.3",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.43,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 176.5,
+        "raw": "7 | Multiple | Choice | D | 1 | NGLS.Math.Content.NY-5.NF.3 | Number | and | Operations | - | Fractions | 0.43",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 9,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "C",
+      "credits": 1,
+      "standard": "NY-5.MD.5c",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Measurement and Data",
+      "subscore": null,
+      "pValue": 0.51,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 189.8,
+        "raw": "9 | Multiple | Choice | C | 1 | NGLS.Math.Content.NY-5.MD.5c | Measurement | and | Data | 0.51",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 10,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "D",
+      "credits": 1,
+      "standard": "NY-5.NF.7c",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.71,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 203.1,
+        "raw": "10 | Multiple | Choice | D | 1 | NGLS.Math.Content.NY-5.NF.7c | Number | and | Operations | - | Fractions | 0.71",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 12,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "B",
+      "credits": 1,
+      "standard": "NY-4.MD.2a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Measurement and Data",
+      "subscore": null,
+      "pValue": 0.54,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 216.5,
+        "raw": "12 | Multiple | Choice | B | 1 | NGLS.Math.Content.NY-4.MD.2a | Measurement | and | Data | 0.54",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 15,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "B",
+      "credits": 1,
+      "standard": "NY-5.NBT.6",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.42,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 229.8,
+        "raw": "15 | Multiple | Choice | B | 1 | NGLS.Math.Content.NY-5.NBT.6 | Number | and | Operations | in | Base | Ten | 0.42",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 16,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "C",
+      "credits": 1,
+      "standard": "NY-5.NBT.3b",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.83,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 243.1,
+        "raw": "16 | Multiple | Choice | C | 1 | NGLS.Math.Content.NY-5.NBT.3b | Number | and | Operations | in | Base | Ten | 0.83",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 19,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "B",
+      "credits": 1,
+      "standard": "NY-5.G.3",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Geometry",
+      "subscore": null,
+      "pValue": 0.48,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 256.4,
+        "raw": "19 | Multiple | Choice | B | 1 | NGLS.Math.Content.NY-5.G.3 | Geometry | 0.48",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 27,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "A",
+      "credits": 1,
+      "standard": "NY-5.NF.7a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.72,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 269.7,
+        "raw": "27 | Multiple | Choice | A | 1 | NGLS.Math.Content.NY-5.NF.7a | Number | and | Operations | - | Fractions | 0.72",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 28,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "A",
+      "credits": 1,
+      "standard": "NY-5.NF.2",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.46,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 283.1,
+        "raw": "28 | Multiple | Choice | A | 1 | NGLS.Math.Content.NY-5.NF.2 | Number | and | Operations | - | Fractions | 0.46",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 30,
+      "session": 1,
+      "type": "Multiple Choice",
+      "key": "C",
+      "credits": 1,
+      "standard": "NY-5.NF.4b",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations Session - 2 Fractions",
+      "subscore": null,
+      "pValue": 0.27,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 296.4,
+        "raw": "30 | Multiple | Choice | C | 1 | NGLS.Math.Content.NY-5.NF.4b | Number | and | Operations | Session | - | 2 | Fractions | 0.27",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 31,
+      "session": 2,
+      "type": "Multiple Choice",
+      "key": "C",
+      "credits": 1,
+      "standard": "NY-5.NBT.7",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.73,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 323.0,
+        "raw": "31 | Multiple | Choice | C | 1 | NGLS.Math.Content.NY-5.NBT.7 | Number | and | Operations | in | Base | Ten | 0.73",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 32,
+      "session": 2,
+      "type": "Multiple Choice",
+      "key": "C",
+      "credits": 1,
+      "standard": "NY-5.NF.1",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.61,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 336.3,
+        "raw": "32 | Multiple | Choice | C | 1 | NGLS.Math.Content.NY-5.NF.1 | Number | and | Operations | - | Fractions | 0.61",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 33,
+      "session": 2,
+      "type": "Multiple Choice",
+      "key": "B",
+      "credits": 1,
+      "standard": "NY-5.G.4",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Geometry",
+      "subscore": null,
+      "pValue": 0.38,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 349.7,
+        "raw": "33 | Multiple | Choice | B | 1 | NGLS.Math.Content.NY-5.G.4 | Geometry | 0.38",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 34,
+      "session": 2,
+      "type": "Multiple Choice",
+      "key": "D",
+      "credits": 1,
+      "standard": "NY-5.NF.2",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.71,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 363.0,
+        "raw": "34 | Multiple | Choice | D | 1 | NGLS.Math.Content.NY-5.NF.2 | Number | and | Operations | - | Fractions | 0.71",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 35,
+      "session": 2,
+      "type": "Multiple Choice",
+      "key": "C",
+      "credits": 1,
+      "standard": "NY-5.MD.1",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Measurement and Data",
+      "subscore": null,
+      "pValue": 0.49,
+      "avgPointsEarned": null,
+      "extraction": {
+        "anchorY": 376.3,
+        "raw": "35 | Multiple | Choice | C | 1 | NGLS.Math.Content.NY-5.MD.1 | Measurement | and | Data | 0.49",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 36,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 1,
+      "standard": "NY-5.MD.5a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Measurement and Data",
+      "subscore": null,
+      "pValue": 0.57,
+      "avgPointsEarned": 0.57,
+      "extraction": {
+        "anchorY": 389.6,
+        "raw": "36 | Constructed | Response | n/a | 1 | NGLS.Math.Content.NY-5.MD.5a | Measurement | and | Data | 0.57 | 0.57",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 37,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 1,
+      "standard": "NY-5.NF.6",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.12,
+      "avgPointsEarned": 0.12,
+      "extraction": {
+        "anchorY": 402.9,
+        "raw": "37 | Constructed | Response | n/a | 1 | NGLS.Math.Content.NY-5.NF.6 | Number | and | Operations | - | Fractions | 0.12 | 0.12",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 38,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 1,
+      "standard": "NY-5.NBT.6",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.62,
+      "avgPointsEarned": 0.62,
+      "extraction": {
+        "anchorY": 416.3,
+        "raw": "38 | Constructed | Response | n/a | 1 | NGLS.Math.Content.NY-5.NBT.6 | Number | and | Operations | in | Base | Ten | 0.62 | 0.62",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 39,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 2,
+      "standard": "NY-5.MD.2",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Measurement and Data",
+      "subscore": null,
+      "pValue": 0.49,
+      "avgPointsEarned": 0.97,
+      "extraction": {
+        "anchorY": 429.6,
+        "raw": "39 | Constructed | Response | n/a | 2 | NGLS.Math.Content.NY-5.MD.2 | Measurement | and | Data | 0.97 | 0.49",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 40,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 2,
+      "standard": "NY-5.NF.4b",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.27,
+      "avgPointsEarned": 0.54,
+      "extraction": {
+        "anchorY": 442.9,
+        "raw": "40 | Constructed | Response | n/a | 2 | NGLS.Math.Content.NY-5.NF.4b | Number | and | Operations | - | Fractions | 0.54 | 0.27",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 41,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 2,
+      "standard": "NY-5.NF.5a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations - Fractions",
+      "subscore": null,
+      "pValue": 0.22,
+      "avgPointsEarned": 0.43,
+      "extraction": {
+        "anchorY": 456.2,
+        "raw": "41 | Constructed | Response | n/a | 2 | NGLS.Math.Content.NY-5.NF.5a | Number | and | Operations | - | Fractions | 0.43 | 0.22",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 42,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 2,
+      "standard": "NY-5.NBT.3a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.24,
+      "avgPointsEarned": 0.48,
+      "extraction": {
+        "anchorY": 469.5,
+        "raw": "42 | Constructed | Response | n/a | 2 | NGLS.Math.Content.NY-5.NBT.3a | Number | and | Operations | in | Base | Ten | 0.48 | 0.24",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 43,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 2,
+      "standard": "NY-5.MD.5a",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Measurement and Data",
+      "subscore": null,
+      "pValue": 0.52,
+      "avgPointsEarned": 1.04,
+      "extraction": {
+        "anchorY": 482.9,
+        "raw": "43 | Constructed | Response | n/a | 2 | NGLS.Math.Content.NY-5.MD.5a | Measurement | and | Data | 1.04 | 0.52",
+        "repairs": [],
+        "mapPage": 32
+      }
+    },
+    {
+      "item": 44,
+      "session": 2,
+      "type": "Constructed Response",
+      "key": null,
+      "credits": 3,
+      "standard": "NY-5.NBT.7",
+      "standardsEra": "nextgen",
+      "secondaryStandards": [],
+      "domainLabel": "Number and Operations in Base Ten",
+      "subscore": null,
+      "pValue": 0.18,
+      "avgPointsEarned": 0.55,
+      "extraction": {
+        "anchorY": 496.2,
+        "raw": "44 | Constructed | Response | n/a | 3 | NGLS.Math.Content.NY-5.NBT.7 | Number | and | Operations | in | Base | Ten | 0.55 | 0.18",
+        "repairs": [],
+        "mapPage": 32
+      }
+    }
+  ]
+}

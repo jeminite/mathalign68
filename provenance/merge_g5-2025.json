@@ -1,0 +1,111 @@
+{
+  "testId": "g5-2025",
+  "status": "reviewed",
+  "answerKey": "BDBDACABCABDBAACCBD",
+  "answerKeyItems": [
+    3,
+    5,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    20,
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "keySource": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2025.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item.",
+  "constructedResponse": {
+    "36": {
+      "answer": "w = 5 feet",
+      "source": "NYSED exemplary response, scoring materials page 7 (PDF page 9)",
+      "check": "90 divided by 6 x 3 = 18 is 5. All three numbers are in this item's figure and stem."
+    },
+    "37": {
+      "answer": "5 1/6 miles, or 31/6",
+      "source": "NYSED exemplary response, scoring materials page 12 (PDF page 14)",
+      "check": "7 3/4 x 2/3 = 31/4 x 2/3 = 62/12 = 5 1/6. Both numbers are in this item's own stem."
+    },
+    "38": {
+      "answer": "15 bags",
+      "source": "NYSED exemplary response, scoring materials page 17 (PDF page 19)",
+      "check": "5 divided by 1/3 is 15. Both numbers are in this item's own stem."
+    },
+    "39": {
+      "answer": "4 1/8 square feet, or 33/8",
+      "source": "NYSED exemplary response, scoring materials page 22 (PDF page 24)",
+      "check": "1 1/2 x 2 3/4 = 3/2 x 11/4 = 33/8. Both dimensions are in this item's figure."
+    },
+    "40": {
+      "answer": "157.890 > 157.809: the hundredths digit is larger in 157.890",
+      "source": "NYSED exemplary response, scoring materials page 32 (PDF page 34)",
+      "check": "The whole number and tenths agree, and 9 hundredths beat 0. Both numbers are in this item's own stem."
+    },
+    "41": {
+      "answer": "216 cubic centimeters",
+      "source": "NYSED exemplary response, scoring materials page 42 (PDF page 44)",
+      "check": "The base is 12 x 6 x 2 = 144 and the raised block is 4 x 6 x 3 = 72. Every dimension is in this item's figure."
+    },
+    "42": {
+      "answer": "The student is incorrect: 3/3 equals 1, so 6 x 3/3 = 6",
+      "source": "NYSED exemplary response, scoring materials page 52 (PDF page 54)",
+      "check": "Multiplying by a fraction equal to one leaves the number unchanged. The equation is in this item's own stem."
+    },
+    "43": {
+      "answer": "1 3/4 yards",
+      "source": "NYSED exemplary response, scoring materials page 62 (PDF page 64)",
+      "check": "The longest flight is 11 1/2 and the shortest 9 3/4. Both are in this item's line plot."
+    },
+    "44": {
+      "answer": "104.85 miles",
+      "source": "NYSED exemplary response, scoring materials page 72 (PDF page 74)",
+      "check": "March 12.35, April 12.35 x 3 = 37.05, May 12.35 + 43.1 = 55.45; the total is 104.85. Every number is in this item's own stem."
+    }
+  },
+  "visuals": {
+    "G5-2025/q10.png": {
+      "type": "Diagram",
+      "alt": "One layer of unit cubes, the first layer of a prism, with a key.",
+      "long": "The layer is 5 cubes long and 3 cubes deep. The key shows that one cube equals 1 cubic unit."
+    },
+    "G5-2025/q29.png": {
+      "type": "Diagram",
+      "alt": "A figure two cubes tall made of unit cubes, its two layers identical.",
+      "long": "Each layer is a row of 5 cubes with 1 cube behind it near the left end and 2 cubes in front of it, 8 cubes a layer."
+    },
+    "G5-2025/q36.png": {
+      "type": "Diagram",
+      "alt": "A right rectangular prism 6 feet long and 3 feet tall, its width labelled w.",
+      "long": "The length is marked 6 ft, the height 3 ft, and the width w."
+    },
+    "G5-2025/q39.png": {
+      "type": "Diagram",
+      "alt": "A rectangle with its length and width labelled in feet.",
+      "long": "The rectangle is 2 3/4 ft long and 1 1/2 ft wide."
+    },
+    "G5-2025/q41.png": {
+      "type": "Diagram",
+      "alt": "A solid made of two right rectangular prisms, with its dimensions labelled in centimeters.",
+      "long": "The solid is 12 cm long and 6 cm deep. A base 2 cm tall runs the whole length, and at the left end a block 4 cm long rises to a total height of 5 cm."
+    },
+    "G5-2025/q43.png": {
+      "type": "Dot Plot",
+      "alt": "A line plot titled Paper Airplane Flights, in yards, from 9 to 12 in quarters.",
+      "long": "The axis is labeled Distance (yards), marked from 9 to 12 in quarters. There is 1 X above 9 3/4, 4 above 10, 3 above 10 1/4, 2 above 10 1/2, 3 above 10 3/4, 6 above 11, 2 above 11 1/4 and 1 above 11 1/2."
+    }
+  },
+  "choicesInImage": [],
+  "tablesInImage": [],
+  "reviewNotes": [
+    "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+  ]
+}

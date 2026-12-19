@@ -237,6 +237,8 @@ those maps use `NY-7.EE.4a`-shaped codes, while 2016–2022 use the older CCLS s
 standards. The older tests are available upstream and the extractor already handles their
 two-page map layout, but they are not published here.
 
+**Grade 5, 2023–2026, is published separately** as `site/data-g5.json`: 122 released items, 116 of them transcribed, with the same checks as grades 6–8 but no curriculum alignment and no page on the site yet. `site/data.json` stays grades 6–8 so that what other projects read does not change. See RESUME.md, "Grade 5".
+
 Standard codes here are **not** the same family as RegentsAlign's. These are
 `NY-<grade>.<DOMAIN>.<number><letter>` — grade digit first, no cluster letter. RegentsAlign's
 are `AI-<DOMAIN>.<number>`. Neither project reads the other; the boundary is that a code

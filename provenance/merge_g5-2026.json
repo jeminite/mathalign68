@@ -1,0 +1,125 @@
+{
+  "testId": "g5-2026",
+  "status": "reviewed",
+  "answerKey": "ABBDCCBCDDADBABCABDDADCCACBADBC",
+  "answerKeyItems": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "keySource": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2026.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item.",
+  "constructedResponse": {
+    "37": {
+      "answer": "24 students",
+      "source": "NYSED exemplary response, scoring materials page 12 (PDF page 9)",
+      "check": "3 divided by 1/8 is 24. Both numbers are in this item's own stem."
+    },
+    "38": {
+      "answer": "8,800 yards",
+      "source": "NYSED exemplary response, scoring materials page 17 (PDF page 14)",
+      "check": "A mile is 1,760 yards, and 5 x 1,760 = 8,800. The distance is in this item's own stem."
+    },
+    "40": {
+      "answer": "No: a rectangle is any quadrilateral with 4 right angles, and a square has four, so a square is also a rectangle",
+      "source": "NYSED exemplary response, scoring materials page 32 (PDF page 19)",
+      "check": "The student's claim is in this item's own stem."
+    },
+    "41": {
+      "answer": "204 1/6 square feet",
+      "source": "NYSED exemplary response, scoring materials page 42 (PDF page 29)",
+      "check": "16 1/3 x 12 1/2 = 49/3 x 25/2 = 1,225/6 = 204 1/6. Both dimensions are in this item's own stem."
+    },
+    "42": {
+      "answer": "Any n greater than 5, for example 6, because n/5 is then more than one whole",
+      "source": "NYSED exemplary response, scoring materials page 52 (PDF page 39)",
+      "check": "8 x 5/5 is exactly 8, so n must exceed 5. The number sentence is this item's own displayed expression."
+    },
+    "43": {
+      "answer": "365 cubic inches",
+      "source": "NYSED exemplary response, scoring materials page 62 (PDF page 49)",
+      "check": "The top prism is 7 x 4 x 5 = 140 and the bottom one 15 x 5 x 3 = 225. Every dimension is in this item's figure; the top block's height is 8 - 3."
+    },
+    "44": {
+      "answer": "42 binders; 60 more cards",
+      "source": "NYSED exemplary response, scoring materials page 72 (PDF page 59)",
+      "check": "3,724 divided by 88 is 42 remainder 28, and 88 - 28 = 60. Both numbers are in this item's own stem."
+    }
+  },
+  "visuals": {
+    "G5-2026/q03.png": {
+      "type": "Diagram",
+      "alt": "A right rectangular prism with its dimensions labelled in feet.",
+      "long": "The prism is 7 ft long, 5 ft deep and 6 ft tall. Hidden edges are drawn dashed."
+    },
+    "G5-2026/q10.png": {
+      "type": "Data Table",
+      "alt": "A table titled Snow in Mr. Green's Yard, giving the snowfall for five months.",
+      "long": "The table has two columns, Month and Amount of Snow. November, 10 in.; December, 1 ft 7 in.; January, 2 ft 5 in.; February, 1 ft 9 in.; March, 11 in."
+    },
+    "G5-2026/q13.png": {
+      "type": "Data Table and Dot Plot",
+      "alt": "A table of eight reading times in hours beside an unfinished line plot of them.",
+      "long": "The table, titled Time Spent Reading (Hours), lists 1 3/4, 1 1/4, 3/4, 3/4, 2/4, 1 2/4, 0 and 2. The line plot, titled Time Spent Reading, runs from 0 to 2 in quarters with the axis labeled Time (hours), and has one X each above 0, 2/4, 3/4, 1 1/4, 1 3/4 and 2."
+    },
+    "G5-2026/q15.png": {
+      "type": "Diagram",
+      "alt": "A U-shaped figure two cubes tall built from unit cubes, with a key.",
+      "long": "The figure is two identical layers of cubes, each a U shape of 11 cubes. The key shows that one cube equals 1 unit cube."
+    },
+    "G5-2026/q18.png": {
+      "type": "Diagram",
+      "alt": "Two fraction models, each a rectangle divided into 12 equal parts in 3 rows of 4.",
+      "long": "In the left model the first column is shaded, 3 of the 12 parts, showing 1/4. In the right model the top two rows are shaded, 8 of the 12 parts, showing 2/3."
+    },
+    "G5-2026/q35.png": {
+      "type": "Dot Plot",
+      "alt": "A line plot titled Bags of Jelly Beans, in pounds, from 0 to 1 1/2 in eighths.",
+      "long": "The axis is labeled Weight (pounds), marked from 0 to 1 1/2 in eighths. There are 2 Xs above 1/2, 3 above 3/4, 1 above 1 1/8 and 4 above 1 3/8."
+    },
+    "G5-2026/q43.png": {
+      "type": "Diagram",
+      "alt": "A cake made of two right rectangular prisms, one on top of the other, with dimensions in inches.",
+      "long": "The bottom prism is 15 in. long, 5 in. deep and 3 in. tall. The top prism sits at its left end and is 7 in. long and 4 in. deep; the whole cake is 8 in. tall."
+    }
+  },
+  "choicesInImage": [],
+  "tablesInImage": [
+    10,
+    13
+  ],
+  "reviewNotes": [
+    "Answer blanks drawn with a question mark on them -- item 1's '44.325 > ?' and item 16's equations -- publish as '____'. The question mark is set in a separate font on top of the underline and is not carried; the blank is in the right place.",
+    "Item 30's '1-inch cubes' reads '1inch': the hyphen is not in the PDF's text layer.",
+    "Item 31's bold 'fewer' and item 44's bold 'more' are not carried: the extractor does not keep bold.",
+    "Item 44 asks two questions; both are in the stem, and its instructions list each part's 'Show your work.' and answer line in order.",
+    "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+  ]
+}

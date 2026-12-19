@@ -1,5 +1,16 @@
 {
   "files": {
+    "2023-released-items-math-g5.pdf": {
+      "bytes": 2691555,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "released",
+      "pages": 32,
+      "path": "sources/2023-released-items-math-g5.pdf",
+      "sha256": "42c3d1a92cb0bb25adea703d5c7ba5f4d166bc37f7b224fb10a52af8e50874ba",
+      "url": "https://www.nysedregents.org/ei/math/2023/2023-released-items-math-g5.pdf",
+      "year": 2023
+    },
     "2023-released-items-math-g6.pdf": {
       "bytes": 2757971,
       "fetched": "2026-09-09",
@@ -31,6 +42,17 @@
       "path": "sources/2023-released-items-math-g8.pdf",
       "sha256": "81f80d3561f525988c0e454f8ccde3cba20789d837c050c9af756fc2a388be90",
       "url": "https://www.nysedregents.org/ei/math/2023/2023-released-items-math-g8.pdf",
+      "year": 2023
+    },
+    "2023-scoring-materials-math-g5.pdf": {
+      "bytes": 7806202,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "scoring",
+      "pages": 90,
+      "path": "sources/scoring/2023-scoring-materials-math-g5.pdf",
+      "sha256": "d42facd349bfaf89bcea4024b18476f3e06d8ad7d8862d8e3b313c53bc33d065",
+      "url": "https://www.nysedregents.org/ei/math/2023/2023-scoring-materials-math-g5.pdf",
       "year": 2023
     },
     "2023-scoring-materials-math-g6.pdf": {
@@ -66,6 +88,17 @@
       "url": "https://www.nysedregents.org/ei/math/2023/2023-scoring-materials-math-g8.pdf",
       "year": 2023
     },
+    "2024-released-items-math-g5.pdf": {
+      "bytes": 2235899,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "released",
+      "pages": 32,
+      "path": "sources/2024-released-items-math-g5.pdf",
+      "sha256": "96bc4dca01185cda99056c98391ac85d41ecf7595b2b3ec29f7595b7e7b91f93",
+      "url": "https://www.nysedregents.org/ei/math/2024/2024-released-items-math-g5.pdf",
+      "year": 2024
+    },
     "2024-released-items-math-g6.pdf": {
       "bytes": 2290731,
       "fetched": "2026-09-09",
@@ -97,6 +130,17 @@
       "path": "sources/2024-released-items-math-g8.pdf",
       "sha256": "0b169e962dea3eb1e94963c3081070d7d23ee5b90931bfe60aeab8f6e15f958e",
       "url": "https://www.nysedregents.org/ei/math/2024/2024-released-items-math-g8.pdf",
+      "year": 2024
+    },
+    "2024-scoring-materials-math-g5.pdf": {
+      "bytes": 11213003,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "scoring",
+      "pages": 88,
+      "path": "sources/scoring/2024-scoring-materials-math-g5.pdf",
+      "sha256": "7c210482e8dd089d6d056569886064e406023e7edba933766d37f9a424c6eb5c",
+      "url": "https://www.nysedregents.org/ei/math/2024/2024-scoring-materials-math-g5.pdf",
       "year": 2024
     },
     "2024-scoring-materials-math-g6.pdf": {
@@ -132,6 +176,17 @@
       "url": "https://www.nysedregents.org/ei/math/2024/2024-scoring-materials-math-g8.pdf",
       "year": 2024
     },
+    "2025-released-items-math-g5.pdf": {
+      "bytes": 1897219,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "released",
+      "pages": 32,
+      "path": "sources/2025-released-items-math-g5.pdf",
+      "sha256": "0ff1b65451bd50660b02ee408240b67d9174ba9f52f50e91e2a63536f489bdc2",
+      "url": "https://www.nysedregents.org/ei/math/2025/2025-released-items-math-g5.pdf",
+      "year": 2025
+    },
     "2025-released-items-math-g6.pdf": {
       "bytes": 2056136,
       "fetched": "2026-09-09",
@@ -163,6 +218,17 @@
       "path": "sources/2025-released-items-math-g8.pdf",
       "sha256": "090b09d8f1b40a59251c0e87a21459941e806778214e9cc9c3bf56f265a8b2c6",
       "url": "https://www.nysedregents.org/ei/math/2025/2025-released-items-math-g8.pdf",
+      "year": 2025
+    },
+    "2025-scoring-materials-math-g5.pdf": {
+      "bytes": 9576883,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "scoring",
+      "pages": 88,
+      "path": "sources/scoring/2025-scoring-materials-math-g5.pdf",
+      "sha256": "f7840b4d8cc9181c674fd852054923816933d9c8a9316a99de2ab4cf690d1059",
+      "url": "https://www.nysedregents.org/ei/math/2025/2025-scoring-materials-math-g5.pdf",
       "year": 2025
     },
     "2025-scoring-materials-math-g6.pdf": {
@@ -198,6 +264,17 @@
       "url": "https://www.nysedregents.org/ei/math/2025/2025-scoring-materials-math-g8.pdf",
       "year": 2025
     },
+    "2026-released-items-math-g5.pdf": {
+      "bytes": 1513600,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "released",
+      "pages": 32,
+      "path": "sources/2026-released-items-math-g5.pdf",
+      "sha256": "05469358f711ae1edff4338fafc7c0a5071cd9aca554243fae5f28919fb81d0b",
+      "url": "https://www.nysedregents.org/ei/math/2026/2026-released-items-math-g5.pdf",
+      "year": 2026
+    },
     "2026-released-items-math-g6.pdf": {
       "bytes": 1515582,
       "fetched": "2026-09-09",
@@ -229,6 +306,17 @@
       "path": "sources/2026-released-items-math-g8.pdf",
       "sha256": "040913393be8b91dd726bfb21a6d5a1e3f9d5ce7b7e97cea2a16800f9c2273ca",
       "url": "https://www.nysedregents.org/ei/math/2026/2026-released-items-math-g8.pdf",
+      "year": 2026
+    },
+    "2026-scoring-materials-math-g5.pdf": {
+      "bytes": 2795411,
+      "fetched": "2026-12-19",
+      "grade": 5,
+      "kind": "scoring",
+      "pages": 71,
+      "path": "sources/scoring/2026-scoring-materials-math-g5.pdf",
+      "sha256": "71fe5c91814bbbda15d810f54130f0489689243e97e8cd3ac926583bd4f77e7f",
+      "url": "https://www.nysedregents.org/ei/math/2026/2026-scoring-materials-math-g5.pdf",
       "year": 2026
     },
     "2026-scoring-materials-math-g6.pdf": {
@@ -311,6 +399,6 @@
   "meta": {
     "generatedBy": "tools/fetch_sources.py",
     "note": "Every source PDF, its URL and its sha256. preflight.py fails if a local file no longer matches its recorded hash.",
-    "updated": "2026-11-24"
+    "updated": "2026-12-19"
   }
 }

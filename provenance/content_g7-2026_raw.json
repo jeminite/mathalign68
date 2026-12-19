@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "tools/extract_items.py",
-    "generated": "2026-09-21",
+    "generated": "2026-12-19",
     "testId": "g7-2026",
     "source": "sources/2026-released-items-math-g7.pdf",
     "assetDir": "G7-2026",
@@ -1924,19 +1924,19 @@
       "credits": 2,
       "session": 2,
       "creditLine": "This question is worth 2 credits.",
-      "stemHtml": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of <span class=\"math\">120</span> students in the sixth grade? Answerstudents",
+      "stemHtml": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of <span class=\"math\">120</span> students in the sixth grade?",
       "stemLines": [
         "A group of sixth grade students recorded their favorite flavors of ice cream. The results are",
         "shown in the table below.",
         "Based on the results, what would be the predicted number of students in the entire sixth",
         "grade whose favorite ice cream flavor is chocolate, if there are a total of <span class=\"math\">120</span> students in",
-        "the sixth grade?",
-        "Answerstudents"
+        "the sixth grade?"
       ],
-      "prose": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of  students in the sixth grade? Answerstudents",
+      "prose": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of  students in the sixth grade?",
       "proseAllLines": "This question is worth 2 credits. A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of  students in the sixth grade? Show your work. Answerstudents",
       "instructions": [
-        "Show your work."
+        "Show your work.",
+        "Answerstudents"
       ],
       "choices": [],
       "choicesInImage": false,

@@ -233,6 +233,11 @@ before touching `templates/analyze/`.
 - **Never `git add -A` here.** Another Claude session works in this same tree on the
   analyser. Staging everything once swept its work into a commit of mine and needed unpicking.
   Stage explicit paths.
+- **Extract with PyMuPDF 1.26.x.** 1.27 and later no longer return Type3 glyph outlines from
+  `get_drawings()`, and every 2023 test sets its maths in Type3 fonts: the fractions come out as
+  empty holes with no error. 1.26.3 reproduces the committed raw drafts byte for byte.
+- **Grade 5 is published apart, in `site/data-g5.json`.** `site/data.json` stays grades 6-8 because
+  MS343Teaching and Grow343 read it; preflight section 3b fails if grade 5 leaks into it.
 - **poppler is not installed on this machine.** No `pdftotext`, `pdfinfo` or `pdftoppm`, which
   also means the Read tool cannot render a PDF page here. Use PyMuPDF (`import fitz`), which is
   available to system python3.9.

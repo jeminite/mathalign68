@@ -79,7 +79,7 @@ def freshness():
         check("site/index.html exists", False, "run: python3 publish.py")
         return
     site_time = min(os.path.getmtime(os.path.join(SITE, f))
-                    for f in ("index.html", "data.json")
+                    for f in ("index.html", "data.json", "data-g5.json")
                     if os.path.exists(os.path.join(SITE, f)))
     # RegentsAlign checks one canonical file. There are four or five here, and
     # the site is stale if ANY of them is newer.
@@ -149,6 +149,12 @@ def regenerability():
               drop_built(fresh) == drop_built(on_disk),
               "the published payload differs from a fresh build -- data/ was edited "
               "without re-running publish.py")
+        fresh_g5 = _payload_mod.build(feedback_url="#about",
+                                      disclaimer=_publish_mod.DISCLAIMER,
+                                      grades=_payload_mod.GRADE5)
+        check("site/data-g5.json rebuilds from data/",
+              drop_built(fresh_g5) == drop_built(load(os.path.join(SITE, "data-g5.json"))),
+              "the grade 5 payload differs from a fresh build -- re-run publish.py")
     except Exception as exc:                                  # noqa: BLE001
         skipped("site/data.json rebuilds from data/", "could not rebuild: %s" % exc)
 
@@ -234,7 +240,8 @@ def payload_counts(payload):
              if by_test.get(t, 0) != s["expectedReleasedItems"]]
     check("every test's item count matches the blueprint", not wrong, str(wrong))
 
-    check("all 12 tests are present", len(payload["tests"]) == len(blueprint["tests"]),
+    check("all %d tests are present" % len(blueprint["tests"]),
+          len(payload["tests"]) == len(blueprint["tests"]),
           "payload has %d tests" % len(payload["tests"]))
 
 
@@ -417,7 +424,9 @@ DOMAIN_WORDS = {
     "SP":  ("scatter", "bivariate", "associat", "pattern", "data", "frequenc",
             "distribution", "variabilit", "probabilit", "chance", "random",
             "sample", "inference", "population", "statistic"),
-    "OA":  ("expression", "pattern", "operation"),
+    # "multiples": grade 4's "Gain familiarity with factors and multiples.",
+    # read since grade 4's chart joined the registry for the grade 5 tests.
+    "OA":  ("expression", "pattern", "operation", "multiples"),
     "NBT": ("place value", "decimal", "multi-digit", "operations"),
     "MD":  ("measure", "data", "volume", "angle", "convert"),
     "NF":  ("fraction", "decimal"),
@@ -475,16 +484,16 @@ def standards_registry():
     check("every cluster description is about its own domain",
           not off, "\n".join(off))
 
-    # Each grade 6-8 standard's own wording, read from NYSED's standards
-    # document (2026-11-24). Before that it came from the Imagine course guides,
+    # Each grade 5-8 standard's own wording, read from NYSED's standards
+    # document (2026-11-24; grade 5 since 2026-12-19, when its tests were ingested). Before that it came from the Imagine course guides,
     # which print the older Common Core wording under NY codes for many
     # standards, and Grow343 showed the cluster description for every standard
     # in a cluster -- five geometry standards, one sentence. These test the
     # output, not the extractor.
-    middle = {c: r for c, r in reg.items() if r["grade"] in (6, 7, 8)}
+    middle = {c: r for c, r in reg.items() if r["grade"] in (5, 6, 7, 8)}
     bare = sorted(c for c, r in middle.items()
                   if not r.get("statement") or "NYSED" not in (r.get("statementSource") or ""))
-    check("every grade 6-8 standard has its own statement, from NYSED (%d)" % len(middle),
+    check("every grade 5-8 standard has its own statement, from NYSED (%d)" % len(middle),
           not bare, ", ".join(bare))
     seen = {}
     for code, rec in middle.items():
@@ -499,7 +508,7 @@ def standards_registry():
     # U+1D400) fails one of these.
     broken = sorted(c for c, r in middle.items() if r.get("statement") and (
         not r["statement"].endswith(".")
-        or re.search(r"Coherence|Note:|e\.g\.|[\U0001D400-\U0001D7FF]|\s{2}", r["statement"])))
+        or re.search(r"Coherence|Note:|e\.g\.|[\U0001D400-\U0001D7FF\u1200-\u137F]|\s{2}", r["statement"])))
     check("every statement is whole: a sentence, with no note, example or unread mathematics",
           not broken, ", ".join(broken))
     pinned = {
@@ -516,9 +525,11 @@ def standards_registry():
              "NY-8.EE.2": "of the form x² = p and x³ = p, where"}
     lost = sorted(c for c, text in maths.items() if text not in (reg[c].get("statement") or ""))
     check("the two fractions and the exponents in statements were read", not lost, ", ".join(lost))
-    with_five = sorted(c for c, r in reg.items() if r["grade"] == 5 and r.get("statement"))
-    check("grade 5's post-test codes carry no statement (cluster description only)",
-          not with_five, ", ".join(with_five))
+    # Grade 4 is in the registry only for the post-test codes the grade 5 test
+    # cites; nothing reads its statements, so none are claimed.
+    with_four = sorted(c for c, r in reg.items() if r["grade"] == 4 and r.get("statement"))
+    check("grade 4's codes carry no statement (cluster description only)",
+          not with_four, ", ".join(with_four))
 
 
 # ------------------------------------------------- 7c. the curriculum index
@@ -1527,7 +1538,8 @@ def privacy(payload):
     # Every page site/ uploads, not just the top-level two. The analyse page
     # was outside this loop at first, which is the one page whose whole job is
     # handling a file that might have names in it.
-    for name in ("index.html", "data.json", os.path.join("analyze", "index.html")):
+    for name in ("index.html", "data.json", "data-g5.json",
+                 os.path.join("analyze", "index.html")):
         path = os.path.join(SITE, name)
         if not os.path.exists(path):
             continue
@@ -1813,27 +1825,75 @@ def keys_second_method(payload):
           not disagree, "\n".join(disagree[:8]))
 
 
+def grade5_apart(payload, g5):
+    """Grade 5 is published as site/data-g5.json and never inside data.json.
+
+    MS343Teaching and Grow343 read data.json and both assume grades 6-8 (the
+    level curves, the unit filter, the analyser's grade switch). Grade 5 was
+    ingested on 2026-12-19 for the grade 6 diagnostic, and whether it joins the
+    public contract is a decision in REVIEW.md -- so until it is made, a grade 5
+    row in data.json is a leak, and a row of any other grade in data-g5.json is
+    a build that crossed its wires."""
+    section("3b. Grade 5 -- published beside data.json, not inside it")
+    check("site/data.json carries no grade 5 item, test or blueprint",
+          not any(i["grade"] == 5 for i in payload["items"])
+          and not any(t["grade"] == 5 for t in payload["tests"])
+          and "5" not in payload["blueprint"]["grades"])
+    check("site/data-g5.json carries grade 5 and nothing else",
+          g5["items"] and all(i["grade"] == 5 for i in g5["items"])
+          and all(t["grade"] == 5 for t in g5["tests"])
+          and set(g5["blueprint"]["grades"]) == {"5"})
+    # Same shape, so one importer reads both. Compared on the keys every row
+    # carries, transcribed or not.
+    base = lambda rows: set().union(*(set(r) for r in rows if not r.get("transcribed")))
+    main_keys, g5_keys = base(payload["items"]), base(g5["items"])
+    check("a grade 5 row has the same fields as a grade 6-8 row",
+          not g5_keys or main_keys == g5_keys,
+          "only in data.json: %s; only in data-g5.json: %s"
+          % (sorted(main_keys - g5_keys), sorted(g5_keys - main_keys)))
+    check("site/data-g5.json carries no curriculum block", "curriculum" not in g5)
+    html = open(os.path.join(SITE, "index.html")).read()
+    check("the site page embeds no grade 5 item", '"g5-20' not in html)
+
+
+def combined(payload, g5):
+    """The two published payloads as one, for the checks that are about items
+    rather than about the page: counts, structure, links, transcription, keys."""
+    out = dict(payload)
+    out["items"] = payload["items"] + g5["items"]
+    out["tests"] = payload["tests"] + g5["tests"]
+    out["standards"] = dict(g5["standards"], **payload["standards"])
+    out["blueprint"] = dict(payload["blueprint"], grades=dict(
+        payload["blueprint"]["grades"], **g5["blueprint"]["grades"]))
+    return out
+
+
 def main():
-    if not os.path.exists(os.path.join(SITE, "data.json")):
-        sys.exit("preflight: site/data.json does not exist -- run python3 publish.py first")
+    for name in ("data.json", "data-g5.json"):
+        if not os.path.exists(os.path.join(SITE, name)):
+            sys.exit("preflight: site/%s does not exist -- run python3 publish.py first" % name)
     payload = load(os.path.join(SITE, "data.json"))
+    g5 = load(os.path.join(SITE, "data-g5.json"))
+    both = combined(payload, g5)
 
     freshness()
     regenerability()
-    payload_counts(payload)
+    payload_counts(both)
+    grade5_apart(payload, g5)
     source_manifest()
-    item_structure(payload)
-    page_links(payload)
-    blueprint_sanity(payload)
+    item_structure(both)
+    page_links(both)
+    blueprint_sanity(both)
     standards_registry()
     curriculum_index(payload)
     derived_unit_filter(payload)
-    transcription(payload)
+    transcription(both)
     alignment(payload)
     privacy(payload)
+    privacy(g5)
     site_shape(payload)
     suites()
-    keys_second_method(payload)
+    keys_second_method(both)
 
     print("\n" + "-" * 68)
     print("%d passed, %d failed, %d warned, %d skipped"

@@ -2,10 +2,10 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "tools/extract_standards.py",
-    "generated": "2026-11-24",
+    "generated": "2026-12-19",
     "source": "sources/3-8-educator-guide-math.pdf",
     "statementSource": "sources/nys-next-generation-mathematics-p-12-standards.pdf",
-    "note": "GENERATED. Re-run the extractor rather than hand-editing. `clusterText` is the educator guide's cluster description, shared by every standard in the cluster. `statement` is the standard's own wording, for grades 6-8 only, from NYSED's Next Generation Mathematics Learning Standards (2017); a sub-lettered standard's parent sentence is `statementStem`. Grade 5's post-test codes have no statement: do not copy clusterText into it. `courseGuideStatement` is the Imagine IM course guides' wording, kept for comparison only: for many codes it is the older Common Core wording, so do not display it.",
+    "note": "GENERATED. Re-run the extractor rather than hand-editing. `clusterText` is the educator guide's cluster description, shared by every standard in the cluster. `statement` is the standard's own wording, for grades 5-8 only, from NYSED's Next Generation Mathematics Learning Standards (2017); a sub-lettered standard's parent sentence is `statementStem`. Grade 4's codes have no statement: do not copy clusterText into it. `courseGuideStatement` is the Imagine IM course guides' wording, kept for comparison only: for many codes it is the older Common Core wording, so do not display it.",
     "standardsEra": "nextgen",
     "codeShape": "NY-<grade>.<DOMAIN>.<number><optional letter> -- grade digit first, no cluster letter. A different family from RegentsAlign's AI-<DOMAIN>.<number> Algebra I codes.",
     "postTestFlagSources": [
@@ -30,6 +30,17 @@
     }
   },
   "postTestTables": {
+    "4": {
+      "testedInGrade": 5,
+      "codes": [
+        "NY-4.MD.1",
+        "NY-4.MD.2a",
+        "NY-4.MD.2b",
+        "NY-4.NF.5",
+        "NY-4.NF.6",
+        "NY-4.NF.7"
+      ]
+    },
     "5": {
       "testedInGrade": 6,
       "codes": [
@@ -71,84 +82,144 @@
     }
   },
   "standards": {
-    "NY-5.G.1": {
-      "code": "NY-5.G.1",
-      "grade": 5,
+    "NY-4.G.1": {
+      "code": "NY-4.G.1",
+      "grade": 4,
       "domain": "G",
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
-      "clusterText": "Graph points on the coordinate plane to solve real-world and mathematical problems.",
-      "statement": null,
-      "note": null,
-      "postTest": true,
-      "testedInGrade": 6,
-      "assessedOnGrades": [
-        6
-      ]
-    },
-    "NY-5.G.2": {
-      "code": "NY-5.G.2",
-      "grade": 5,
-      "domain": "G",
-      "domainName": "Geometry",
-      "domainNameInGuide": "Geometry",
-      "clusterText": "Graph points on the coordinate plane to solve real-world and mathematical problems.",
-      "statement": null,
-      "note": null,
-      "postTest": true,
-      "testedInGrade": 6,
-      "assessedOnGrades": [
-        6
-      ]
-    },
-    "NY-5.G.3": {
-      "code": "NY-5.G.3",
-      "grade": 5,
-      "domain": "G",
-      "domainName": "Geometry",
-      "domainNameInGuide": "Geometry",
-      "clusterText": "Classify two-dimensional figures into categories based on their properties.",
+      "clusterText": "Draw and identify lines and angles, and classify shapes by properties of their lines and angles.",
       "statement": null,
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
-        5
+        4
       ]
     },
-    "NY-5.G.4": {
-      "code": "NY-5.G.4",
-      "grade": 5,
+    "NY-4.G.2a": {
+      "code": "NY-4.G.2a",
+      "grade": 4,
       "domain": "G",
       "domainName": "Geometry",
       "domainNameInGuide": "Geometry",
-      "clusterText": "Classify two-dimensional figures into categories based on their properties.",
+      "clusterText": "Draw and identify lines and angles, and classify shapes by properties of their lines and angles.",
       "statement": null,
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
-        5
+        4
       ]
     },
-    "NY-5.MD.1": {
-      "code": "NY-5.MD.1",
-      "grade": 5,
+    "NY-4.G.2b": {
+      "code": "NY-4.G.2b",
+      "grade": 4,
+      "domain": "G",
+      "domainName": "Geometry",
+      "domainNameInGuide": "Geometry",
+      "clusterText": "Draw and identify lines and angles, and classify shapes by properties of their lines and angles.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.G.2c": {
+      "code": "NY-4.G.2c",
+      "grade": 4,
+      "domain": "G",
+      "domainName": "Geometry",
+      "domainNameInGuide": "Geometry",
+      "clusterText": "Draw and identify lines and angles, and classify shapes by properties of their lines and angles.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.G.3": {
+      "code": "NY-4.G.3",
+      "grade": 4,
+      "domain": "G",
+      "domainName": "Geometry",
+      "domainNameInGuide": "Geometry",
+      "clusterText": "Draw and identify lines and angles, and classify shapes by properties of their lines and angles.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.MD.1": {
+      "code": "NY-4.MD.1",
+      "grade": 4,
       "domain": "MD",
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
-      "clusterText": "Convert like measurement units within a given measurement system.",
+      "clusterText": "Solve problems involving measurement and conversion of measurements from a larger unit to a smaller unit.",
+      "statement": null,
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 5,
+      "assessedOnGrades": [
+        5
+      ]
+    },
+    "NY-4.MD.2a": {
+      "code": "NY-4.MD.2a",
+      "grade": 4,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Solve problems involving measurement and conversion of measurements from a larger unit to a smaller unit.",
+      "statement": null,
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 5,
+      "assessedOnGrades": [
+        5
+      ]
+    },
+    "NY-4.MD.2b": {
+      "code": "NY-4.MD.2b",
+      "grade": 4,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Solve problems involving measurement and conversion of measurements from a larger unit to a smaller unit.",
+      "statement": null,
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 5,
+      "assessedOnGrades": [
+        5
+      ]
+    },
+    "NY-4.MD.3": {
+      "code": "NY-4.MD.3",
+      "grade": 4,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Solve problems involving measurement and conversion of measurements from a larger unit to a smaller unit.",
       "statement": null,
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
-        5
+        4
       ]
     },
-    "NY-5.MD.2": {
-      "code": "NY-5.MD.2",
-      "grade": 5,
+    "NY-4.MD.4": {
+      "code": "NY-4.MD.4",
+      "grade": 4,
       "domain": "MD",
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
@@ -158,8 +229,539 @@
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.MD.5a": {
+      "code": "NY-4.MD.5a",
+      "grade": 4,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Geometric measurement: understand concepts of angle and measure angles.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.MD.5b": {
+      "code": "NY-4.MD.5b",
+      "grade": 4,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Geometric measurement: understand concepts of angle and measure angles.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.MD.6": {
+      "code": "NY-4.MD.6",
+      "grade": 4,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Geometric measurement: understand concepts of angle and measure angles.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.MD.7": {
+      "code": "NY-4.MD.7",
+      "grade": 4,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Geometric measurement: understand concepts of angle and measure angles.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NBT.1": {
+      "code": "NY-4.NBT.1",
+      "grade": 4,
+      "domain": "NBT",
+      "domainName": "Number and Operations in Base Ten",
+      "domainNameInGuide": "Number and Operations in Base Ten",
+      "clusterText": "Generalize place value understanding for multi-digit whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NBT.2a": {
+      "code": "NY-4.NBT.2a",
+      "grade": 4,
+      "domain": "NBT",
+      "domainName": "Number and Operations in Base Ten",
+      "domainNameInGuide": "Number and Operations in Base Ten",
+      "clusterText": "Generalize place value understanding for multi-digit whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NBT.2b": {
+      "code": "NY-4.NBT.2b",
+      "grade": 4,
+      "domain": "NBT",
+      "domainName": "Number and Operations in Base Ten",
+      "domainNameInGuide": "Number and Operations in Base Ten",
+      "clusterText": "Generalize place value understanding for multi-digit whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NBT.3": {
+      "code": "NY-4.NBT.3",
+      "grade": 4,
+      "domain": "NBT",
+      "domainName": "Number and Operations in Base Ten",
+      "domainNameInGuide": "Number and Operations in Base Ten",
+      "clusterText": "Generalize place value understanding for multi-digit whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NBT.4": {
+      "code": "NY-4.NBT.4",
+      "grade": 4,
+      "domain": "NBT",
+      "domainName": "Number and Operations in Base Ten",
+      "domainNameInGuide": "Number and Operations in Base Ten",
+      "clusterText": "Use place value understanding and properties of operations to perform multi-digit arithmetic.",
+      "statement": null,
+      "note": "Fluency",
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NBT.5": {
+      "code": "NY-4.NBT.5",
+      "grade": 4,
+      "domain": "NBT",
+      "domainName": "Number and Operations in Base Ten",
+      "domainNameInGuide": "Number and Operations in Base Ten",
+      "clusterText": "Use place value understanding and properties of operations to perform multi-digit arithmetic.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NBT.6": {
+      "code": "NY-4.NBT.6",
+      "grade": 4,
+      "domain": "NBT",
+      "domainName": "Number and Operations in Base Ten",
+      "domainNameInGuide": "Number and Operations in Base Ten",
+      "clusterText": "Use place value understanding and properties of operations to perform multi-digit arithmetic.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.1": {
+      "code": "NY-4.NF.1",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Extend understanding of fraction equivalence and ordering.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.2": {
+      "code": "NY-4.NF.2",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Extend understanding of fraction equivalence and ordering.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.3a": {
+      "code": "NY-4.NF.3a",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.3b": {
+      "code": "NY-4.NF.3b",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.3c": {
+      "code": "NY-4.NF.3c",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.3d": {
+      "code": "NY-4.NF.3d",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.4a": {
+      "code": "NY-4.NF.4a",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.4b": {
+      "code": "NY-4.NF.4b",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.4c": {
+      "code": "NY-4.NF.4c",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.NF.5": {
+      "code": "NY-4.NF.5",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Understand decimal notation for fractions, and compare decimal fractions.",
+      "statement": null,
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 5,
+      "assessedOnGrades": [
         5
       ]
+    },
+    "NY-4.NF.6": {
+      "code": "NY-4.NF.6",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Understand decimal notation for fractions, and compare decimal fractions.",
+      "statement": null,
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 5,
+      "assessedOnGrades": [
+        5
+      ]
+    },
+    "NY-4.NF.7": {
+      "code": "NY-4.NF.7",
+      "grade": 4,
+      "domain": "NF",
+      "domainName": "Number and Operations - Fractions",
+      "domainNameInGuide": "Number and Operations\u2014 Fractions",
+      "clusterText": "Understand decimal notation for fractions, and compare decimal fractions.",
+      "statement": null,
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 5,
+      "assessedOnGrades": [
+        5
+      ]
+    },
+    "NY-4.OA.1": {
+      "code": "NY-4.OA.1",
+      "grade": 4,
+      "domain": "OA",
+      "domainName": "Operations and Algebraic Thinking",
+      "domainNameInGuide": "Operations and Algebraic Thinking",
+      "clusterText": "Use the four operations with whole numbers to solve problems.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.OA.2": {
+      "code": "NY-4.OA.2",
+      "grade": 4,
+      "domain": "OA",
+      "domainName": "Operations and Algebraic Thinking",
+      "domainNameInGuide": "Operations and Algebraic Thinking",
+      "clusterText": "Use the four operations with whole numbers to solve problems.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.OA.3a": {
+      "code": "NY-4.OA.3a",
+      "grade": 4,
+      "domain": "OA",
+      "domainName": "Operations and Algebraic Thinking",
+      "domainNameInGuide": "Operations and Algebraic Thinking",
+      "clusterText": "Use the four operations with whole numbers to solve problems.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.OA.3b": {
+      "code": "NY-4.OA.3b",
+      "grade": 4,
+      "domain": "OA",
+      "domainName": "Operations and Algebraic Thinking",
+      "domainNameInGuide": "Operations and Algebraic Thinking",
+      "clusterText": "Use the four operations with whole numbers to solve problems.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.OA.4": {
+      "code": "NY-4.OA.4",
+      "grade": 4,
+      "domain": "OA",
+      "domainName": "Operations and Algebraic Thinking",
+      "domainNameInGuide": "Operations and Algebraic Thinking",
+      "clusterText": "Gain familiarity with factors and multiples.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-4.OA.5": {
+      "code": "NY-4.OA.5",
+      "grade": 4,
+      "domain": "OA",
+      "domainName": "Operations and Algebraic Thinking",
+      "domainNameInGuide": "Operations and Algebraic Thinking",
+      "clusterText": "Generate and analyze patterns.",
+      "statement": null,
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        4
+      ]
+    },
+    "NY-5.G.1": {
+      "code": "NY-5.G.1",
+      "grade": 5,
+      "domain": "G",
+      "domainName": "Geometry",
+      "domainNameInGuide": "Geometry",
+      "clusterText": "Graph points on the coordinate plane to solve real-world and mathematical problems.",
+      "statement": "Use a pair of perpendicular number lines, called axes, to define a coordinate system, with the intersection of the lines (the origin) arranged to coincide with the 0 on each line and a given point in the plane located by using an ordered pair of numbers, called its coordinates. Understand that the first number indicates how far to travel from the origin in the direction of one axis, and the second number indicates how far to travel in the direction of the second axis, with the convention that the names of the two axes and the coordinates correspond.",
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 6,
+      "assessedOnGrades": [
+        6
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
+    },
+    "NY-5.G.2": {
+      "code": "NY-5.G.2",
+      "grade": 5,
+      "domain": "G",
+      "domainName": "Geometry",
+      "domainNameInGuide": "Geometry",
+      "clusterText": "Graph points on the coordinate plane to solve real-world and mathematical problems.",
+      "statement": "Represent real world and mathematical problems by graphing points in the first quadrant of the coordinate plane, and interpret coordinate values of points in the context of the situation.",
+      "note": null,
+      "postTest": true,
+      "testedInGrade": 6,
+      "assessedOnGrades": [
+        6
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
+    },
+    "NY-5.G.3": {
+      "code": "NY-5.G.3",
+      "grade": 5,
+      "domain": "G",
+      "domainName": "Geometry",
+      "domainNameInGuide": "Geometry",
+      "clusterText": "Classify two-dimensional figures into categories based on their properties.",
+      "statement": "Understand that attributes belonging to a category of two-dimensional figures also belong to all subcategories of that category.",
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        5
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
+    },
+    "NY-5.G.4": {
+      "code": "NY-5.G.4",
+      "grade": 5,
+      "domain": "G",
+      "domainName": "Geometry",
+      "domainNameInGuide": "Geometry",
+      "clusterText": "Classify two-dimensional figures into categories based on their properties.",
+      "statement": "Classify two-dimensional figures in a hierarchy based on properties.",
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        5
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
+    },
+    "NY-5.MD.1": {
+      "code": "NY-5.MD.1",
+      "grade": 5,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Convert like measurement units within a given measurement system.",
+      "statement": "Convert among different-sized standard measurement units within a given measurement system when the conversion factor is given. Use these conversions in solving multi-step, real world problems.",
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        5
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
+    },
+    "NY-5.MD.2": {
+      "code": "NY-5.MD.2",
+      "grade": 5,
+      "domain": "MD",
+      "domainName": "Measurement and Data",
+      "domainNameInGuide": "Measurement and Data",
+      "clusterText": "Represent and interpret data.",
+      "statement": "Make a line plot to display a data set of measurements in fractions of a unit (1/2 , 1/4 , 1/8). Use operations on fractions for this grade to solve problems involving information presented in line plots.",
+      "note": null,
+      "postTest": false,
+      "testedInGrade": null,
+      "assessedOnGrades": [
+        5
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.MD.3a": {
       "code": "NY-5.MD.3a",
@@ -168,13 +770,15 @@
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
       "clusterText": "Geometric measurement: understand concepts of volume and relate volume to multiplication and to addition.",
-      "statement": null,
+      "statement": "Recognize that a cube with side length 1 unit, called a \u201cunit cube,\u201d is said to have \u201cone cubic unit\u201d of volume, and can be used to measure volume.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Recognize volume as an attribute of solid figures and understand concepts of volume measurement."
     },
     "NY-5.MD.3b": {
       "code": "NY-5.MD.3b",
@@ -183,13 +787,15 @@
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
       "clusterText": "Geometric measurement: understand concepts of volume and relate volume to multiplication and to addition.",
-      "statement": null,
+      "statement": "Recognize that a solid figure which can be packed without gaps or overlaps using n unit cubes is said to have a volume of n cubic units.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Recognize volume as an attribute of solid figures and understand concepts of volume measurement."
     },
     "NY-5.MD.4": {
       "code": "NY-5.MD.4",
@@ -198,13 +804,14 @@
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
       "clusterText": "Geometric measurement: understand concepts of volume and relate volume to multiplication and to addition.",
-      "statement": null,
+      "statement": "Measure volumes by counting unit cubes, using cubic cm, cubic in., cubic ft., and improvised units.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.MD.5a": {
       "code": "NY-5.MD.5a",
@@ -213,13 +820,15 @@
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
       "clusterText": "Geometric measurement: understand concepts of volume and relate volume to multiplication and to addition.",
-      "statement": null,
+      "statement": "Find the volume of a right rectangular prism with whole-number side lengths by packing it with unit cubes, and show that the volume is the same as would be found by multiplying the edge lengths, equivalently by multiplying the height by the area of the base.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Relate volume to the operations of multiplication and addition and solve real world and mathematical problems involving volume."
     },
     "NY-5.MD.5b": {
       "code": "NY-5.MD.5b",
@@ -228,13 +837,15 @@
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
       "clusterText": "Geometric measurement: understand concepts of volume and relate volume to multiplication and to addition.",
-      "statement": null,
+      "statement": "Apply the formulas V = l \u00d7 w \u00d7 h and V = B \u00d7 h for rectangular prisms to find volumes of right rectangular prisms with whole-number edge lengths in the context of solving real world and mathematical problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Relate volume to the operations of multiplication and addition and solve real world and mathematical problems involving volume."
     },
     "NY-5.MD.5c": {
       "code": "NY-5.MD.5c",
@@ -243,13 +854,15 @@
       "domainName": "Measurement and Data",
       "domainNameInGuide": "Measurement and Data",
       "clusterText": "Geometric measurement: understand concepts of volume and relate volume to multiplication and to addition.",
-      "statement": null,
+      "statement": "Recognize volume as additive. Find volumes of solid figures composed of two non-overlapping right rectangular prisms by adding the volumes of the non-overlapping parts, applying this technique to solve real world problems.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Relate volume to the operations of multiplication and addition and solve real world and mathematical problems involving volume."
     },
     "NY-5.NBT.1": {
       "code": "NY-5.NBT.1",
@@ -258,13 +871,14 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Understand place value system.",
-      "statement": null,
+      "statement": "Recognize that in a multi-digit number, a digit in one place represents 10 times as much as it represents in the place to its right and 1/(10) of what it represents in the place to its left.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NBT.2": {
       "code": "NY-5.NBT.2",
@@ -273,13 +887,14 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Understand place value system.",
-      "statement": null,
+      "statement": "Use whole-number exponents to denote powers of 10. Explain patterns in the number of zeros of the product when multiplying a number by powers of 10, and explain patterns in the placement of the decimal point when a decimal is multiplied or divided by a power of 10.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NBT.3a": {
       "code": "NY-5.NBT.3a",
@@ -288,13 +903,15 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Understand place value system.",
-      "statement": null,
+      "statement": "Read and write decimals to thousandths using base-ten numerals, number names, and expanded form.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Read, write, and compare decimals to thousandths."
     },
     "NY-5.NBT.3b": {
       "code": "NY-5.NBT.3b",
@@ -303,13 +920,15 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Understand place value system.",
-      "statement": null,
+      "statement": "Compare two decimals to thousandths based on meanings of the digits in each place, using >, = , and < symbols to record the results of comparisons.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Read, write, and compare decimals to thousandths."
     },
     "NY-5.NBT.4": {
       "code": "NY-5.NBT.4",
@@ -318,13 +937,14 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Understand place value system.",
-      "statement": null,
+      "statement": "Use place value understanding to round decimals to any place.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NBT.5": {
       "code": "NY-5.NBT.5",
@@ -333,13 +953,14 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Perform operations with multi-digit whole numbers and with decimals to hundredths.",
-      "statement": null,
+      "statement": "Fluently multiply multi-digit whole numbers using a standard algorithm.",
       "note": "Fluency",
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NBT.6": {
       "code": "NY-5.NBT.6",
@@ -348,13 +969,14 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Perform operations with multi-digit whole numbers and with decimals to hundredths.",
-      "statement": null,
+      "statement": "Find whole-number quotients of whole numbers with up to four-digit dividends and two-digit divisors, using strategies based on place value, the properties of operations, and/or the relationship between multiplication and division. Illustrate and explain the calculation by using equations, rectangular arrays, and/or area models.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NBT.7": {
       "code": "NY-5.NBT.7",
@@ -363,13 +985,14 @@
       "domainName": "Number and Operations in Base Ten",
       "domainNameInGuide": "Number and Operations in Base Ten",
       "clusterText": "Perform operations with multi-digit whole numbers and with decimals to hundredths.",
-      "statement": null,
+      "statement": "Using concrete models or drawings and strategies based on place value, properties of operations, and/or the relationship between operations: \u2022 add and subtract decimals to hundredths; \u2022 multiply and divide decimals to hundredths. Relate the strategy to a written method and explain the reasoning used.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NF.1": {
       "code": "NY-5.NF.1",
@@ -378,13 +1001,14 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Use equivalent fractions as a strategy to add and subtract fractions.",
-      "statement": null,
+      "statement": "Add and subtract fractions with unlike denominators (including mixed numbers) by replacing given fractions with equivalent fractions in such a way as to produce an equivalent sum or difference of fractions with like denominators.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NF.2": {
       "code": "NY-5.NF.2",
@@ -393,13 +1017,14 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Use equivalent fractions as a strategy to add and subtract fractions.",
-      "statement": null,
+      "statement": "Solve word problems involving addition and subtraction of fractions referring to the same whole, including cases of unlike denominators. Use benchmark fractions and number sense of fractions to estimate mentally and assess the reasonableness of answers.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NF.3": {
       "code": "NY-5.NF.3",
@@ -408,13 +1033,14 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Interpret a fraction as division of the numerator by the denominator (a/b = a \u00f7 b). Solve word problems involving division of whole numbers leading to answers in the form of fractions or mixed numbers.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NF.4a": {
       "code": "NY-5.NF.4a",
@@ -423,13 +1049,15 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Interpret the product a/b \u00d7 q as a parts of a partition of q into b equal parts; equivalently, as the result of a sequence of operations a \u00d7 q \u00f7 b.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of multiplication to multiply a fraction by a whole number or a fraction."
     },
     "NY-5.NF.4b": {
       "code": "NY-5.NF.4b",
@@ -438,13 +1066,15 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Find the area of a rectangle with fractional side lengths by tiling it with rectangles of the appropriate unit fraction side lengths, and show that the area is the same as would be found by multiplying the side lengths. Multiply fractional side lengths to find areas of rectangles, and represent fraction products as rectangular areas.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of multiplication to multiply a fraction by a whole number or a fraction."
     },
     "NY-5.NF.5a": {
       "code": "NY-5.NF.5a",
@@ -453,13 +1083,15 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Compare the size of a product to the size of one factor on the basis of the size of the other factor, without performing the indicated multiplication.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Interpret multiplication as scaling (resizing)."
     },
     "NY-5.NF.5b": {
       "code": "NY-5.NF.5b",
@@ -468,13 +1100,15 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Explain why multiplying a given number by a fraction greater than 1 results in a product greater than the given number (recognizing multiplication by whole numbers greater than 1 as a familiar case). Explain why multiplying a given number by a fraction less than 1 results in a product smaller than the given number. Relate the principle of fraction equivalence a/b = a/b \u00d7 n/n to the effect of multiplying a/b by 1.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Interpret multiplication as scaling (resizing)."
     },
     "NY-5.NF.6": {
       "code": "NY-5.NF.6",
@@ -483,13 +1117,14 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Solve real world problems involving multiplication of fractions and mixed numbers.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.NF.7a": {
       "code": "NY-5.NF.7a",
@@ -498,13 +1133,15 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Interpret division of a unit fraction by a non-zero whole number, and compute such quotients.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of division to divide unit fractions by whole numbers and whole numbers by unit fractions."
     },
     "NY-5.NF.7b": {
       "code": "NY-5.NF.7b",
@@ -513,13 +1150,15 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Interpret division of a whole number by a unit fraction, and compute such quotients.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of division to divide unit fractions by whole numbers and whole numbers by unit fractions."
     },
     "NY-5.NF.7c": {
       "code": "NY-5.NF.7c",
@@ -528,13 +1167,15 @@
       "domainName": "Number and Operations - Fractions",
       "domainNameInGuide": "Number and Operations\u2014 Fractions",
       "clusterText": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
-      "statement": null,
+      "statement": "Solve real-world problems involving division of unit fractions by non-zero whole numbers and division of whole numbers by unit fractions.",
       "note": null,
       "postTest": false,
       "testedInGrade": null,
       "assessedOnGrades": [
         5
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)",
+      "statementStem": "Apply and extend previous understandings of division to divide unit fractions by whole numbers and whole numbers by unit fractions."
     },
     "NY-5.OA.1": {
       "code": "NY-5.OA.1",
@@ -543,13 +1184,14 @@
       "domainName": "Operations and Algebraic Thinking",
       "domainNameInGuide": "Operations and Algebraic Thinking",
       "clusterText": "Write and interpret numerical expressions.",
-      "statement": null,
+      "statement": "Apply the order of operations to evaluate numerical expressions.",
       "note": null,
       "postTest": true,
       "testedInGrade": 6,
       "assessedOnGrades": [
         6
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.OA.2": {
       "code": "NY-5.OA.2",
@@ -558,13 +1200,14 @@
       "domainName": "Operations and Algebraic Thinking",
       "domainNameInGuide": "Operations and Algebraic Thinking",
       "clusterText": "Write and interpret numerical expressions.",
-      "statement": null,
+      "statement": "Write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them.",
       "note": null,
       "postTest": true,
       "testedInGrade": 6,
       "assessedOnGrades": [
         6
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-5.OA.3": {
       "code": "NY-5.OA.3",
@@ -573,13 +1216,14 @@
       "domainName": "Operations and Algebraic Thinking",
       "domainNameInGuide": "Operations and Algebraic Thinking",
       "clusterText": "Analyze patterns and relationships.",
-      "statement": null,
+      "statement": "Generate two numerical patterns using two given rules. Identify apparent relationships between corresponding terms. Form ordered pairs consisting of corresponding terms from the two patterns, and graph the ordered pairs on a coordinate plane.",
       "note": null,
       "postTest": true,
       "testedInGrade": 6,
       "assessedOnGrades": [
         6
-      ]
+      ],
+      "statementSource": "NYSED Next Generation Mathematics Learning Standards (2017)"
     },
     "NY-6.EE.1": {
       "code": "NY-6.EE.1",

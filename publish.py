@@ -8,7 +8,9 @@ Reads  : data/items.json, data/standards.json, data/blueprint.json
          data/alignment.json  (optional until Phase 3)
          templates/
 Writes : site/index.html   self-contained, payload embedded
-         site/data.json    the public contract -- byte-identical payload
+         site/data.json    the public contract -- byte-identical payload, grades 6-8
+         site/data-g5.json grade 5, the same shape, kept out of data.json because
+                           MS343Teaching and Grow343 read that file and assume 6-8
          site/analyze/     the class-results analyser, self-contained
 
 This is the file you deploy. Everything in site/ is generated: direct edits
@@ -60,6 +62,8 @@ DISCLAIMER = (
 def main():
     try:
         payload = payload_mod.build(feedback_url="#about", disclaimer=DISCLAIMER)
+        payload_g5 = payload_mod.build(feedback_url="#about", disclaimer=DISCLAIMER,
+                                       grades=payload_mod.GRADE5)
     except payload_mod.PayloadRefused as exc:
         sys.exit("publish.py: %s" % exc)
 
@@ -69,7 +73,8 @@ def main():
     # cleared first. RegentsAlign learned both halves of that: a stale crop left
     # behind still matches its filename and therefore looks current, and copying
     # the whole master tree publishes superseded ones.
-    referenced = sorted({f["file"] for r in payload["items"] for f in r.get("figures", [])})
+    referenced = sorted({f["file"] for p in (payload, payload_g5)
+                         for r in p["items"] for f in r.get("figures", [])})
     if os.path.isdir(SITE_ASSETS):
         shutil.rmtree(SITE_ASSETS)
     missing = []
@@ -104,6 +109,9 @@ def main():
     with open(os.path.join(SITE, "data.json"), "w") as fh:
         json.dump(payload, fh, indent=2)
         fh.write("\n")
+    with open(os.path.join(SITE, "data-g5.json"), "w") as fh:
+        json.dump(payload_g5, fh, indent=2)
+        fh.write("\n")
 
     m = payload["meta"]
     print("wrote site/index.html  (%.0f KB)"
@@ -122,6 +130,10 @@ def main():
           % (tc["transcribed"], tc["total"], len(referenced)))
     cov = m["alignmentCoverage"]
     print("  curriculum alignment: %d of %d items" % (cov["aligned"], cov["total"]))
+    g5 = payload_g5["meta"]
+    print("wrote site/data-g5.json (%.0f KB): %d tests, %d released items, %d transcribed"
+          % (os.path.getsize(os.path.join(SITE, "data-g5.json")) / 1024.0, g5["tests"],
+             g5["releasedItems"], g5["transcriptionCoverage"]["transcribed"]))
 
 
 if __name__ == "__main__":
