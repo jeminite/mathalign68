@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "tools/extract_items.py",
-    "generated": "2026-09-21",
+    "generated": "2026-12-19",
     "testId": "g6-2025",
     "source": "sources/2025-released-items-math-g6.pdf",
     "assetDir": "G6-2025",
@@ -1276,19 +1276,19 @@
       "credits": 3,
       "session": 2,
       "creditLine": "This question is worth 3 credits.",
-      "stemHtml": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
+      "stemHtml": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
       "stemLines": [
         "The figure below shows the dimensions of a rug shaped like a rectangle.",
         "The area of the rug is 54 square feet. Write and solve an equation to determine the value",
         "of x. Be sure to use the unknown, x, in your equation.",
-        "Answerx =",
         "A company buys 7 of these rugs for $784. Write and solve an equation to determine the",
         "price, p, of each rug. Be sure to use the unknown, p, in your equation."
       ],
-      "prose": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
+      "prose": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
       "proseAllLines": "This question is worth 3 credits. The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Show your work. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation. Show your work. Answer$",
       "instructions": [
         "Show your work.",
+        "Answerx =",
         "Show your work.",
         "Answer$"
       ],

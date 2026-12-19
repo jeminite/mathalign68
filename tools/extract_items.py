@@ -65,7 +65,10 @@ CREDIT_RE = re.compile(r"^This question is worth (\d) credits?\.$")
 # "Answer" is followed by the blank and its unit, so the line reads
 # "Answer   games" rather than "Answer" -- an exact match left it in the stem,
 # which then ended "...on shoes and games. Answer games".
-INSTRUCTION_RE = re.compile(r"^(Show your work\.|Explain .*|Answer\b.*|Be sure to .*)$")
+# NOT "Answer\b": grade 5 2025 item 41's text layer runs the label into its unit
+# with no space -- "Answercubic centimeters" -- so the word boundary failed and
+# the answer line was published as the stem's last sentence.
+INSTRUCTION_RE = re.compile(r"^(Show your work\.|Explain .*|Answer.*|Be sure to .*)$")
 CHOICE_RE = re.compile(r"^[A-D]$")
 
 # NYSED's PDFs encode the fi and fl ligatures as U+0100 and U+0101, so the text
@@ -309,8 +312,15 @@ def extract_item(page, number, y_lo, y_hi, table, tag, adir, meta):
         # line fell in gaps BETWEEN spans and were found all along, which is
         # what made the one missing letter look arbitrary.
         occupied = [(b[0], b[2]) for b, c, _ in row if c.strip()]
+        # AN ANSWER BLANK IS DRAWN ON THE LINE'S FOOT, a hair past the band:
+        # grade 5 2026 item 16's blanks start exactly 11.0pt below their line,
+        # so "4 x ____ = 5" lost its blank to the leftovers and published it
+        # after the equation. A thin horizontal rule is allowed a little
+        # further down; nothing on the next line reaches that high.
         band = [dr for dr in glyph_draws
-                if dr["rect"].y0 < ly + 11 and dr["rect"].y1 > ly - LINE_TOL]
+                if (dr["rect"].y0 < ly + 11
+                    or (dr["rect"].height < 1.5 and dr["rect"].y0 < ly + 12.5))
+                and dr["rect"].y1 > ly - LINE_TOL]
         # Only the RIGHT edge needs bounding. A graph's axis label can share a
         # prose line's y-band while sitting far out to the right of the text
         # column, and item 27 published its y-axis label inside the sentence:

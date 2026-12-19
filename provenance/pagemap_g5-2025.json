@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "generatedBy": "tools/build_pagemap.py",
+    "generated": "2026-12-19",
+    "testId": "g5-2025",
+    "grade": 5,
+    "year": 2025,
+    "source": "sources/2025-released-items-math-g5.pdf",
+    "pdfPageCount": 32,
+    "itemsMapped": 26,
+    "itemsReleased": 28,
+    "unlocatedItems": [
+      24,
+      25
+    ],
+    "unlocatedReason": "their item numbers are drawn as vector artwork rather than text, so they carry no page link",
+    "typeCrossCheck": "agrees with the item map on every single-type page",
+    "typeDisagreements": []
+  },
+  "items": {
+    "3": {
+      "pdfPage": 7,
+      "printedPage": 3
+    },
+    "5": {
+      "pdfPage": 7,
+      "printedPage": 3
+    },
+    "9": {
+      "pdfPage": 8,
+      "printedPage": 5
+    },
+    "10": {
+      "pdfPage": 9,
+      "printedPage": 6
+    },
+    "11": {
+      "pdfPage": 9,
+      "printedPage": 6
+    },
+    "13": {
+      "pdfPage": 10,
+      "printedPage": 7
+    },
+    "14": {
+      "pdfPage": 10,
+      "printedPage": 7
+    },
+    "15": {
+      "pdfPage": 11,
+      "printedPage": 8
+    },
+    "20": {
+      "pdfPage": 12,
+      "printedPage": 10
+    },
+    "26": {
+      "pdfPage": 14,
+      "printedPage": 13
+    },
+    "28": {
+      "pdfPage": 15,
+      "printedPage": 14
+    },
+    "29": {
+      "pdfPage": 15,
+      "printedPage": 14
+    },
+    "31": {
+      "pdfPage": 20,
+      "printedPage": 2
+    },
+    "32": {
+      "pdfPage": 20,
+      "printedPage": 2
+    },
+    "33": {
+      "pdfPage": 20,
+      "printedPage": 2
+    },
+    "34": {
+      "pdfPage": 21,
+      "printedPage": 3
+    },
+    "35": {
+      "pdfPage": 21,
+      "printedPage": 3
+    },
+    "36": {
+      "pdfPage": 22,
+      "printedPage": 4
+    },
+    "37": {
+      "pdfPage": 23,
+      "printedPage": 5
+    },
+    "38": {
+      "pdfPage": 24,
+      "printedPage": 6
+    },
+    "39": {
+      "pdfPage": 25,
+      "printedPage": 7
+    },
+    "40": {
+      "pdfPage": 26,
+      "printedPage": 8
+    },
+    "41": {
+      "pdfPage": 27,
+      "printedPage": 9
+    },
+    "42": {
+      "pdfPage": 28,
+      "printedPage": 10
+    },
+    "43": {
+      "pdfPage": 29,
+      "printedPage": 11
+    },
+    "44": {
+      "pdfPage": 30,
+      "printedPage": 12
+    }
+  }
+}

@@ -1,0 +1,1205 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "generatedBy": "tools/extract_items.py",
+    "generated": "2026-12-19",
+    "testId": "g5-2024",
+    "source": "sources/2024-released-items-math-g5.pdf",
+    "assetDir": "G5-2024",
+    "status": "FIRST PASS -- review against the rendered pages before merging. Nothing here is publishable until it is in provenance/merge_g5-2024.json.",
+    "items": 28,
+    "itemsWithUnresolved": 0,
+    "figures": 5,
+    "displayExpressions": 2
+  },
+  "items": [
+    {
+      "item": 1,
+      "page": 7,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Carlos walks 3.65 kilometers on Saturday and 1.46 kilometers on Sunday. How many total kilometers does Carlos walk on Saturday and Sunday?",
+      "stemLines": [
+        "Carlos walks 3.65 kilometers on Saturday and 1.46 kilometers on Sunday. How many total",
+        "kilometers does Carlos walk on Saturday and Sunday?"
+      ],
+      "prose": "Carlos walks 3.65 kilometers on Saturday and 1.46 kilometers on Sunday. How many total kilometers does Carlos walk on Saturday and Sunday?",
+      "proseAllLines": "Carlos walks 3.65 kilometers on Saturday and 1.46 kilometers on Sunday. How many total kilometers does Carlos walk on Saturday and Sunday? 2.19 2.29 5.01 5.11",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "2.19",
+          "x": 75.5,
+          "y": 102.4
+        },
+        {
+          "label": "B",
+          "html": "2.29",
+          "x": 76.1,
+          "y": 132.4
+        },
+        {
+          "label": "C",
+          "html": "5.01",
+          "x": 75.6,
+          "y": 161.6
+        },
+        {
+          "label": "D",
+          "html": "5.11",
+          "x": 75.1,
+          "y": 191.6
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 2,
+      "page": 7,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Which expression is equivalent to <span class=\"math\">5 × <span class=\"frac\"><span>3</span><span>4</span></span></span> ?",
+      "stemLines": [
+        "Which expression is equivalent to <span class=\"math\">5 × <span class=\"frac\"><span>3</span><span>4</span></span></span> ?"
+      ],
+      "prose": "Which expression is equivalent to  ?",
+      "proseAllLines": "Which expression is equivalent to  ?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>1</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "x": 75.5,
+          "y": 305.5
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>1</span></span> − <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "x": 76.1,
+          "y": 343.8
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "x": 75.6,
+          "y": 382.0
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "x": 75.1,
+          "y": 421.0
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 3,
+      "page": 8,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A diagram of a right rectangular prism made of unit cubes is shown below. What measurement for the right rectangular prism is equal to the total number of cubes?",
+      "stemLines": [
+        "A diagram of a right rectangular prism made of unit cubes is shown below.",
+        "What measurement for the right rectangular prism is equal to the total number of cubes?"
+      ],
+      "prose": "A diagram of a right rectangular prism made of unit cubes is shown below. What measurement for the right rectangular prism is equal to the total number of cubes?",
+      "proseAllLines": "A diagram of a right rectangular prism made of unit cubes is shown below. What measurement for the right rectangular prism is equal to the total number of cubes? area height perimeter volume",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "area",
+          "x": 75.5,
+          "y": 193.9
+        },
+        {
+          "label": "B",
+          "html": "height",
+          "x": 76.1,
+          "y": 223.9
+        },
+        {
+          "label": "C",
+          "html": "perimeter",
+          "x": 75.6,
+          "y": 253.1
+        },
+        {
+          "label": "D",
+          "html": "volume",
+          "x": 75.1,
+          "y": 283.1
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2024/q03.png",
+          "rect": [
+            196.14,
+            89.24,
+            421.16,
+            144.51
+          ],
+          "paths": 40,
+          "decodedLabels": "��� � � �� ��� � � ��",
+          "undecodedGlyphs": 14,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 4,
+      "page": 8,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "What is 34.275 rounded to the nearest hundredth?",
+      "stemLines": [
+        "What is 34.275 rounded to the nearest hundredth?"
+      ],
+      "prose": "What is 34.275 rounded to the nearest hundredth?",
+      "proseAllLines": "What is 34.275 rounded to the nearest hundredth? 34.0 34.3 34.27 34.28",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "34.0",
+          "x": 75.5,
+          "y": 376.6
+        },
+        {
+          "label": "B",
+          "html": "34.3",
+          "x": 76.1,
+          "y": 406.6
+        },
+        {
+          "label": "C",
+          "html": "34.27",
+          "x": 75.6,
+          "y": 435.9
+        },
+        {
+          "label": "D",
+          "html": "34.28",
+          "x": 75.1,
+          "y": 465.9
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 7,
+      "page": 9,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A group of <span class=\"math\">4</span> gold miners found <span class=\"math\">10</span> ounces of gold. The miners shared the gold equally. How much gold, in ounces, did each miner receive?",
+      "stemLines": [
+        "A group of <span class=\"math\">4</span> gold miners found <span class=\"math\">10</span> ounces of gold. The miners shared the gold equally.",
+        "How much gold, in ounces, did each miner receive?"
+      ],
+      "prose": "A group of  gold miners found  ounces of gold. The miners shared the gold equally. How much gold, in ounces, did each miner receive?",
+      "proseAllLines": "A group of  gold miners found  ounces of gold. The miners shared the gold equally. How much gold, in ounces, did each miner receive?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "x": 75.5,
+          "y": 107.6
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>4</span><span>10</span></span></span>",
+          "x": 76.1,
+          "y": 145.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">2 <span class=\"frac\"><span>2</span><span>10</span></span></span>",
+          "x": 75.6,
+          "y": 184.9
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">2 <span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "x": 75.1,
+          "y": 223.1
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 9,
+      "page": 10,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic inches, of the figure?",
+      "stemLines": [
+        "A diagram of a 3-dimensional figure is shown below.",
+        "What is the volume, in cubic inches, of the figure?"
+      ],
+      "prose": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic inches, of the figure?",
+      "proseAllLines": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic inches, of the figure? 35 72 184 240",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "35",
+          "x": 75.5,
+          "y": 343.1
+        },
+        {
+          "label": "B",
+          "html": "72",
+          "x": 76.1,
+          "y": 373.1
+        },
+        {
+          "label": "C",
+          "html": "184",
+          "x": 75.6,
+          "y": 402.4
+        },
+        {
+          "label": "D",
+          "html": "240",
+          "x": 75.1,
+          "y": 432.4
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2024/q09.png",
+          "rect": [
+            209.4,
+            95.57,
+            408.15,
+            290.43
+          ],
+          "paths": 41,
+          "decodedLabels": "� � � � � � � � � � � � � � � � � � � � � �",
+          "undecodedGlyphs": 22,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 10,
+      "page": 10,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Steven has <span class=\"math\">3</span> cups of raisins. He shares all the raisins equally among himself and his friends. If each person gets <span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span> cup of raisins, how many people, in total, get raisins?",
+      "stemLines": [
+        "Steven has <span class=\"math\">3</span> cups of raisins. He shares all the raisins equally among himself and his friends.",
+        "If each person gets <span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span> cup of raisins, how many people, in total, get raisins?"
+      ],
+      "prose": "Steven has  cups of raisins. He shares all the raisins equally among himself and his friends. If each person gets  cup of raisins, how many people, in total, get raisins?",
+      "proseAllLines": "Steven has  cups of raisins. He shares all the raisins equally among himself and his friends. If each person gets  cup of raisins, how many people, in total, get raisins?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">1</span>",
+          "x": 75.5,
+          "y": 568.9
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">4</span>",
+          "x": 76.1,
+          "y": 598.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">7</span>",
+          "x": 75.6,
+          "y": 628.9
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">12</span>",
+          "x": 75.1,
+          "y": 658.2
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 12,
+      "page": 11,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Saul has $6.00 in quarters. He uses all of the quarters to play video games. If each game requires 3 quarters, what is the total number of video games that Saul plays?",
+      "stemLines": [
+        "Saul has $6.00 in quarters. He uses all of the quarters to play video games. If each game",
+        "requires 3 quarters, what is the total number of video games that Saul plays?"
+      ],
+      "prose": "Saul has $6.00 in quarters. He uses all of the quarters to play video games. If each game requires 3 quarters, what is the total number of video games that Saul plays?",
+      "proseAllLines": "Saul has $6.00 in quarters. He uses all of the quarters to play video games. If each game requires 3 quarters, what is the total number of video games that Saul plays? 2 8 12 18",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "2",
+          "x": 75.5,
+          "y": 327.2
+        },
+        {
+          "label": "B",
+          "html": "8",
+          "x": 76.1,
+          "y": 357.2
+        },
+        {
+          "label": "C",
+          "html": "12",
+          "x": 75.6,
+          "y": 386.5
+        },
+        {
+          "label": "D",
+          "html": "18",
+          "x": 75.1,
+          "y": 416.5
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 15,
+      "page": 12,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A company has an annual employee picnic. The company rents buses to transport the employees to the picnic area. There are 1,320 employees. Each bus carries a total of 54 employees. What is the minimum number of buses the company needs to transport all of the employees to the picnic area?",
+      "stemLines": [
+        "A company has an annual employee picnic. The company rents buses to transport the",
+        "employees to the picnic area. There are 1,320 employees. Each bus carries a total of",
+        "54 employees. What is the minimum number of buses the company needs to transport",
+        "all of the employees to the picnic area?"
+      ],
+      "prose": "A company has an annual employee picnic. The company rents buses to transport the employees to the picnic area. There are 1,320 employees. Each bus carries a total of 54 employees. What is the minimum number of buses the company needs to transport all of the employees to the picnic area?",
+      "proseAllLines": "A company has an annual employee picnic. The company rents buses to transport the employees to the picnic area. There are 1,320 employees. Each bus carries a total of 54 employees. What is the minimum number of buses the company needs to transport all of the employees to the picnic area? 24 25 26 27",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "24",
+          "x": 75.5,
+          "y": 130.9
+        },
+        {
+          "label": "B",
+          "html": "25",
+          "x": 76.1,
+          "y": 160.9
+        },
+        {
+          "label": "C",
+          "html": "26",
+          "x": 75.6,
+          "y": 190.9
+        },
+        {
+          "label": "D",
+          "html": "27",
+          "x": 75.1,
+          "y": 220.1
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 16,
+      "page": 12,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Which comparison is true?",
+      "stemLines": [
+        "Which comparison is true?"
+      ],
+      "prose": "Which comparison is true?",
+      "proseAllLines": "Which comparison is true?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">0.04 &gt; 0.14</span>",
+          "x": 75.5,
+          "y": 316.6
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">0.83 &gt; 0.92</span>",
+          "x": 76.1,
+          "y": 346.6
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">0.27 &lt; 0.36</span>",
+          "x": 75.6,
+          "y": 375.9
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">0.52 &lt; 0.49</span>",
+          "x": 75.1,
+          "y": 405.9
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 19,
+      "page": 13,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Which statement about the relationship between parallelograms and rectangles is true?",
+      "stemLines": [
+        "Which statement about the relationship between parallelograms and rectangles is true?"
+      ],
+      "prose": "Which statement about the relationship between parallelograms and rectangles is true?",
+      "proseAllLines": "Which statement about the relationship between parallelograms and rectangles is true? All parallelograms are rectangles, but not all rectangles are parallelograms. All rectangles are parallelograms, but not all parallelograms are rectangles. All rectangles are parallelograms, and all parallelograms are rectangles. Not all parallelograms are rectangles, and not all rectangles are parallelograms.",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "All parallelograms are rectangles, but not all rectangles are parallelograms.",
+          "x": 75.5,
+          "y": 286.0
+        },
+        {
+          "label": "B",
+          "html": "All rectangles are parallelograms, but not all parallelograms are rectangles.",
+          "x": 76.1,
+          "y": 316.0
+        },
+        {
+          "label": "C",
+          "html": "All rectangles are parallelograms, and all parallelograms are rectangles.",
+          "x": 75.6,
+          "y": 345.3
+        },
+        {
+          "label": "D",
+          "html": "Not all parallelograms are rectangles, and not all rectangles are parallelograms.",
+          "x": 75.1,
+          "y": 375.3
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 27,
+      "page": 14,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "What is the value of the expression <span class=\"math\"><span class=\"frac\"><span>1</span><span>7</span></span></span> <span class=\"math\">÷ 5</span> ?",
+      "stemLines": [
+        "What is the value of the expression <span class=\"math\"><span class=\"frac\"><span>1</span><span>7</span></span></span> <span class=\"math\">÷ 5</span> ?"
+      ],
+      "prose": "What is the value of the expression  ?",
+      "proseAllLines": "What is the value of the expression  ?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>35</span></span></span>",
+          "x": 75.5,
+          "y": 107.6
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>12</span></span></span>",
+          "x": 76.1,
+          "y": 145.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>7</span></span></span>",
+          "x": 75.6,
+          "y": 184.1
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>6</span><span>7</span></span></span>",
+          "x": 75.1,
+          "y": 223.1
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 28,
+      "page": 14,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Marcel has <span class=\"math\">2 <span class=\"frac\"><span>1</span><span>3</span></span></span> cups of milk. He uses <span class=\"math\"><span class=\"frac\"><span>2</span><span>3</span></span></span> cup for his cereal and <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>4</span></span></span> cups for a pancake recipe. How much milk, in cups, does Marcel have remaining?",
+      "stemLines": [
+        "Marcel has <span class=\"math\">2 <span class=\"frac\"><span>1</span><span>3</span></span></span> cups of milk. He uses <span class=\"math\"><span class=\"frac\"><span>2</span><span>3</span></span></span> cup for his cereal and <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>4</span></span></span> cups for a pancake recipe.",
+        "How much milk, in cups, does Marcel have remaining?"
+      ],
+      "prose": "Marcel has  cups of milk. He uses  cup for his cereal and  cups for a pancake recipe. How much milk, in cups, does Marcel have remaining?",
+      "proseAllLines": "Marcel has  cups of milk. He uses  cup for his cereal and  cups for a pancake recipe. How much milk, in cups, does Marcel have remaining?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>12</span></span></span>",
+          "x": 75.5,
+          "y": 371.5
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>7</span><span>12</span></span></span>",
+          "x": 76.1,
+          "y": 410.5
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>12</span></span></span>",
+          "x": 75.6,
+          "y": 448.7
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>11</span><span>12</span></span></span>",
+          "x": 75.1,
+          "y": 487.0
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 30,
+      "page": 15,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "What is the area, in square units, of a rectangle with side lengths <span class=\"math\">3 <span class=\"frac\"><span>3</span><span>4</span></span></span> units and <span class=\"math\">9 <span class=\"frac\"><span>1</span><span>2</span></span></span> units?",
+      "stemLines": [
+        "What is the area, in square units, of a rectangle with side lengths <span class=\"math\">3 <span class=\"frac\"><span>3</span><span>4</span></span></span> units and <span class=\"math\">9 <span class=\"frac\"><span>1</span><span>2</span></span></span> units?"
+      ],
+      "prose": "What is the area, in square units, of a rectangle with side lengths  units and  units?",
+      "proseAllLines": "What is the area, in square units, of a rectangle with side lengths  units and  units?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">13 <span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "x": 75.5,
+          "y": 107.6
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">27<span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "x": 76.1,
+          "y": 145.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">35 <span class=\"frac\"><span>5</span><span>8</span></span></span>",
+          "x": 75.6,
+          "y": 184.1
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">47<span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "x": 75.1,
+          "y": 223.1
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 31,
+      "page": 20,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "Rida is walking on a trail that is 2.5 kilometers long. She has walked 0.72 kilometer of the trail so far. How many more kilometers does Rida still need to walk to complete the trail?",
+      "stemLines": [
+        "Rida is walking on a trail that is 2.5 kilometers long. She has walked 0.72 kilometer of the",
+        "trail so far. How many more kilometers does Rida still need to walk to complete the trail?"
+      ],
+      "prose": "Rida is walking on a trail that is 2.5 kilometers long. She has walked 0.72 kilometer of the trail so far. How many more kilometers does Rida still need to walk to complete the trail?",
+      "proseAllLines": "Rida is walking on a trail that is 2.5 kilometers long. She has walked 0.72 kilometer of the trail so far. How many more kilometers does Rida still need to walk to complete the trail? 0.53 0.97 1.78 3.22",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "0.53",
+          "x": 75.5,
+          "y": 102.4
+        },
+        {
+          "label": "B",
+          "html": "0.97",
+          "x": 76.1,
+          "y": 132.4
+        },
+        {
+          "label": "C",
+          "html": "1.78",
+          "x": 75.6,
+          "y": 161.6
+        },
+        {
+          "label": "D",
+          "html": "3.22",
+          "x": 75.1,
+          "y": 191.6
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 32,
+      "page": 20,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "What is the value of the expression shown below?",
+      "stemLines": [
+        "What is the value of the expression shown below?"
+      ],
+      "prose": "What is the value of the expression shown below?",
+      "proseAllLines": "What is the value of the expression shown below?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>2</span><span>1</span></span></span>",
+          "x": 75.5,
+          "y": 326.7
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>4</span><span>9</span></span></span>",
+          "x": 76.1,
+          "y": 364.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>11</span><span>12</span></span></span>",
+          "x": 75.6,
+          "y": 403.2
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>17</span><span>12</span></span></span>",
+          "x": 75.1,
+          "y": 442.2
+        }
+      ],
+      "choicesInImage": false,
+      "display": [
+        {
+          "rect": [
+            108.77,
+            280.19,
+            163.02,
+            303.92
+          ],
+          "html": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>2</span><span>3</span></span> − <span class=\"frac\"><span>1</span><span>4</span></span></span>"
+        }
+      ],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 33,
+      "page": 20,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "Lisa drew a four-sided shape that had exactly one pair of parallel lines and t wo right angles. Which list correctly classifies the shape Lisa drew?",
+      "stemLines": [
+        "Lisa drew a four-sided shape that had exactly one pair of parallel lines and t wo right",
+        "angles. Which list correctly classifies the shape Lisa drew?"
+      ],
+      "prose": "Lisa drew a four-sided shape that had exactly one pair of parallel lines and t wo right angles. Which list correctly classifies the shape Lisa drew?",
+      "proseAllLines": "Lisa drew a four-sided shape that had exactly one pair of parallel lines and t wo right angles. Which list correctly classifies the shape Lisa drew? square, rhombus, quadrilateral trapezoid, quadrilateral, polygon rectangle, parallelogram, polygon rhombus, parallelogram, quadrilateral",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "square, rhombus, quadrilateral",
+          "x": 75.5,
+          "y": 560.5
+        },
+        {
+          "label": "B",
+          "html": "trapezoid, quadrilateral, polygon",
+          "x": 76.1,
+          "y": 590.5
+        },
+        {
+          "label": "C",
+          "html": "rectangle, parallelogram, polygon",
+          "x": 75.6,
+          "y": 619.8
+        },
+        {
+          "label": "D",
+          "html": "rhombus, parallelogram, quadrilateral",
+          "x": 75.1,
+          "y": 649.8
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 34,
+      "page": 21,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "Elsie has two equal-sized bags of rice. One bag is <span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span></span> full, and the other bag is <span class=\"math\"><span class=\"frac\"><span>1</span><span>5</span></span></span> full. She combines the rice into one of the bags. What fraction of a full bag of rice does Elsie now have after combining the rice?",
+      "stemLines": [
+        "Elsie has two equal-sized bags of rice. One bag is <span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span></span> full, and the other bag is <span class=\"math\"><span class=\"frac\"><span>1</span><span>5</span></span></span> full. She",
+        "combines the rice into one of the bags. What fraction of a full bag of rice does Elsie now",
+        "have after combining the rice?"
+      ],
+      "prose": "Elsie has two equal-sized bags of rice. One bag is  full, and the other bag is  full. She combines the rice into one of the bags. What fraction of a full bag of rice does Elsie now have after combining the rice?",
+      "proseAllLines": "Elsie has two equal-sized bags of rice. One bag is  full, and the other bag is  full. She combines the rice into one of the bags. What fraction of a full bag of rice does Elsie now have after combining the rice?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "x": 75.5,
+          "y": 162.4
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "x": 76.1,
+          "y": 200.6
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>2</span><span>15</span></span></span>",
+          "x": 75.6,
+          "y": 239.6
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>8</span><span>15</span></span></span>",
+          "x": 75.1,
+          "y": 277.9
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 35,
+      "page": 21,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "The distance between two houses on a street is 450 meters. What is the distance measured in kilometers?",
+      "stemLines": [
+        "The distance between two houses on a street is 450 meters. What is the distance measured",
+        "in kilometers?"
+      ],
+      "prose": "The distance between two houses on a street is 450 meters. What is the distance measured in kilometers?",
+      "proseAllLines": "The distance between two houses on a street is 450 meters. What is the distance measured in kilometers? 45 4.5 0.45 0.045",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "45",
+          "x": 75.5,
+          "y": 393.3
+        },
+        {
+          "label": "B",
+          "html": "4.5",
+          "x": 76.1,
+          "y": 423.3
+        },
+        {
+          "label": "C",
+          "html": "0.45",
+          "x": 75.6,
+          "y": 452.5
+        },
+        {
+          "label": "D",
+          "html": "0.045",
+          "x": 75.1,
+          "y": 482.5
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 36,
+      "page": 22,
+      "type": "Constructed Response",
+      "credits": 1,
+      "session": 2,
+      "creditLine": "This question is worth 1 credit.",
+      "stemHtml": "Calvin has a box in the shape of a right rectangular prism. He packs it with unit cubes to determine its volume. The dimensions of the box are listed below. <span class=\"math\">•</span> length: 16 inches <span class=\"math\">•</span> width: 7 inches <span class=\"math\">•</span> height: 8 inches Each unit cube is 1 cubic inch. How many unit cubes will Calvin need to completely fill the box?",
+      "stemLines": [
+        "Calvin has a box in the shape of a right rectangular prism. He packs it with unit cubes to",
+        "determine its volume. The dimensions of the box are listed below.",
+        "<span class=\"math\">•</span> length: 16 inches",
+        "<span class=\"math\">•</span> width: 7 inches",
+        "<span class=\"math\">•</span> height: 8 inches",
+        "Each unit cube is 1 cubic inch. How many unit cubes will Calvin need to completely fill",
+        "the box?"
+      ],
+      "prose": "Calvin has a box in the shape of a right rectangular prism. He packs it with unit cubes to determine its volume. The dimensions of the box are listed below. length: 16 inches width: 7 inches height: 8 inches Each unit cube is 1 cubic inch. How many unit cubes will Calvin need to completely fill the box?",
+      "proseAllLines": "This question is worth 1 credit. Calvin has a box in the shape of a right rectangular prism. He packs it with unit cubes to determine its volume. The dimensions of the box are listed below. length: 16 inches width: 7 inches height: 8 inches Each unit cube is 1 cubic inch. How many unit cubes will Calvin need to completely fill the box? Answer    unit cubes",
+      "instructions": [
+        "Answer    unit cubes"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 37,
+      "page": 23,
+      "type": "Constructed Response",
+      "credits": 1,
+      "session": 2,
+      "creditLine": "This question is worth 1 credit.",
+      "stemHtml": "A family takes a cake to a party. When the family is ready to leave the party, <span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> of the cake is left. The family leaves <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> of the leftover cake at the party and takes the remaining cake home. What fraction of all of the cake does the family take home?",
+      "stemLines": [
+        "A family takes a cake to a party. When the family is ready to leave the party, <span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> of the cake",
+        "is left. The family leaves <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> of the leftover cake at the party and takes the remaining cake",
+        "home. What fraction of all of the cake does the family take home?"
+      ],
+      "prose": "A family takes a cake to a party. When the family is ready to leave the party,  of the cake is left. The family leaves  of the leftover cake at the party and takes the remaining cake home. What fraction of all of the cake does the family take home?",
+      "proseAllLines": "This question is worth 1 credit. A family takes a cake to a party. When the family is ready to leave the party,  of the cake is left. The family leaves  of the leftover cake at the party and takes the remaining cake home. What fraction of all of the cake does the family take home? Answer    of the cake",
+      "instructions": [
+        "Answer    of the cake"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 38,
+      "page": 24,
+      "type": "Constructed Response",
+      "credits": 1,
+      "session": 2,
+      "creditLine": "This question is worth 1 credit.",
+      "stemHtml": "A teacher has 55 sheets of stickers with a total of 1,320 stickers. Each sheet has the same number of stickers. How many stickers are on each sheet?",
+      "stemLines": [
+        "A teacher has 55 sheets of stickers with a total of 1,320 stickers. Each sheet has the same",
+        "number of stickers. How many stickers are on each sheet?"
+      ],
+      "prose": "A teacher has 55 sheets of stickers with a total of 1,320 stickers. Each sheet has the same number of stickers. How many stickers are on each sheet?",
+      "proseAllLines": "This question is worth 1 credit. A teacher has 55 sheets of stickers with a total of 1,320 stickers. Each sheet has the same number of stickers. How many stickers are on each sheet? Answer    stickers",
+      "instructions": [
+        "Answer    stickers"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 39,
+      "page": 25,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "Students in a fifth-grade math class measured the lengths of 12 erasers. The line plot below shows the results. What is the total length, in inches, of all the erasers when they are lined up end to end?",
+      "stemLines": [
+        "Students in a fifth-grade math class measured the lengths of 12 erasers. The line plot",
+        "below shows the results.",
+        "What is the total length, in inches, of all the erasers when they are lined up end to end?"
+      ],
+      "prose": "Students in a fifth-grade math class measured the lengths of 12 erasers. The line plot below shows the results. What is the total length, in inches, of all the erasers when they are lined up end to end?",
+      "proseAllLines": "This question is worth 2 credits. Students in a fifth-grade math class measured the lengths of 12 erasers. The line plot below shows the results. What is the total length, in inches, of all the erasers when they are lined up end to end? Show your work. Answer    inches",
+      "instructions": [
+        "Show your work.",
+        "Answer    inches"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2024/q39.png",
+          "rect": [
+            207.68,
+            126.74,
+            409.87,
+            314.1
+          ],
+          "paths": 58,
+          "decodedLabels": "������ ������� � � � � � � � � � � � � � � � � � � � � ������ ��������",
+          "undecodedGlyphs": 47,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 40,
+      "page": 26,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "A table top is completely covered with square tiles as shown below. Each square tile has a side length of <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> foot. What is the area, in square feet, of the table top?",
+      "stemLines": [
+        "A table top is completely covered with square tiles as shown below. Each square tile has a",
+        "side length of <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> foot.",
+        "What is the area, in square feet, of the table top?"
+      ],
+      "prose": "A table top is completely covered with square tiles as shown below. Each square tile has a side length of foot. What is the area, in square feet, of the table top?",
+      "proseAllLines": "This question is worth 2 credits. A table top is completely covered with square tiles as shown below. Each square tile has a side length of foot. What is the area, in square feet, of the table top? Show your work. Answer    square feet",
+      "instructions": [
+        "Show your work.",
+        "Answer    square feet"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2024/q40.png",
+          "rect": [
+            254.05,
+            152.5,
+            363.0,
+            285.0
+          ],
+          "paths": 27,
+          "decodedLabels": "� � ��� � � ���",
+          "undecodedGlyphs": 10,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 41,
+      "page": 27,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "Rosa and Steve each have a baseball card collection. Steve has <span class=\"math\"><span class=\"frac\"><span>1</span><span>8</span></span></span> as many baseball cards in his collection as Rosa. Who has more baseball cards? Be sure to include what you know about fractions in your answer.",
+      "stemLines": [
+        "Rosa and Steve each have a baseball card collection. Steve has <span class=\"math\"><span class=\"frac\"><span>1</span><span>8</span></span></span> as many baseball cards in",
+        "his collection as Rosa. Who has more baseball cards? Be sure to include what you know",
+        "about fractions in your answer."
+      ],
+      "prose": "Rosa and Steve each have a baseball card collection. Steve has  as many baseball cards in his collection as Rosa. Who has more baseball cards? Be sure to include what you know about fractions in your answer.",
+      "proseAllLines": "This question is worth 2 credits. Rosa and Steve each have a baseball card collection. Steve has  as many baseball cards in his collection as Rosa. Who has more baseball cards? Be sure to include what you know about fractions in your answer. Explain your answer.",
+      "instructions": [
+        "Explain your answer."
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 42,
+      "page": 28,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "A student incorrectly wrote the number three hundred sixty-two and four hundred eight thousandths in expanded form as shown below. What error did the student make when writing the number in expanded form?",
+      "stemLines": [
+        "A student incorrectly wrote the number three hundred sixty-two and",
+        "four hundred eight thousandths in expanded form as shown below.",
+        "What error did the student make when writing the number in expanded form?"
+      ],
+      "prose": "A student incorrectly wrote the number three hundred sixty-two and four hundred eight thousandths in expanded form as shown below. What error did the student make when writing the number in expanded form?",
+      "proseAllLines": "This question is worth 2 credits. A student incorrectly wrote the number three hundred sixty-two and four hundred eight thousandths in expanded form as shown below. What error did the student make when writing the number in expanded form? Be sure to include the correct number in standard form in your answer. Explain your answer.",
+      "instructions": [
+        "Be sure to include the correct number in standard form in your answer.",
+        "Explain your answer."
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [
+        {
+          "rect": [
+            108.79,
+            118.89,
+            379.53,
+            143.14
+          ],
+          "html": "<span class=\"math\">(3 × 100) + (6 × 10) + (2 × 1) + (4 × <span class=\"frac\"><span>1</span><span>10</span></span>) + (8 × <span class=\"frac\"><span>1</span><span>100</span></span>)</span>"
+        }
+      ],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 43,
+      "page": 29,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "The base of the right rectangular prism shown below is filled with unit cubes. How many more unit cubes are needed to completely fill the right rectangular prism?",
+      "stemLines": [
+        "The base of the right rectangular prism shown below is filled with unit cubes.",
+        "How many more unit cubes are needed to completely fill the right rectangular prism?"
+      ],
+      "prose": "The base of the right rectangular prism shown below is filled with unit cubes. How many more unit cubes are needed to completely fill the right rectangular prism?",
+      "proseAllLines": "This question is worth 2 credits. The base of the right rectangular prism shown below is filled with unit cubes. How many more unit cubes are needed to completely fill the right rectangular prism? Explain how you determined your answer.",
+      "instructions": [
+        "Explain how you determined your answer."
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2024/q43.png",
+          "rect": [
+            165.75,
+            111.06,
+            461.24,
+            284.44
+          ],
+          "paths": 59,
+          "decodedLabels": "� ��� �<sup>�</sup> � � �� ��� � � �� �<sup>�</sup>",
+          "undecodedGlyphs": 19,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 44,
+      "page": 30,
+      "type": "Constructed Response",
+      "credits": 3,
+      "session": 2,
+      "creditLine": "This question is worth 3 credits.",
+      "stemHtml": "Liam makes and sells handmade blankets. He buys 18 yards of fabric at a rate of $6.75 per yard. Liam uses 1.5 yards of fabric to make each blanket, and uses all of the fabric. Liam sells each blanket for $18.75. What is the profit Liam makes after buying the fabric and selling all the blankets?",
+      "stemLines": [
+        "Liam makes and sells handmade blankets. He buys 18 yards of fabric at a rate of $6.75",
+        "per yard. Liam uses 1.5 yards of fabric to make each blanket, and uses all of the fabric.",
+        "Liam sells each blanket for $18.75. What is the profit Liam makes after buying the fabric",
+        "and selling all the blankets?"
+      ],
+      "prose": "Liam makes and sells handmade blankets. He buys 18 yards of fabric at a rate of $6.75 per yard. Liam uses 1.5 yards of fabric to make each blanket, and uses all of the fabric. Liam sells each blanket for $18.75. What is the profit Liam makes after buying the fabric and selling all the blankets?",
+      "proseAllLines": "This question is worth 3 credits. Liam makes and sells handmade blankets. He buys 18 yards of fabric at a rate of $6.75 per yard. Liam uses 1.5 yards of fabric to make each blanket, and uses all of the fabric. Liam sells each blanket for $18.75. What is the profit Liam makes after buying the fabric and selling all the blankets? Show your work. Answer   $",
+      "instructions": [
+        "Show your work.",
+        "Answer   $"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    }
+  ]
+}

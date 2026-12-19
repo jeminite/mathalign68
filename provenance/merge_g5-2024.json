@@ -1,0 +1,108 @@
+{
+  "testId": "g5-2024",
+  "status": "reviewed",
+  "answerKey": "DCDDDCDBBCBAACCCBDC",
+  "answerKeyItems": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    9,
+    10,
+    12,
+    15,
+    16,
+    19,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "keySource": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2024.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item.",
+  "constructedResponse": {
+    "36": {
+      "answer": "896 unit cubes",
+      "source": "NYSED exemplary response, scoring materials page 7 (PDF page 9)",
+      "check": "16 x 7 x 8 = 896. All three dimensions are in this item's own stem."
+    },
+    "37": {
+      "answer": "3/8 of the cake",
+      "source": "NYSED exemplary response, scoring materials page 12 (PDF page 14)",
+      "check": "Half of the 3/4 left over is 3/8. Both fractions are in this item's own stem."
+    },
+    "38": {
+      "answer": "24 stickers",
+      "source": "NYSED exemplary response, scoring materials page 17 (PDF page 19)",
+      "check": "1,320 divided by 55 is 24. Both numbers are in this item's own stem."
+    },
+    "39": {
+      "answer": "5 1/4 inches, or 21/4",
+      "source": "NYSED exemplary response, scoring materials page 22 (PDF page 24)",
+      "check": "Six erasers of 1/4, three of 1/2 and three of 3/4 make 6/4 + 6/4 + 9/4 = 21/4. The counts are in this item's line plot."
+    },
+    "40": {
+      "answer": "8 3/4 square feet, or 35/4",
+      "source": "NYSED exemplary response, scoring materials page 32 (PDF page 34)",
+      "check": "The top is 5 tiles by 7 tiles, so 5/2 by 7/2 feet, which is 35/4. The tile count is in this item's figure and the side length in its stem."
+    },
+    "41": {
+      "answer": "Rosa has more cards: multiplying Rosa's number by 1/8, a fraction less than one, gives a smaller number",
+      "source": "NYSED exemplary response, scoring materials page 42 (PDF page 44)",
+      "check": "Steve has 1/8 as many as Rosa. The fraction is in this item's own stem."
+    },
+    "42": {
+      "answer": "362.408: the 0 belongs in the hundredths (x 1/100) and the 8 in the thousandths (x 1/1,000)",
+      "source": "NYSED exemplary response, scoring materials page 52 (PDF page 54)",
+      "check": "Three hundred sixty-two and four hundred eight thousandths is 362.408. The student's expression is this item's own displayed expression."
+    },
+    "43": {
+      "answer": "84 more cubes",
+      "source": "NYSED exemplary response, scoring materials page 62 (PDF page 64)",
+      "check": "The prism holds 6 x 2 x 8 = 96 and the base layer already has 12. All three dimensions are in this item's figure."
+    },
+    "44": {
+      "answer": "$103.50",
+      "source": "NYSED exemplary response, scoring materials page 72 (PDF page 74)",
+      "check": "Fabric costs 18 x $6.75 = $121.50; 18 / 1.5 = 12 blankets sell for $225; $225 - $121.50 = $103.50. Every number is in this item's own stem."
+    }
+  },
+  "visuals": {
+    "G5-2024/q03.png": {
+      "type": "Diagram",
+      "alt": "A right rectangular prism built from unit cubes, 4 long, 2 deep and 2 tall, with a key.",
+      "long": "The prism is 4 cubes long, 2 cubes deep and 2 cubes tall. The key shows that one cube equals 1 cubic unit."
+    },
+    "G5-2024/q09.png": {
+      "type": "Diagram",
+      "alt": "An L-shaped solid with its dimensions labelled in inches.",
+      "long": "The solid is 10 in. long and 2 in. deep. Most of it is 8 in. tall; a section 3 in. long at the right end rises to 12 in."
+    },
+    "G5-2024/q39.png": {
+      "type": "Dot Plot",
+      "alt": "A line plot titled Eraser Lengths, in inches, from 0 to 1 in quarters.",
+      "long": "The line plot is titled Eraser Lengths, with the axis labeled Length (inches), marked 0, 1/4, 1/2, 3/4 and 1. There are 6 Xs above 1/4, 3 above 1/2 and 3 above 3/4."
+    },
+    "G5-2024/q40.png": {
+      "type": "Diagram",
+      "alt": "A rectangle covered by a grid of square tiles, one tile's sides marked one half foot.",
+      "long": "The grid is 5 tiles wide and 7 tiles tall. The width and height of one tile are each labeled 1/2 ft."
+    },
+    "G5-2024/q43.png": {
+      "type": "Diagram",
+      "alt": "A right rectangular prism whose bottom layer is filled with unit cubes, with a key.",
+      "long": "The prism is 6 units long, 2 units deep and 8 units tall. Its bottom layer is filled with unit cubes, 6 by 2. The key shows that one cube equals 1 cubic unit."
+    }
+  },
+  "choicesInImage": [],
+  "tablesInImage": [],
+  "reviewNotes": [
+    "Item 33's prose carries 't wo': the PDF's text layer splits the word with a space, and the prose-fidelity check compares against that layer, so it is left visible.",
+    "Item 15's bold 'minimum' is not carried: the extractor does not keep bold.",
+    "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+  ]
+}

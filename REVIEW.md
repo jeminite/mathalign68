@@ -276,3 +276,10 @@ A third, from the figure audit: **arithmetic alone would have passed three of th
 nine `wrong` descriptions**, and every failure in the second wave existed only
 because somebody looked at the picture. When a check and a reading disagree,
 find out which is wrong before trusting either.
+
+## 10. Grade 5 (added 2026-12-19)
+
+- **Should grade 5 join `site/data.json`?** It is published as `site/data-g5.json` so that MS343Teaching and Grow343, which read `data.json`, see no change. Joining means checking every reader of `meta.grades` and of the curriculum block first.
+- **Run preflight once on the Mac**, where the Imagine guides are, to confirm `data/standards.json` still rebuilds from them: it was regenerated without them on 2026-12-19 (RESUME.md, "Grade 5").
+- **Pin PyMuPDF.** Extraction needs 1.26.x; 1.27+ drops Type3 glyph outlines and every 2023 test uses them. Nothing enforces this yet.
+- **Twenty-three grade 5 figure descriptions** were written from the crops in one pass and not yet re-read by a second reader, unlike grades 6-8's audit. Two descriptions state counts read from the art and consistent with the key but hard to see in it: 2025 item 29 and 2026 item 15.

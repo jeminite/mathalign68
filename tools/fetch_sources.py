@@ -43,7 +43,10 @@ BASE = "https://www.nysedregents.org/ei"
 
 # The Next Generation standards era. Earlier years use CCLS codes (7.RP.A.1)
 # and are a separate corpus with no automatic crosswalk -- see the plan.
-GRADES = (6, 7, 8)
+# Grade 5 is the grade 6 diagnostic's prerequisite bank (added 2026-12-19). It is
+# fetched and extracted like any other test but published to its own payload,
+# site/data-g5.json, so nothing that reads site/data.json sees it -- see README.
+GRADES = (5, 6, 7, 8)
 YEARS = (2023, 2024, 2025, 2026)
 
 # The educator guide is not per-grade and lives on a different host.

@@ -771,3 +771,24 @@ Found by listing every unlabelled cluster with a rule's shape, not by any item c
    withheld CR item carries which credit value is derived from the blueprint's credit mix minus
    the released items, assigned in item order. NYSED does not publish it. Every such record
    carries a `basis` string saying so; do not let it leak into anything presented as fact.
+
+## Grade 5, 2023-2026 -- added 2026-12-19, published apart
+
+- **True when done:** the four grade 5 released-items tests are ingested with the same checks as grades 6-8 -- counts confirmed in `data/blueprint.json` against each map page, reviewed transcriptions in `data/content.json`, MC keys from NYSED's item maps, CR answers from NYSED's exemplary responses -- and published as `site/data-g5.json`.
+- **Must not change:** `site/data.json` stays grades 6-8, field for field, so MS343Teaching and Grow343 read exactly what they read before. Grade 5 joins it only once a person decides (REVIEW.md section 10).
+- **Out of scope:** curriculum alignment for grade 5 (there is no Imagine IM 5 index here), the analyser for grade 5 ISA exports, a grade 5 page on the site.
+- **Checked against:** the rendered PDF pages, item by item; NYSED's item maps (keys) and scoring books (CR answers); preflight section 3b, which fails if a grade 5 item reaches data.json or the site page.
+
+**122 released items, 116 transcribed.** 2023-2025 release 28 items each (19 MC, 9 CR, 35 credits); 2026 releases 38 (31 MC, 7 CR, 44 credits). Grade 5's design is 44 items and 51 credits, MC numbered 1-35 and CR 36-44. Six items have no page in the page map and are not transcribed: 2023 items 1, 2, 3 and 44, 2025 items 24 and 25. Grade 5 also tests six grade 4 post-test codes (`NY-4.MD.1`, `4.MD.2a`, `4.MD.2b`, `4.NF.5`, `4.NF.6`, `4.NF.7`), so `standards.json` now lists grade 4 codes, with no statement.
+
+**Why a second file.** MathAlign68 assumes grades 6-8 in places (`tools/extract_pacing.py`, the curriculum block, the analyser) and two private projects read `site/data.json`. `build/payload.py` builds the same payload twice, `grades=(6, 7, 8)` and `grades=(5,)`; Chispa reads both.
+
+**PyMuPDF must be 1.26.x for extraction.** 1.27 and later stop returning Type3 glyph outlines from `get_drawings()`, and every 2023 PDF sets its maths in Type3 fonts, so 2023's fractions came out as empty holes. 1.26.3 reproduces all twelve committed grade 6-8 raw drafts byte for byte. Nothing pins this yet.
+
+**Decoder and extractor fixes, each verified by re-extracting all 16 tests and diffing every stem, choice and display:**
+- Three new glyph clusters labelled `@rule` (wide fraction bars over 100 and 1,000). Without them 2026 item 20's choice D and items 2 B-D came out empty, and two expanded-form expressions published as pictures. Now text.
+- An answer blank joins the line it underlines (`tools/glyphs.py`), and a thin rule just below a prose line's band is allowed into it (`tools/extract_items.py`). Fixed grade 7 2025 item 13, published until now as "-6.8 + 6.4 + = 0 ____", and grade 5 2026 item 16's choices.
+- `INSTRUCTION_RE` takes "Answer" glued to its unit ("Answercubic centimeters"). This also fixed three published grade 6-8 stems that had an answer line leaked into them: g6-2025-046, g7-2026-045, g8-2024-042.
+- `tools/extract_standards.py` reads grade 5's statements: a tighter row gap (NY-5.NF.5b's "e.g." label), bullet continuation (NY-5.NBT.7), CambriaMath's tall parentheses.
+
+**`data/standards.json` was regenerated here without the Imagine guides**, carrying the 110 `courseGuideStatement` fields over from the previous file. Preflight's "rebuilds from its source guides" check skips without the guides: run it once on the Mac to confirm.

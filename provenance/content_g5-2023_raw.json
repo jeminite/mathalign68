@@ -1,0 +1,1043 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "generatedBy": "tools/extract_items.py",
+    "generated": "2026-12-19",
+    "testId": "g5-2023",
+    "source": "sources/2023-released-items-math-g5.pdf",
+    "assetDir": "G5-2023",
+    "status": "FIRST PASS -- review against the rendered pages before merging. Nothing here is publishable until it is in provenance/merge_g5-2023.json.",
+    "items": 24,
+    "itemsWithUnresolved": 0,
+    "figures": 5,
+    "displayExpressions": 2
+  },
+  "items": [
+    {
+      "item": 8,
+      "page": 8,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "What number has the same value as <span class=\"math\">32 × 10<sup>4</sup></span> ?",
+      "stemLines": [
+        "What number has the same value as <span class=\"math\">32 × 10<sup>4</sup></span> ?"
+      ],
+      "prose": "What number has the same value as  ?",
+      "proseAllLines": "What number has the same value as  ?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">3.2</span>",
+          "x": 75.5,
+          "y": 511.3
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">320</span>",
+          "x": 76.1,
+          "y": 540.6
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">0.0032</span>",
+          "x": 75.6,
+          "y": 570.6
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">320,000</span>",
+          "x": 75.1,
+          "y": 600.6
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 9,
+      "page": 9,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Which model is shaded to represent the area of a rectangle that is <span class=\"math\"><span class=\"frac\"><span>4</span><span>5</span></span></span> centimeter long and <span class=\"math\"><span class=\"frac\"><span>3</span><span>10</span></span></span> centimeter wide?",
+      "stemLines": [
+        "Which model is shaded to represent the area of a rectangle that is <span class=\"math\"><span class=\"frac\"><span>4</span><span>5</span></span></span> centimeter long and",
+        "<span class=\"math\"><span class=\"frac\"><span>3</span><span>10</span></span></span> centimeter wide?"
+      ],
+      "prose": "Which model is shaded to represent the area of a rectangle that is  centimeter long and centimeter wide?",
+      "proseAllLines": "Which model is shaded to represent the area of a rectangle that is  centimeter long and centimeter wide?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "",
+          "x": 75.5,
+          "y": 204.4
+        },
+        {
+          "label": "C",
+          "html": "",
+          "x": 309.6,
+          "y": 204.4
+        },
+        {
+          "label": "B",
+          "html": "",
+          "x": 76.1,
+          "y": 379.9
+        },
+        {
+          "label": "D",
+          "html": "",
+          "x": 309.1,
+          "y": 379.9
+        }
+      ],
+      "choicesInImage": true,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2023/q09.png",
+          "rect": [
+            75.48,
+            128.25,
+            508.02,
+            458.03
+          ],
+          "paths": 109,
+          "decodedLabels": "� �� � �� � �� � �� � �� � �� � �� � ��",
+          "undecodedGlyphs": 24,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 10,
+      "page": 10,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A mall parking lot has 2,232 parking spaces. There are 24 parking spaces in each row.  How many rows are in the parking lot?",
+      "stemLines": [
+        "A mall parking lot has 2,232 parking spaces. There are 24 parking spaces in each row.  How",
+        "many rows are in the parking lot?"
+      ],
+      "prose": "A mall parking lot has 2,232 parking spaces. There are 24 parking spaces in each row.  How many rows are in the parking lot?",
+      "proseAllLines": "A mall parking lot has 2,232 parking spaces. There are 24 parking spaces in each row.  How many rows are in the parking lot? 89 93 94 97",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "89",
+          "x": 75.5,
+          "y": 100.9
+        },
+        {
+          "label": "B",
+          "html": "93",
+          "x": 76.1,
+          "y": 130.9
+        },
+        {
+          "label": "C",
+          "html": "94",
+          "x": 75.6,
+          "y": 160.1
+        },
+        {
+          "label": "D",
+          "html": "97",
+          "x": 75.1,
+          "y": 190.1
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 11,
+      "page": 10,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A teacher has <span class=\"math\">20</span> feet of string to use for a class project. She uses all of the string and gives an equal amount to <span class=\"math\">8</span> students. How much string, in feet, will each student get?",
+      "stemLines": [
+        "A teacher has <span class=\"math\">20</span> feet of string to use for a class project. She uses all of the string and gives",
+        "an equal amount to <span class=\"math\">8</span> students. How much string, in feet, will each student get?"
+      ],
+      "prose": "A teacher has  feet of string to use for a class project. She uses all of the string and gives an equal amount to  students. How much string, in feet, will each student get?",
+      "proseAllLines": "A teacher has  feet of string to use for a class project. She uses all of the string and gives an equal amount to  students. How much string, in feet, will each student get?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">2<span class=\"frac\"><span>1</span><span>5</span></span></span>",
+          "x": 75.5,
+          "y": 302.7
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>10</span></span></span>",
+          "x": 76.1,
+          "y": 337.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">2<span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "x": 75.6,
+          "y": 372.4
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "x": 75.1,
+          "y": 406.9
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 14,
+      "page": 11,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "What digit will be in the tens place after 8,642 is divided by 10 ?",
+      "stemLines": [
+        "What digit will be in the tens place after 8,642 is divided by 10 ?"
+      ],
+      "prose": "What digit will be in the tens place after 8,642 is divided by 10 ?",
+      "proseAllLines": "What digit will be in the tens place after 8,642 is divided by 10 ? 2 4 6 8",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "2",
+          "x": 75.5,
+          "y": 87.4
+        },
+        {
+          "label": "B",
+          "html": "4",
+          "x": 76.1,
+          "y": 117.4
+        },
+        {
+          "label": "C",
+          "html": "6",
+          "x": 75.6,
+          "y": 146.6
+        },
+        {
+          "label": "D",
+          "html": "8",
+          "x": 75.1,
+          "y": 176.6
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 17,
+      "page": 12,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Which expression has a value less than <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span></span> ?",
+      "stemLines": [
+        "Which expression has a value less than <span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span></span> ?"
+      ],
+      "prose": "Which expression has a value less than  ?",
+      "proseAllLines": "Which expression has a value less than  ?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>2</span></span></span>",
+          "x": 75.5,
+          "y": 105.4
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>1</span><span>2</span></span></span>",
+          "x": 76.1,
+          "y": 139.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × 2</span>",
+          "x": 75.6,
+          "y": 175.1
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>1</span><span>2</span></span> × 1</span>",
+          "x": 75.1,
+          "y": 209.6
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 18,
+      "page": 12,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A diagram of two right rectangular prisms, each made with unit cubes, is shown below. What is the total volume, in cubic units, of Prism A and Prism B ?",
+      "stemLines": [
+        "A diagram of two right rectangular prisms, each made with unit cubes, is shown below.",
+        "What is the total volume, in cubic units, of Prism A and Prism B ?"
+      ],
+      "prose": "A diagram of two right rectangular prisms, each made with unit cubes, is shown below. What is the total volume, in cubic units, of Prism A and Prism B ?",
+      "proseAllLines": "A diagram of two right rectangular prisms, each made with unit cubes, is shown below. What is the total volume, in cubic units, of Prism A and Prism B ? 9 18 27 36",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "9",
+          "x": 75.5,
+          "y": 440.5
+        },
+        {
+          "label": "B",
+          "html": "18",
+          "x": 76.1,
+          "y": 470.5
+        },
+        {
+          "label": "C",
+          "html": "27",
+          "x": 75.6,
+          "y": 499.7
+        },
+        {
+          "label": "D",
+          "html": "36",
+          "x": 75.1,
+          "y": 529.7
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2023/q18.png",
+          "rect": [
+            161.78,
+            313.12,
+            455.52,
+            389.55
+          ],
+          "paths": 250,
+          "decodedLabels": "��� � � �� ��� � � �� ����� � ����� �",
+          "undecodedGlyphs": 26,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 20,
+      "page": 13,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "The total snowfall for a town from Friday through Sunday was 34 inches. <span class=\"math\">•</span> On Friday, the snowfall was 11.25 inches. <span class=\"math\">•</span> On Saturday, the snowfall was 9.9 inches. How many inches of snow fell on Sunday?",
+      "stemLines": [
+        "The total snowfall for a town from Friday through Sunday was 34 inches.",
+        "<span class=\"math\">•</span> On Friday, the snowfall was 11.25 inches.",
+        "<span class=\"math\">•</span> On Saturday, the snowfall was 9.9 inches.",
+        "How many inches of snow fell on Sunday?"
+      ],
+      "prose": "The total snowfall for a town from Friday through Sunday was 34 inches. On Friday, the snowfall was 11.25 inches. On Saturday, the snowfall was 9.9 inches. How many inches of snow fell on Sunday?",
+      "proseAllLines": "The total snowfall for a town from Friday through Sunday was 34 inches. On Friday, the snowfall was 11.25 inches. On Saturday, the snowfall was 9.9 inches. How many inches of snow fell on Sunday? 12.85 13.15 20.34 21.15",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "12.85",
+          "x": 75.5,
+          "y": 340.9
+        },
+        {
+          "label": "B",
+          "html": "13.15",
+          "x": 76.1,
+          "y": 370.2
+        },
+        {
+          "label": "C",
+          "html": "20.34",
+          "x": 75.6,
+          "y": 400.2
+        },
+        {
+          "label": "D",
+          "html": "21.15",
+          "x": 75.1,
+          "y": 430.2
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 21,
+      "page": 13,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Dorian walks at an average speed of <span class=\"math\">2 <span class=\"frac\"><span>1</span><span>2</span></span></span> miles per hour. He walks for <span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> hour. How many miles does he walk?",
+      "stemLines": [
+        "Dorian walks at an average speed of <span class=\"math\">2 <span class=\"frac\"><span>1</span><span>2</span></span></span> miles per hour. He walks for <span class=\"math\"><span class=\"frac\"><span>3</span><span>4</span></span></span> hour. How many",
+        "miles does he walk?"
+      ],
+      "prose": "Dorian walks at an average speed of  miles per hour. He walks for  hour. How many miles does he walk?",
+      "proseAllLines": "Dorian walks at an average speed of  miles per hour. He walks for  hour. How many miles does he walk?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>3</span><span>4</span></span></span>",
+          "x": 75.5,
+          "y": 570.9
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>7</span><span>8</span></span></span>",
+          "x": 76.1,
+          "y": 605.4
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">2<span class=\"frac\"><span>3</span><span>8</span></span></span>",
+          "x": 75.6,
+          "y": 639.9
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">3<span class=\"frac\"><span>1</span><span>4</span></span></span>",
+          "x": 75.1,
+          "y": 675.2
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 26,
+      "page": 14,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "Ms. Roman buys 3.5 pounds of birdseed. She pays $4.28 per pound. How much did Ms. Roman pay for all of the birdseed?",
+      "stemLines": [
+        "Ms. Roman buys 3.5 pounds of birdseed. She pays $4.28 per pound. How much did",
+        "Ms. Roman pay for all of the birdseed?"
+      ],
+      "prose": "Ms. Roman buys 3.5 pounds of birdseed. She pays $4.28 per pound. How much did Ms. Roman pay for all of the birdseed?",
+      "proseAllLines": "Ms. Roman buys 3.5 pounds of birdseed. She pays $4.28 per pound. How much did Ms. Roman pay for all of the birdseed? $4.28 $7.78 $12.84 $14.98",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "$4.28",
+          "x": 75.5,
+          "y": 421.7
+        },
+        {
+          "label": "B",
+          "html": "$7.78",
+          "x": 76.1,
+          "y": 451.7
+        },
+        {
+          "label": "C",
+          "html": "$12.84",
+          "x": 75.6,
+          "y": 481.0
+        },
+        {
+          "label": "D",
+          "html": "$14.98",
+          "x": 75.1,
+          "y": 511.0
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 29,
+      "page": 15,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 1,
+      "creditLine": null,
+      "stemHtml": "A store sells packages of black pens, blue pens, and red pens. <span class=\"math\">•</span> <span class=\"math\"><span class=\"frac\"><span>4</span><span>9</span></span></span> of the packages are black pens <span class=\"math\">•</span> <span class=\"math\"><span class=\"frac\"><span>1</span><span>6</span></span></span> of the packages are blue pens What fraction of the packages are red pens?",
+      "stemLines": [
+        "A store sells packages of black pens, blue pens, and red pens.",
+        "<span class=\"math\">•</span> <span class=\"math\"><span class=\"frac\"><span>4</span><span>9</span></span></span> of the packages are black pens",
+        "<span class=\"math\">•</span> <span class=\"math\"><span class=\"frac\"><span>1</span><span>6</span></span></span> of the packages are blue pens",
+        "What fraction of the packages are red pens?"
+      ],
+      "prose": "A store sells packages of black pens, blue pens, and red pens. of the packages are black pens of the packages are blue pens What fraction of the packages are red pens?",
+      "proseAllLines": "A store sells packages of black pens, blue pens, and red pens. of the packages are black pens of the packages are blue pens What fraction of the packages are red pens?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>5</span><span>15</span></span></span>",
+          "x": 75.5,
+          "y": 188.6
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>7</span><span>18</span></span></span>",
+          "x": 76.1,
+          "y": 223.9
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>10</span><span>15</span></span></span>",
+          "x": 75.6,
+          "y": 258.4
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\"><span class=\"frac\"><span>11</span><span>18</span></span></span>",
+          "x": 75.1,
+          "y": 292.9
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 31,
+      "page": 20,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "A diagram of a right rectangular prism made of unit cubes is shown below. What is the volume, in cubic units, of the right rectangular prism?",
+      "stemLines": [
+        "A diagram of a right rectangular prism made of unit cubes is shown below.",
+        "What is the volume, in cubic units, of the right rectangular prism?"
+      ],
+      "prose": "A diagram of a right rectangular prism made of unit cubes is shown below. What is the volume, in cubic units, of the right rectangular prism?",
+      "proseAllLines": "A diagram of a right rectangular prism made of unit cubes is shown below. What is the volume, in cubic units, of the right rectangular prism? 13 24 60 72",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "13",
+          "x": 75.5,
+          "y": 221.6
+        },
+        {
+          "label": "B",
+          "html": "24",
+          "x": 76.1,
+          "y": 251.6
+        },
+        {
+          "label": "C",
+          "html": "60",
+          "x": 75.6,
+          "y": 280.9
+        },
+        {
+          "label": "D",
+          "html": "72",
+          "x": 75.1,
+          "y": 310.9
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2023/q31.png",
+          "rect": [
+            178.15,
+            88.41,
+            439.15,
+            172.84
+          ],
+          "paths": 73,
+          "decodedLabels": "��� � � �� ��� � � ��",
+          "undecodedGlyphs": 14,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 32,
+      "page": 20,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "There are 210 apples placed equally into 14 boxes. How many apples are in each box?",
+      "stemLines": [
+        "There are 210 apples placed equally into 14 boxes. How many apples are in each box?"
+      ],
+      "prose": "There are 210 apples placed equally into 14 boxes. How many apples are in each box?",
+      "proseAllLines": "There are 210 apples placed equally into 14 boxes. How many apples are in each box? 12 14 15 21",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "12",
+          "x": 75.5,
+          "y": 405.3
+        },
+        {
+          "label": "B",
+          "html": "14",
+          "x": 76.1,
+          "y": 435.3
+        },
+        {
+          "label": "C",
+          "html": "15",
+          "x": 75.6,
+          "y": 464.5
+        },
+        {
+          "label": "D",
+          "html": "21",
+          "x": 75.1,
+          "y": 494.5
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 33,
+      "page": 21,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "Diane walks <span class=\"math\">3 <span class=\"frac\"><span>3</span><span>8</span></span></span> miles on Saturday. She walks <span class=\"math\">1 <span class=\"frac\"><span>5</span><span>6</span></span></span> fewer miles on Sunday than she does on Saturday. How many miles does Diane walk on Sunday?",
+      "stemLines": [
+        "Diane walks <span class=\"math\">3 <span class=\"frac\"><span>3</span><span>8</span></span></span> miles on Saturday. She walks <span class=\"math\">1 <span class=\"frac\"><span>5</span><span>6</span></span></span> fewer miles on Sunday than she does on",
+        "Saturday. How many miles does Diane walk on Sunday?"
+      ],
+      "prose": "Diane walks  miles on Saturday. She walks  fewer miles on Sunday than she does on Saturday. How many miles does Diane walk on Sunday?",
+      "proseAllLines": "Diane walks  miles on Saturday. She walks  fewer miles on Sunday than she does on Saturday. How many miles does Diane walk on Sunday?",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "<span class=\"math\">1 <span class=\"frac\"><span>13</span><span>24</span></span></span>",
+          "x": 75.5,
+          "y": 133.1
+        },
+        {
+          "label": "B",
+          "html": "<span class=\"math\">2<span class=\"frac\"><span>11</span><span>24</span></span></span>",
+          "x": 76.1,
+          "y": 167.6
+        },
+        {
+          "label": "C",
+          "html": "<span class=\"math\">2<span class=\"frac\"><span>13</span><span>24</span></span></span>",
+          "x": 75.6,
+          "y": 202.1
+        },
+        {
+          "label": "D",
+          "html": "<span class=\"math\">5 <span class=\"frac\"><span>5</span><span>24</span></span></span>",
+          "x": 75.1,
+          "y": 237.4
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 34,
+      "page": 21,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "Which statement about a rhombus and a square is always true?",
+      "stemLines": [
+        "Which statement about a rhombus and a square is always true?"
+      ],
+      "prose": "Which statement about a rhombus and a square is always true?",
+      "proseAllLines": "Which statement about a rhombus and a square is always true? Both shapes are parallelograms that have four equal sides. Both shapes are parallelograms that have four right angles. Both shapes are quadrilaterals with exactly two acute angles. Both shapes are quadrilaterals with exactly one pair of parallel sides.",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "Both shapes are parallelograms that have four equal sides.",
+          "x": 75.5,
+          "y": 336.2
+        },
+        {
+          "label": "B",
+          "html": "Both shapes are parallelograms that have four right angles.",
+          "x": 76.1,
+          "y": 366.2
+        },
+        {
+          "label": "C",
+          "html": "Both shapes are quadrilaterals with exactly two acute angles.",
+          "x": 75.6,
+          "y": 395.5
+        },
+        {
+          "label": "D",
+          "html": "Both shapes are quadrilaterals with exactly one pair of parallel sides.",
+          "x": 75.1,
+          "y": 425.5
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 35,
+      "page": 21,
+      "type": "Multiple Choice",
+      "credits": 1,
+      "session": 2,
+      "creditLine": null,
+      "stemHtml": "A cook in a restaurant has 13 gallons of milk. How much milk, in quarts, does the cook have?",
+      "stemLines": [
+        "A cook in a restaurant has 13 gallons of milk. How much milk, in quarts, does the",
+        "cook have?"
+      ],
+      "prose": "A cook in a restaurant has 13 gallons of milk. How much milk, in quarts, does the cook have?",
+      "proseAllLines": "A cook in a restaurant has 13 gallons of milk. How much milk, in quarts, does the cook have? 17 26 42 52",
+      "instructions": [],
+      "choices": [
+        {
+          "label": "A",
+          "html": "17",
+          "x": 75.5,
+          "y": 532.6
+        },
+        {
+          "label": "B",
+          "html": "26",
+          "x": 76.1,
+          "y": 562.6
+        },
+        {
+          "label": "C",
+          "html": "42",
+          "x": 75.6,
+          "y": 591.9
+        },
+        {
+          "label": "D",
+          "html": "52",
+          "x": 75.1,
+          "y": 621.9
+        }
+      ],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 36,
+      "page": 22,
+      "type": "Constructed Response",
+      "credits": 1,
+      "session": 2,
+      "creditLine": "This question is worth 1 credit.",
+      "stemHtml": "The heights, in inches, of four towers made from toothpicks are shown below. <span class=\"math\">•</span> 33.1 <span class=\"math\">•</span> 33.2 <span class=\"math\">•</span> 29.3 <span class=\"math\">•</span> 33.3 Write a number sentence comparing the heights, in inches, of the two tallest towers. Be sure to include the symbol >, <, or = in your answer.",
+      "stemLines": [
+        "The heights, in inches, of four towers made from toothpicks are shown below.",
+        "<span class=\"math\">•</span> 33.1",
+        "<span class=\"math\">•</span> 33.2",
+        "<span class=\"math\">•</span> 29.3",
+        "<span class=\"math\">•</span> 33.3",
+        "Write a number sentence comparing the heights, in inches, of the two tallest towers. Be",
+        "sure to include the symbol >, <, or = in your answer."
+      ],
+      "prose": "The heights, in inches, of four towers made from toothpicks are shown below. 33.1 33.2 29.3 33.3 Write a number sentence comparing the heights, in inches, of the two tallest towers. Be sure to include the symbol >, <, or = in your answer.",
+      "proseAllLines": "This question is worth 1 credit. The heights, in inches, of four towers made from toothpicks are shown below. 33.1 33.2 29.3 33.3 Write a number sentence comparing the heights, in inches, of the two tallest towers. Be sure to include the symbol >, <, or = in your answer. Answer",
+      "instructions": [
+        "Answer"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 37,
+      "page": 23,
+      "type": "Constructed Response",
+      "credits": 1,
+      "session": 2,
+      "creditLine": "This question is worth 1 credit.",
+      "stemHtml": "Andre is using a <span class=\"math\">15</span> -foot piece of ribbon for an art project. He cuts the ribbon into equal-sized pieces <span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span></span> foot in length. Using all of the ribbon, how many pieces of ribbon does Andre cut?",
+      "stemLines": [
+        "Andre is using a <span class=\"math\">15</span> -foot piece of ribbon for an art project. He cuts the ribbon into",
+        "equal-sized pieces <span class=\"math\"><span class=\"frac\"><span>1</span><span>3</span></span></span> foot in length. Using all of the ribbon, how many pieces of ribbon",
+        "does Andre cut?"
+      ],
+      "prose": "Andre is using a -foot piece of ribbon for an art project. He cuts the ribbon into equal-sized pieces  foot in length. Using all of the ribbon, how many pieces of ribbon does Andre cut?",
+      "proseAllLines": "This question is worth 1 credit. Andre is using a -foot piece of ribbon for an art project. He cuts the ribbon into equal-sized pieces  foot in length. Using all of the ribbon, how many pieces of ribbon does Andre cut? Answer     pieces",
+      "instructions": [
+        "Answer     pieces"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 38,
+      "page": 24,
+      "type": "Constructed Response",
+      "credits": 1,
+      "session": 2,
+      "creditLine": "This question is worth 1 credit.",
+      "stemHtml": "What is the volume, in cubic inches, of the cube shown in the diagram below?",
+      "stemLines": [
+        "What is the volume, in cubic inches, of the cube shown in the diagram below?"
+      ],
+      "prose": "What is the volume, in cubic inches, of the cube shown in the diagram below?",
+      "proseAllLines": "This question is worth 1 credit. What is the volume, in cubic inches, of the cube shown in the diagram below? Answer     cubic inches",
+      "instructions": [
+        "Answer     cubic inches"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2023/q38.png",
+          "rect": [
+            239.4,
+            109.71,
+            376.9,
+            205.04
+          ],
+          "paths": 15,
+          "decodedLabels": "� � � �",
+          "undecodedGlyphs": 4,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 39,
+      "page": 25,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "Josiah makes a total of 195 ounces of lemonade. He pours the lemonade into 16-ounce bottles until each bottle is full. What is the greatest number of bottles Josiah can fill completely with the lemonade?",
+      "stemLines": [
+        "Josiah makes a total of 195 ounces of lemonade. He pours the lemonade into 16-ounce",
+        "bottles until each bottle is full. What is the greatest number of bottles Josiah can fill",
+        "completely with the lemonade?"
+      ],
+      "prose": "Josiah makes a total of 195 ounces of lemonade. He pours the lemonade into 16-ounce bottles until each bottle is full. What is the greatest number of bottles Josiah can fill completely with the lemonade?",
+      "proseAllLines": "This question is worth 2 credits. Josiah makes a total of 195 ounces of lemonade. He pours the lemonade into 16-ounce bottles until each bottle is full. What is the greatest number of bottles Josiah can fill completely with the lemonade? Show your work. Answer     bottles",
+      "instructions": [
+        "Show your work.",
+        "Answer     bottles"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 40,
+      "page": 26,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "A multiplication problem is shown below. A student claims that the product will be greater than <span class=\"math\">42</span>. Is the student’s claim correct?",
+      "stemLines": [
+        "A multiplication problem is shown below.",
+        "A student claims that the product will be greater than <span class=\"math\">42</span>. Is the student’s claim correct?"
+      ],
+      "prose": "A multiplication problem is shown below. A student claims that the product will be greater than . Is the student’s claim correct?",
+      "proseAllLines": "This question is worth 2 credits. A multiplication problem is shown below. A student claims that the product will be greater than . Is the student’s claim correct? Explain without calculating the product. Explain how you know your answer is correct.",
+      "instructions": [
+        "Explain without calculating the product.",
+        "Explain how you know your answer is correct."
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [
+        {
+          "rect": [
+            107.42,
+            101.9,
+            138.9,
+            125.74
+          ],
+          "html": "<span class=\"math\">42 × <span class=\"frac\"><span>5</span><span>8</span></span></span>"
+        }
+      ],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 41,
+      "page": 27,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic centimeters, of the figure?",
+      "stemLines": [
+        "A diagram of a 3-dimensional figure is shown below.",
+        "What is the volume, in cubic centimeters, of the figure?"
+      ],
+      "prose": "A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic centimeters, of the figure?",
+      "proseAllLines": "This question is worth 2 credits. A diagram of a 3-dimensional figure is shown below. What is the volume, in cubic centimeters, of the figure? Show your work. Answer     cubic centimeters",
+      "instructions": [
+        "Show your work.",
+        "Answer     cubic centimeters"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [
+        {
+          "file": "G5-2023/q41.png",
+          "rect": [
+            180.77,
+            110.66,
+            435.71,
+            296.56
+          ],
+          "paths": 38,
+          "decodedLabels": "� �� � �� � �� � � �� �� ��",
+          "undecodedGlyphs": 17,
+          "alt": "",
+          "longDescription": ""
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "item": 42,
+      "page": 28,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "A student writes <span class=\"math\">67.203</span> in expanded form as shown below. The student made an error. Where did the student make an error? As part of your answer, write the number in the correct expanded form.",
+      "stemLines": [
+        "A student writes <span class=\"math\">67.203</span> in expanded form as shown below.",
+        "The student made an error. Where did the student make an error? As part of your answer,",
+        "write the number in the correct expanded form."
+      ],
+      "prose": "A student writes  in expanded form as shown below. The student made an error. Where did the student make an error? As part of your answer, write the number in the correct expanded form.",
+      "proseAllLines": "This question is worth 2 credits. A student writes  in expanded form as shown below. The student made an error. Where did the student make an error? As part of your answer, write the number in the correct expanded form. Explain your answer.",
+      "instructions": [
+        "Explain your answer."
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [
+        {
+          "rect": [
+            108.78,
+            103.28,
+            312.76,
+            123.48
+          ],
+          "html": "<span class=\"math\">(6 × 10) + (7 × 1) + (2 × <span class=\"frac\"><span>1</span><span>10</span></span>) + (3 × <span class=\"frac\"><span>1</span><span>100</span></span>)</span>"
+        }
+      ],
+      "figures": [],
+      "unresolved": []
+    },
+    {
+      "item": 43,
+      "page": 29,
+      "type": "Constructed Response",
+      "credits": 2,
+      "session": 2,
+      "creditLine": "This question is worth 2 credits.",
+      "stemHtml": "Adam opens a <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> -pound can of tuna. He uses all the tuna to feed his cats. He puts an equal amount of tuna in <span class=\"math\">4</span> containers for his cats. How much tuna, in pounds, is in each container?",
+      "stemLines": [
+        "Adam opens a <span class=\"math\"><span class=\"frac\"><span>1</span><span>2</span></span></span> -pound can of tuna. He uses all the tuna to feed his cats. He puts an equal",
+        "amount of tuna in <span class=\"math\">4</span> containers for his cats. How much tuna, in pounds, is in each",
+        "container?"
+      ],
+      "prose": "Adam opens a -pound can of tuna. He uses all the tuna to feed his cats. He puts an equal amount of tuna in  containers for his cats. How much tuna, in pounds, is in each container?",
+      "proseAllLines": "This question is worth 2 credits. Adam opens a -pound can of tuna. He uses all the tuna to feed his cats. He puts an equal amount of tuna in  containers for his cats. How much tuna, in pounds, is in each container? Show your work. Answer     pound(s)",
+      "instructions": [
+        "Show your work.",
+        "Answer     pound(s)"
+      ],
+      "choices": [],
+      "choicesInImage": false,
+      "display": [],
+      "figures": [],
+      "unresolved": []
+    }
+  ]
+}

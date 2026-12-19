@@ -625,6 +625,40 @@ class GlyphTable:
         for line in lines:
             mark([i for i in line["idx"] if i not in consumed])
 
+        # AN ANSWER BLANK BELONGS TO THE LINE IT UNDERLINES. It is drawn just
+        # below the baseline, so the overlap test above gives it a line of its
+        # own, and that line sorted after the text it sits in: 2025 grade 7
+        # item 13 published "-6.8 + 6.4 + = 0 ____" for "-6.8 + 6.4 + ____ = 0",
+        # and grade 5 2026 item 16's choices read "4 x = 5 ____" for
+        # "4 x ____ = 5", which is a different equation. A lone blank joins the
+        # nearest line whose foot is just above it and whose glyphs reach into
+        # its span, and is then read in x order with that line.
+        for b in blanks:
+            # Alone, that is, apart from glyphs a fraction already accounts
+            # for: item 16's choice D ends "= 1/5", whose denominator sits
+            # level with the blank and shares its line.
+            home = next((ln for ln in lines
+                         if [i for i in ln["idx"] if i not in consumed] == [b]), None)
+            if home is None:
+                continue
+            r = glyphs[b][0]
+            hosts = []
+            for ln in lines:
+                if ln is home:
+                    continue
+                gap = r.y0 - ln["y1"]
+                xs = [glyphs[i][0] for i in ln["idx"]]
+                near = any(g.x1 >= r.x0 - 40 and g.x0 <= r.x1 + 40 for g in xs)
+                if -1.0 <= gap <= 4.0 and near:
+                    hosts.append((gap, ln))
+            if hosts:
+                host = min(hosts, key=lambda t: t[0])[1]
+                host["idx"].append(b)
+                host["y1"] = max(host["y1"], r.y1)
+                home["idx"].remove(b)
+                if not home["idx"]:
+                    lines.remove(home)
+
         order = []
         for line in sorted(lines, key=lambda l: l["y0"]):
             order.extend(sorted(line["idx"], key=lambda i: glyphs[i][0].x0))

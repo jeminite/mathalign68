@@ -11,9 +11,10 @@ WHAT IT PRODUCES
 One entry per atomic standard code for grades 5-8, carrying its grade, domain
 abbreviation and full name, the official cluster description, a fluency note
 where the guide gives one, and whether it is a post-test standard -- taught in
-this grade, tested in the next. Grade 5 is included because NY-5.OA.3 and its
-neighbours are post-test standards that appear on the grade 6 test: an item map
-can legitimately cite them, so the registry has to know them.
+this grade, tested in the next. Grade 5 was first included because NY-5.OA.3
+and its neighbours are post-test standards that appear on the grade 6 test; since
+2026-12-19 grade 5's own tests are ingested too, so grade 4's chart is read for
+the same reason (NY-4.MD.2a and its neighbours appear on the grade 5 test).
 
 TWO INDEPENDENT SOURCES FOR THE POST-TEST FLAG, AND THEY ARE CHECKED AGAINST
 EACH OTHER
@@ -25,7 +26,7 @@ grade's test may cite a standard.
 
 WHERE EACH STANDARD'S OWN WORDING COMES FROM
 The educator guide publishes cluster-level descriptions only (`clusterText`).
-`statement`, for grades 6-8, is read from NYSED's Next Generation Mathematics
+`statement`, for grades 5-8, is read from NYSED's Next Generation Mathematics
 Learning Standards (2017), sources/nys-next-generation-mathematics-p-12-standards.pdf,
 and from nowhere else. Until 2026-11-24 it was taken from the Imagine IM New York
 Teacher Course Guides, on the belief that they reprint New York's wording. For
@@ -33,7 +34,7 @@ many codes they print the older Common Core wording instead (NY-6.SP.4 still
 listed box plots, which New York moved to grade 7), so that wording is now kept
 only as `courseGuideStatement`, for comparison, and nothing should display it.
 A sub-lettered standard (NY-6.RP.3a) carries its own sentence in `statement`
-and its parent's in `statementStem`. Grade 5's post-test codes have no
+and its parent's in `statementStem`. Grade 4's codes have no
 statement: `clusterText` is all there is for them. Do not paper over that by
 copying the cluster text into `statement` -- a reader needs to know which one
 they have.
@@ -59,8 +60,8 @@ OUT = os.path.join(ROOT, "data", "standards.json")
 
 # The Imagine IM New York Teacher Course Guides carry the full wording of every
 # standard, which the educator guide does not -- it gives cluster descriptions
-# only. Grades 6-8 are covered; grade 5's post-test standards are not, because
-# no grade 6-8 guide lists them.
+# only. Grades 6-8 are covered; grades 4 and 5 are not, because no grade 6-8
+# guide lists them.
 TCG = os.path.join(ROOT, "sources", "ImagineIM_NY_%d__TCG_NA_V2_EN_DIG.pdf")
 TCG_GRADES = (6, 7, 8)
 REFERENCE_HEADING = "NYSNGMLS for Mathematics Reference"
@@ -71,15 +72,15 @@ DOMAIN_HEADER_RE = re.compile(r"^NY-\d\.[A-Z]{1,3}:\s")
 # NYSED's own statement of each standard. See the module docstring.
 NYSED = os.path.join(ROOT, "sources", "nys-next-generation-mathematics-p-12-standards.pdf")
 NYSED_SOURCE = "NYSED Next Generation Mathematics Learning Standards (2017)"
-NYSED_GRADES = (6, 7, 8)
+NYSED_GRADES = (5, 6, 7, 8)
 NYSED_DOMAIN_RE = re.compile(r"^NY-(\d)\.([A-Z]{1,3})$")
 NYSED_ITEM_RE = re.compile(r"^(\d+)([a-z])?\.\s+(.*)$")
 NYSED_SUB_RE = re.compile(r"^([a-z])\.\s+(.*)$")
 SUPERSCRIPT = str.maketrans("0123456789-+n", "⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿ")
 
-# Grades whose charts are parsed. 5 is here only to hold the post-test codes
-# that the grade 6 test cites; 3 and 4 are out of scope.
-CHART_GRADES = (5, 6, 7, 8)
+# Grades whose charts are parsed. 4 is here only to hold the post-test codes
+# that the grade 5 test cites; grade 3 is out of scope.
+CHART_GRADES = (4, 5, 6, 7, 8)
 
 # Domain abbreviation -> full name as the standards charts spell it.
 DOMAINS = {
@@ -422,7 +423,7 @@ def parse_post_test_tables(doc):
             continue
         taught, tested = int(m.group(1)), int(m.group(2))
         if taught not in CHART_GRADES:
-            continue          # grades 3-4 are out of scope; their charts are unparsed
+            continue          # grade 3 is out of scope; its chart is unparsed
         codes = []
         for line in join_continuations([(0, l) for l in text.split("\n")]):
             got = expand(line[1])[0]
@@ -567,7 +568,11 @@ def nysed_rows(page):
             edge = max(t["x1"] for t in kept)
             # A standard's number ("1.", "a.") stands a tab clear of its text;
             # past that, a gap is the start of the right-hand box.
-            if tok["x0"] > edge + (20 if edge < 100 else 8):
+            # 6.5pt, not 8: grade 5's "e.g.," box opens 7.4pt after the end of
+            # NY-5.NF.5b's first line and was read into the statement ("results
+            # e.g., in a product"). Not lower: NY-5.MD.2's "(1/2, 1/4, 1/8)"
+            # sets each fraction 5.1pt after its comma.
+            if tok["x0"] > edge + (20 if edge < 100 else 6.5):
                 break
             if tok["x0"] > edge + 1 and not text.endswith(" ") and not tok["text"].startswith(" "):
                 text += " "
@@ -595,6 +600,7 @@ def statements_from_nysed():
     doc = fitz.open(NYSED)
     out, stems, parents = {}, {}, {}
     grade = domain = number = current = None
+    listing = False
     for page in doc:
         rows, loose = nysed_rows(page)
         open_here = []                            # (y range) of statements on this page
@@ -610,6 +616,18 @@ def statements_from_nysed():
             if row["bold"] and (row["size"] >= 14 or re.match(r"^[A-Z]{1,3}-[A-Z]", text)):
                 grade = domain = number = current = None      # an overview, or another course
                 continue
+            # A bullet usually opens a note's list, which is not the standard.
+            # But a statement that ends in a colon continues in bullets: NY-5.NBT.7
+            # is "...the relationship between operations:", two bulleted
+            # operations, then "Relate the strategy to a written method...". Read
+            # as a note, it was published ending in its colon.
+            if text.startswith("•") and current is not None and not row["bold"] \
+                    and (listing or current[-1]["text"].rstrip().endswith(":")):
+                listing = True
+                current.append(row)
+                open_here.append(row["y"])
+                continue
+            listing = False
             if row["bold"] or text.startswith("•"):
                 current = None
                 continue
@@ -651,6 +669,9 @@ def statements_from_nysed():
             piece = re.sub(r"\s+", " ", row["text"]).strip()
             # "real-" at a line's end is the first half of "real-world"
             text = text + piece if text.endswith("-") else (text + " " + piece).strip()
+        # CambriaMath's tall parentheses come out as U+1240 and U+1241 (Ethiopic
+        # syllables): NY-5.MD.2 read "a unit \u12401/2 , 1/4 , 1/8\u1241".
+        text = text.replace("\u1240", "(").replace("\u1241", ")")
         return re.sub(r"\s*=\s*", " = ", text)
 
     statements = {code: joined(rows) for code, rows in out.items()}
@@ -733,7 +754,7 @@ def main():
                                "(there is no grade 9 State mathematics test)")
 
     # Each standard's own wording, from NYSED's standards document. Every
-    # grade 6-8 code must have one: a registry code NYSED does not print would
+    # grade 5-8 code must have one: a registry code NYSED does not print would
     # mean the two NYSED documents disagree, which is worth stopping for.
     if not os.path.exists(NYSED):
         sys.exit("missing %s -- run: python3 tools/fetch_sources.py"
@@ -781,9 +802,9 @@ def main():
             "note": "GENERATED. Re-run the extractor rather than hand-editing. "
                     "`clusterText` is the educator guide's cluster description, shared "
                     "by every standard in the cluster. `statement` is the standard's own "
-                    "wording, for grades 6-8 only, from NYSED's Next Generation "
+                    "wording, for grades 5-8 only, from NYSED's Next Generation "
                     "Mathematics Learning Standards (2017); a sub-lettered standard's "
-                    "parent sentence is `statementStem`. Grade 5's post-test codes have "
+                    "parent sentence is `statementStem`. Grade 4's codes have "
                     "no statement: do not copy clusterText into it. "
                     "`courseGuideStatement` is the Imagine IM course guides' wording, "
                     "kept for comparison only: for many codes it is the older Common "

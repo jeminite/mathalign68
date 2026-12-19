@@ -107,10 +107,23 @@ def load(name):
         return json.load(fh)
 
 
-def build(feedback_url=None, disclaimer=None):
-    items_doc = load("items.json")
+# Which grades each published file carries. site/data.json is the public
+# contract that MS343Teaching and Grow343 read, and both assume grades 6-8, so
+# grade 5 -- ingested 2026-12-19 as the grade 6 diagnostic's prerequisite bank --
+# is published beside it as site/data-g5.json rather than inside it. Whether it
+# should join data.json is an open question in REVIEW.md, not a default.
+MAIN_GRADES = (6, 7, 8)
+GRADE5 = (5,)
+
+
+def build(feedback_url=None, disclaimer=None, grades=MAIN_GRADES):
+    items_doc = _only_grades(load("items.json"), grades)
     standards_doc = load("standards.json")
     blueprint = load("blueprint.json")
+    blueprint = dict(blueprint, grades={g: v for g, v in blueprint["grades"].items()
+                                        if int(g) in grades})
+    # The Imagine IM index is grades 6-8. Grade 5 has no curriculum here.
+    with_curriculum = set(grades) <= {6, 7, 8}
 
     content_path = os.path.join(DATA, "content.json")
     content_doc = (json.load(open(content_path))
@@ -121,7 +134,8 @@ def build(feedback_url=None, disclaimer=None):
     # extractors have been run; the preflight gate is what requires it.
     ref_path = os.path.join(DATA, "im_ms_reference.json")
     pacing_path = os.path.join(DATA, "im_ms_pacing.json")
-    curriculum_doc = json.load(open(ref_path)) if os.path.exists(ref_path) else None
+    curriculum_doc = (json.load(open(ref_path))
+                      if with_curriculum and os.path.exists(ref_path) else None)
     pacing_doc = json.load(open(pacing_path)) if os.path.exists(pacing_path) else None
 
     alignment_path = os.path.join(DATA, "alignment.json")
@@ -157,9 +171,15 @@ def build(feedback_url=None, disclaimer=None):
             for codes in spec["lessonToStandards"].values():
                 cited.update(codes)
 
+    # A file carries its own grades' standards and the grade below's, which is
+    # where its post-test codes come from. For 6-8 that is grades 5-8, exactly
+    # what data.json held before grade 4 entered the registry.
+    lowest = min(grades) - 1
     standards = {}
     for code, rec in standards_doc["standards"].items():
         if code not in cited and not rec["assessedOnGrades"]:
+            continue
+        if code not in cited and not lowest <= rec["grade"] <= max(grades):
             continue
         standards[code] = {
             "code": code,
@@ -274,9 +294,13 @@ def build(feedback_url=None, disclaimer=None):
             "generatedBy": "publish.py",
             "built": datetime.datetime.now().isoformat(timespec="seconds"),
             "project": "MathAlign68",
-            "what": "NYS Grades 6-8 mathematics tests, Next Generation standards era, "
-                    "mapped to standards, statewide difficulty and the Imagine IM 6-8 "
-                    "curriculum.",
+            "what": ("NYS Grades 6-8 mathematics tests, Next Generation standards era, "
+                     "mapped to standards, statewide difficulty and the Imagine IM 6-8 "
+                     "curriculum." if with_curriculum else
+                     "NYS Grade 5 mathematics tests, Next Generation standards era, "
+                     "mapped to standards and statewide difficulty. Published apart "
+                     "from data.json, which carries grades 6-8 only; same shape, no "
+                     "curriculum alignment."),
             "contract": "This file is the public contract. Build on it rather than on the "
                         "project's internals: it is versioned with each deploy, contains no "
                         "student data by construction, and reproduces no item text.",
@@ -305,8 +329,11 @@ def build(feedback_url=None, disclaimer=None):
             "transcriptionCoverage": {
                 "transcribed": transcribed,
                 "total": len(rows),
-                "keySources": content_doc.get("meta", {}).get("keySources") or {},
-                "reviewNotes": content_doc.get("meta", {}).get("reviewNotes") or {},
+                # Only this payload's own tests. content.json holds every
+                # grade's notes, and carrying grade 5's into data.json put
+                # grade 5 test ids on the grades 6-8 page.
+                "keySources": _for_tests(content_doc, "keySources", tests),
+                "reviewNotes": _for_tests(content_doc, "reviewNotes", tests),
             },
             "alignmentCoverage": {
                 "aligned": aligned,
@@ -334,7 +361,8 @@ def build(feedback_url=None, disclaimer=None):
                        for g, spec in blueprint["grades"].items()},
             "domains": standards_doc["meta"]["domains"],
             "postTestLegend": standards_doc["meta"]["postTestLegend"],
-            "postTestTables": standards_doc["postTestTables"],
+            "postTestTables": {g: t for g, t in standards_doc["postTestTables"].items()
+                               if lowest <= int(g) <= max(grades)},
         },
         "tests": tests,
         "standards": standards,
@@ -347,6 +375,26 @@ def build(feedback_url=None, disclaimer=None):
 
     _scan(payload)
     return payload
+
+
+def _for_tests(content_doc, key, tests):
+    """content.json meta[key], kept to the tests this payload publishes."""
+    ids = {t["testId"] for t in tests}
+    return {k: v for k, v in ((content_doc.get("meta", {}).get(key)) or {}).items()
+            if k in ids}
+
+
+def _only_grades(items_doc, grades):
+    """items.json cut down to some grades, with its counts recomputed."""
+    keep = lambda rec: rec["grade"] in grades
+    tests = [t for t in items_doc["tests"] if keep(t)]
+    ids = {t["testId"] for t in tests}
+    items = [i for i in items_doc["items"] if keep(i)]
+    meta = dict(items_doc["meta"],
+                grades=sorted({t["grade"] for t in tests}),
+                years=sorted({t["year"] for t in tests}))
+    return dict(items_doc, meta=meta, tests=tests, items=items,
+                unreleased=[u for u in items_doc["unreleased"] if u["testId"] in ids])
 
 
 def _curriculum(ref, pacing):

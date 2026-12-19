@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "publish.py",
-    "built": "2026-11-24T16:58:38",
+    "built": "2026-12-19T22:05:06",
     "project": "MathAlign68",
     "what": "NYS Grades 6-8 mathematics tests, Next Generation standards era, mapped to standards, statewide difficulty and the Imagine IM 6-8 curriculum.",
     "contract": "This file is the public contract. Build on it rather than on the project's internals: it is versioned with each deploy, contains no student data by construction, and reproduces no item text.",
@@ -11447,12 +11447,13 @@
         19
       ],
       "notes": "The item asks students to write and solve an equation twice \u2014 9 \u00b7 2x = 54 for the rug and 7p = 784 for the price. This activity is write-or-choose-then-solve for situations of exactly the px = q shape (the solar-panel question is 1.5p = 100).",
-      "stem": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
-      "stemPlain": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. Answerx = A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
+      "stem": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
+      "stemPlain": "The figure below shows the dimensions of a rug shaped like a rectangle. The area of the rug is 54 square feet. Write and solve an equation to determine the value of x. Be sure to use the unknown, x, in your equation. A company buys 7 of these rugs for $784. Write and solve an equation to determine the price, p, of each rug. Be sure to use the unknown, p, in your equation.",
       "stemAfter": null,
       "creditLine": "This question is worth 3 credits.",
       "instructions": [
         "Show your work.",
+        "Answerx =",
         "Show your work.",
         "Answer$"
       ],
@@ -21786,7 +21787,7 @@
       "creditLine": null,
       "instructions": [],
       "display": [
-        "<span class=\"math\">\u22126.8 + 6.4 + = 0 ____</span>"
+        "<span class=\"math\">\u22126.8 + 6.4 + ____ = 0</span>"
       ],
       "choiceList": [
         {
@@ -28475,12 +28476,13 @@
         19
       ],
       "notes": "A table of favourite flavours from a sample, used to predict how many of 120 sixth graders would say chocolate. That is a sample proportion scaled to a population, which is Lesson 16's whole subject. The standard cited is NY-6.SP.7, a grade 6 code, but the grade 7 course guide is what teaches it -- grade 7 Unit 7 carries the grade 6 probability and statistics cluster, so the home-grade rule points here and not at the grade 6 book. At p = 0.37 it is among the hardest items on the test. A second pass placed this at Lesson 4, whose cool-down scales a 10-patron frequency table up to a larger number -- the item's exact move -- and that activity is now cited. The primary stays at Lesson 16, which is the lesson about estimating a population from a sample rather than about estimating a probability from repeated trials.",
-      "stem": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of <span class=\"math\">120</span> students in the sixth grade? Answerstudents",
-      "stemPlain": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of 120 students in the sixth grade? Answerstudents",
+      "stem": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of <span class=\"math\">120</span> students in the sixth grade?",
+      "stemPlain": "A group of sixth grade students recorded their favorite flavors of ice cream. The results are shown in the table below. Based on the results, what would be the predicted number of students in the entire sixth grade whose favorite ice cream flavor is chocolate, if there are a total of 120 students in the sixth grade?",
       "stemAfter": null,
       "creditLine": "This question is worth 2 credits.",
       "instructions": [
-        "Show your work."
+        "Show your work.",
+        "Answerstudents"
       ],
       "display": [],
       "choiceList": [],
@@ -34859,12 +34861,13 @@
         16
       ],
       "notes": "NYSED's own exemplary response does this item in two moves: angle ABC is 180 minus 110 and angle ACB is 180 minus 105, both read off the transversals crossing the parallel pair, leaving 35 degrees for angle BAC by the triangle sum. This activity is where the curriculum puts those two moves on one figure - a triangle with a parallel line cut by transversals, angles carried across the parallels, then the 180-degree closure - and Lesson 16 is named for exactly that combination. The first reading's Unit 1 Lesson 14, 'Alternate Interior Angles', is second best: it supplies the transversal half, and its Cool-down chases seven angles across a parallel pair, but there is no triangle anywhere in Lesson 14, so the item cannot be closed there.",
-      "stem": "In the figure below, line p is parallel to line q and lines <span class=\"math\">AD</span> and <span class=\"math\">AF</span> are transversals. What is the measure, in degrees, of <span class=\"math\">\u2220BAC</span>? Answerdegrees",
-      "stemPlain": "In the figure below, line p is parallel to line q and lines AD and AF are transversals. What is the measure, in degrees, of \u2220BAC? Answerdegrees",
+      "stem": "In the figure below, line p is parallel to line q and lines <span class=\"math\">AD</span> and <span class=\"math\">AF</span> are transversals. What is the measure, in degrees, of <span class=\"math\">\u2220BAC</span>?",
+      "stemPlain": "In the figure below, line p is parallel to line q and lines AD and AF are transversals. What is the measure, in degrees, of \u2220BAC?",
       "stemAfter": null,
       "creditLine": "This question is worth 2 credits.",
       "instructions": [
-        "Show your work."
+        "Show your work.",
+        "Answerdegrees"
       ],
       "display": [],
       "choiceList": [],

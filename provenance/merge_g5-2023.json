@@ -1,0 +1,111 @@
+{
+  "testId": "g5-2023",
+  "status": "reviewed",
+  "answerKey": "CABDBBCCBDABDBDCAAD",
+  "answerKeyItems": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    10,
+    11,
+    14,
+    17,
+    18,
+    20,
+    21,
+    26,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "keySource": "The key is NYSED's own, read from the Map to the Standards in the released-items PDF and carried into provenance/itemmap_g5-2023.json by tools/extract_item_map.py. tools/merge_content.py re-checks every letter against that file item by item and refuses to build if one disagrees, so the key here cannot drift from the official table or be shifted by one released item. Every constructed-response answer below cites NYSED's own exemplary-response page in the grade 5 scoring materials and is checked against this project's transcription of the same item.",
+  "constructedResponse": {
+    "36": {
+      "answer": "33.3 > 33.2, or 33.2 < 33.3",
+      "source": "NYSED exemplary response, scoring materials page 7 (PDF page 9)",
+      "check": "The two tallest of 33.1, 33.2, 29.3 and 33.3 are 33.3 and 33.2. All four heights are in this item's own transcribed stem."
+    },
+    "37": {
+      "answer": "45 pieces",
+      "source": "NYSED exemplary response, scoring materials page 12 (PDF page 14)",
+      "check": "15 divided by one third is 15 times 3, which is 45. Both numbers are in this item's own stem."
+    },
+    "38": {
+      "answer": "216 cubic inches",
+      "source": "NYSED exemplary response, scoring materials page 17 (PDF page 19)",
+      "check": "A cube with 6-inch edges is 6 x 6 x 6 = 216. The edge length is in this item's figure."
+    },
+    "39": {
+      "answer": "12 bottles",
+      "source": "NYSED exemplary response, scoring materials page 22 (PDF page 24)",
+      "check": "195 divided by 16 is 12 remainder 3, so 12 bottles are full. Both numbers are in this item's own stem."
+    },
+    "40": {
+      "answer": "No: 5/8 is less than 1, so 42 x 5/8 is less than 42",
+      "source": "NYSED exemplary response, scoring materials page 32 (PDF page 34)",
+      "check": "Multiplying by a fraction less than one makes the product smaller. The expression 42 x 5/8 is this item's own displayed expression."
+    },
+    "41": {
+      "answer": "44 cubic centimeters",
+      "source": "NYSED exemplary response, scoring materials page 42 (PDF page 44)",
+      "check": "The tall part is 6 x 3 x 2 = 36 and the base beyond it is (7 - 3) x 2 x 1 = 8, so 44. Every dimension is in this item's figure."
+    },
+    "42": {
+      "answer": "The 3 was multiplied by 1/100 instead of 1/1,000; the correct form is (6 x 10) + (7 x 1) + (2 x 1/10) + (3 x 1/1,000)",
+      "source": "NYSED exemplary response, scoring materials page 52 (PDF page 54)",
+      "check": "67.203 has 3 in the thousandths place. The student's expression is this item's own displayed expression."
+    },
+    "43": {
+      "answer": "1/8 pound",
+      "source": "NYSED exemplary response, scoring materials page 62 (PDF page 64)",
+      "check": "One half divided by 4 is one eighth. Both numbers are in this item's own stem."
+    },
+    "44": {
+      "answer": "6 1/8 inches in April; the difference from August is 2 1/8 inches",
+      "source": "NYSED exemplary response, scoring materials page 72 (PDF page 74)",
+      "check": "The exemplary response totals the line plot to 49/8 and subtracts it from 8 1/4. This item is not transcribed -- its page is not in the page map -- so the answer is recorded for completeness only."
+    }
+  },
+  "visuals": {
+    "G5-2023/q09.png": {
+      "type": "Models as Answer Choices",
+      "alt": "Four 1-centimeter squares labelled A to D, this item's answer choices, each a 10 by 5 grid with some parts shaded.",
+      "long": "Four squares are shown, labeled A, B, C and D, each 1 cm long and 1 cm wide and divided into 10 rows of 5 equal parts. In model A the top 3 rows are shaded across all 5 columns, 15 parts. In model B the top 3 rows are shaded in the first 4 columns, 12 parts. In model C the first 4 columns are shaded in all 10 rows, 40 parts. In model D the first 4 parts of the top row and the first part of the next 2 rows are shaded, 6 parts."
+    },
+    "G5-2023/q18.png": {
+      "type": "Diagram",
+      "alt": "Two prisms built from unit cubes, labelled Prism A and Prism B, with a key.",
+      "long": "Prism A is one layer of cubes, 3 long and 3 deep. Prism B is 3 long, 3 deep and 3 cubes tall. The key shows that one cube equals 1 cubic unit."
+    },
+    "G5-2023/q31.png": {
+      "type": "Diagram",
+      "alt": "A right rectangular prism built from unit cubes, with a key.",
+      "long": "The prism is 4 cubes long, 6 cubes deep and 3 cubes tall. The key shows that one cube equals 1 cubic unit."
+    },
+    "G5-2023/q38.png": {
+      "type": "Diagram",
+      "alt": "A cube with one edge labelled 6 inches.",
+      "long": "The cube's height is marked 6 in."
+    },
+    "G5-2023/q41.png": {
+      "type": "Diagram",
+      "alt": "An L-shaped solid with its dimensions labelled in centimeters.",
+      "long": "The solid is 7 cm long and 2 cm deep. At the left end a block 3 cm long rises to a height of 6 cm; the rest of the length is a base 1 cm tall."
+    }
+  },
+  "choicesInImage": [
+    9
+  ],
+  "tablesInImage": [],
+  "reviewNotes": [
+    "Item 37 reads '15 -foot' and item 43 '1/2 -pound': the PDF sets a space before the hyphen of a compound adjective where a fraction or number was drawn as artwork. Left visible; the wording is the PDF's text layer.",
+    "Item 40's 'Explain without calculating the product.' extracts as an instruction rather than part of the stem, because it is set on a line of its own in the instruction style.",
+    "Item 9's answer choices are pictures: the four shaded grids are one figure, described choice by choice.",
+    "The answer line's label and its unit run together in instructions -- 'Answercubic centimeters' -- because the PDF sets them with no space between. Left as extracted: the prose-fidelity check compares against the text layer, and the instruction line is not part of the stem."
+  ]
+}

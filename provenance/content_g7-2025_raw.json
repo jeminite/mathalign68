@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "tools/extract_items.py",
-    "generated": "2026-09-21",
+    "generated": "2026-12-19",
     "testId": "g7-2025",
     "source": "sources/2025-released-items-math-g7.pdf",
     "assetDir": "G7-2025",
@@ -352,7 +352,7 @@
             220.94,
             362.46
           ],
-          "html": "<span class=\"math\">−6.8 + 6.4 + = 0 ____</span>"
+          "html": "<span class=\"math\">−6.8 + 6.4 + ____ = 0</span>"
         }
       ],
       "figures": [],

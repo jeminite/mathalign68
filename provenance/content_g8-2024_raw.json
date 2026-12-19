@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": "1.0",
     "generatedBy": "tools/extract_items.py",
-    "generated": "2026-09-21",
+    "generated": "2026-12-19",
     "testId": "g8-2024",
     "source": "sources/2024-released-items-math-g8.pdf",
     "assetDir": "G8-2024",
@@ -1220,16 +1220,16 @@
       "credits": 2,
       "session": 2,
       "creditLine": "This question is worth 2 credits.",
-      "stemHtml": "In the figure below, line p is parallel to line q and lines <span class=\"math\">AD</span> and <span class=\"math\">AF</span> are transversals. What is the measure, in degrees, of <span class=\"math\">∠BAC</span>? Answerdegrees",
+      "stemHtml": "In the figure below, line p is parallel to line q and lines <span class=\"math\">AD</span> and <span class=\"math\">AF</span> are transversals. What is the measure, in degrees, of <span class=\"math\">∠BAC</span>?",
       "stemLines": [
         "In the figure below, line p is parallel to line q and lines <span class=\"math\">AD</span> and <span class=\"math\">AF</span> are transversals.",
-        "What is the measure, in degrees, of <span class=\"math\">∠BAC</span>?",
-        "Answerdegrees"
+        "What is the measure, in degrees, of <span class=\"math\">∠BAC</span>?"
       ],
-      "prose": "In the figure below, line p is parallel to line q and linesandare transversals. What is the measure, in degrees, of? Answerdegrees",
+      "prose": "In the figure below, line p is parallel to line q and linesandare transversals. What is the measure, in degrees, of?",
       "proseAllLines": "This question is worth 2 credits. In the figure below, line p is parallel to line q and linesandare transversals. What is the measure, in degrees, of? Show your work. Answerdegrees",
       "instructions": [
-        "Show your work."
+        "Show your work.",
+        "Answerdegrees"
       ],
       "choices": [],
       "choicesInImage": false,
