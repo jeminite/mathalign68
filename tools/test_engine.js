@@ -79,6 +79,36 @@ async function main() {
     check("xlsx.js agrees with SheetJS on " + f, diffs, 0);
   }
 
+  /* An empty styled cell is written as <c r="D3" s="2"/>, and the reader once
+   * ran on from it to the next cell's closing tag, so a blank took its
+   * neighbour's value and the neighbour read as blank. Neither fixture above
+   * has such a cell. Three real Regents exports have a whole column of them
+   * just before question 1, and all of question 1 went missing (2026-12-25).
+   * The sheet is invented. SheetJS never writes such a cell, so they are put
+   * into the workbook it writes, and it reads the result back beside ours.
+   */
+  if (!XLSX) skip("an empty cell never takes its neighbour's value", "npm install not run");
+  else {
+    const wb = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([
+      ["Class", null, 1, 2, 3], [], ["7A1", null, "-", 4, "-"], ["7A2", null, "-", null, 2]]), "Sheet1");
+    const zip = XLSX.CFB.read(XLSX.write(wb, { type: "buffer", bookType: "xlsx" }), { type: "buffer" });
+    const sheet = XLSX.CFB.find(zip, "/xl/worksheets/sheet1.xml");
+    const before = Buffer.from(sheet.content).toString("utf8");
+    const after = before
+      .replace(/<c r="C([134])"/g, '<c r="B$1" s="0"/><c r="C$1"')
+      .replace('<c r="E4"', '<c r="D4" s="0"/><c r="E4"')
+      .replace('<row r="3"', '<row r="2" ht="6"/><row r="3"');
+    sheet.content = Buffer.from(after);
+    const bytes = XLSX.CFB.write(zip, { type: "buffer", fileType: "zip" });
+    ok("the sheet really holds empty cells", (after.match(/\/><c r=/g) || []).length >= 4 && after.includes('ht="6"/>'));
+    const N = null, want = [["Class", N, 1, 2, 3], [N, N, N, N, N], ["7A1", N, "-", 4, "-"], ["7A2", N, "-", N, 2]];
+    check("an empty cell never takes its neighbour's value", await Xlsx.parse(bytes), want);
+    const again = XLSX.read(bytes, { type: "buffer" });
+    check("and SheetJS reads the same sheet the same way",
+          XLSX.utils.sheet_to_json(again.Sheets.Sheet1, { header: 1, defval: null, raw: true, blankrows: true }), want);
+  }
+
   /* ------------------------------------------------------------ the ordinary run */
 
   const grid = await read(fixture("isa_g6_2026_synthetic.xlsx"));

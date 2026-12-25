@@ -792,3 +792,22 @@ Found by listing every unlabelled cluster with a rule's shape, not by any item c
 - `tools/extract_standards.py` reads grade 5's statements: a tighter row gap (NY-5.NF.5b's "e.g." label), bullet continuation (NY-5.NBT.7), CambriaMath's tall parentheses.
 
 **`data/standards.json` was regenerated here without the Imagine guides**, carrying the 110 `courseGuideStatement` fields over from the previous file. Preflight's "rebuilds from its source guides" check skips without the guides: run it once on the Mac to confirm.
+
+## An empty cell took its neighbour's value -- fixed 2026-12-25
+
+`templates/analyze/xlsx.js` read `<c r="D5" s="2"/><c r="E5"><v>1</v></c>` as one
+cell, D5, holding 1, and E5 as blank: its pattern for a full element also matched
+an empty one and ran on to the next closing tag. So in any export, an answer just
+to the right of an empty STYLED cell was lost and counted as wrong. Three Regents
+exports have a whole empty column before question 1, and read as 0% on question 1
+for everyone; that is how it was found, by Chispa's `npm run class-results`.
+
+Neither fixture has such a cell, which is why SheetJS and this reader agreed on
+both. `tools/test_engine.js` now puts some in, and SheetJS agrees with the answer.
+
+**What it touches.** The analyse page here; MS343Teaching, which imports the reader;
+and Grow343's *Compare with the state test* page, which carries a copy from commit
+3d409f7 and needs a new one. **Checked on the Mac 2026-12-25:** `npm test` with
+`MATHALIGN_ISA` set to the real grade 6 export passes whole (140 checks), so the
+figures recorded in `provenance/isa_format.md` stand. All six real ISA exports
+(grades 6-8, 2025 and 2026) give the same shares as before; the Regents ones moved.
