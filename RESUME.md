@@ -807,7 +807,7 @@ both. `tools/test_engine.js` now puts some in, and SheetJS agrees with the answe
 
 **What it touches.** The analyse page here; MS343Teaching, which imports the reader;
 and Grow343's *Compare with the state test* page, which carries a copy from commit
-3d409f7 and needs a new one. **To check on the Mac:** run `npm test` with
-`MATHALIGN_ISA` set to the real grade 6 export. If a student left a question blank
-beside one they answered, its three recorded figures (`provenance/isa_format.md`)
-were made with this fault and will move; that is the fix, not a regression.
+3d409f7 and needs a new one. **Checked on the Mac 2026-12-25:** `npm test` with
+`MATHALIGN_ISA` set to the real grade 6 export passes whole (140 checks), so the
+figures recorded in `provenance/isa_format.md` stand. All six real ISA exports
+(grades 6-8, 2025 and 2026) give the same shares as before; the Regents ones moved.
