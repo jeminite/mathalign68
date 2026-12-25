@@ -695,6 +695,13 @@ table.grid a:hover { text-decoration:underline }
 
   // A deliberately small XML reader. The parts of SpreadsheetML this needs are
   // flat and attribute-driven, and DOMParser does not exist in Node.
+  //
+  // In every pattern below the EMPTY element, <c .../>, is tried before the
+  // full one, <c ...>...</c>. The other way round, the full pattern matches an
+  // empty element too (its "/" is just another attribute character) and runs on
+  // to the NEXT element's closing tag: an empty cell took its neighbour's value
+  // and the neighbour read as blank. Three Regents exports lost all of question
+  // 1 that way, to the empty styled column before it (2026-12-25).
   function unescapeXml(s) {
     return s.replace(/&(lt|gt|amp|quot|apos|#\d+|#x[0-9a-fA-F]+);/g, function (m, g) {
       if (g === "lt") return "<";
@@ -711,14 +718,14 @@ table.grid a:hover { text-decoration:underline }
   // runs arrives as several <t> elements and is one string; taking only the
   // first would silently truncate a header like "Q1 (6.RP.2)" to "Q1 (".
   function textOf(chunk) {
-    var out = "", re = /<t[^>]*>([\s\S]*?)<\/t>|<t[^>]*\/>/g, m;
+    var out = "", re = /<t\b[^>]*\/>|<t\b[^>]*>([\s\S]*?)<\/t>/g, m;
     while ((m = re.exec(chunk)) !== null) out += unescapeXml(m[1] || "");
     return out;
   }
 
   function sharedStrings(xml) {
     if (!xml) return [];
-    var out = [], re = /<si\b[^>]*>([\s\S]*?)<\/si>|<si\b[^>]*\/>/g, m;
+    var out = [], re = /<si\b[^>]*\/>|<si\b[^>]*>([\s\S]*?)<\/si>/g, m;
     while ((m = re.exec(xml)) !== null) out.push(textOf(m[1] || ""));
     return out;
   }
@@ -740,18 +747,18 @@ table.grid a:hover { text-decoration:underline }
 
   function sheetGrid(xml, strings) {
     var grid = [], maxCol = -1;
-    var rowRe = /<row\b([^>]*)>([\s\S]*?)<\/row>|<row\b([^>]*)\/>/g, rm;
+    var rowRe = /<row\b([^>]*)\/>|<row\b([^>]*)>([\s\S]*?)<\/row>/g, rm;
     while ((rm = rowRe.exec(xml)) !== null) {
-      var attrs = rm[1] || rm[3] || "";
-      var body = rm[2] || "";
+      var attrs = rm[1] || rm[2] || "";
+      var body = rm[3] || "";
       var rAttr = /\br="(\d+)"/.exec(attrs);
       var r = rAttr ? parseInt(rAttr[1], 10) - 1 : grid.length;
       var row = grid[r] || (grid[r] = []);
 
-      var cellRe = /<c\b([^>]*)>([\s\S]*?)<\/c>|<c\b([^>]*)\/>/g, cm;
+      var cellRe = /<c\b([^>]*)\/>|<c\b([^>]*)>([\s\S]*?)<\/c>/g, cm;
       while ((cm = cellRe.exec(body)) !== null) {
-        var cAttrs = cm[1] || cm[3] || "";
-        var inner = cm[2] || "";
+        var cAttrs = cm[1] || cm[2] || "";
+        var inner = cm[3] || "";
         var refM = /\br="([A-Z]+)\d+"/.exec(cAttrs);
         if (!refM) continue;
         var c = colIndex(refM[1]);
